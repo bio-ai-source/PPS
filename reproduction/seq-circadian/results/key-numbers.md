@@ -1,0 +1,363 @@
+# Key numbers (seq-circadian)
+
+## Planes
+- SCN neuron pca: cells 14640; eigenvalues 1.589/1.129/1.056; explained 0.088+0.063; handedness 0.205
+- SCN neuron pca-half: cells 7294; eigenvalues 1.576/1.127/1.085; explained 0.088+0.063; handedness 0.254
+- SCN neuron dynamic: cells 3038; eigenvalues nan/nan/nan; explained 0.431+0.173; handedness 0.357
+- SCN all pca: cells 47745; eigenvalues 1.442/1.069/1.045; explained 0.080+0.059; handedness 0.039
+- SCN all pca-half: cells 23713; eigenvalues 1.453/1.067/1.050; explained 0.081+0.059; handedness 0.067
+- SCN all dynamic: cells 9696; eigenvalues nan/nan/nan; explained 0.695+0.092; handedness 0.406
+- fly LD pca: cells 3089; eigenvalues 2.947/1.268/0.880; explained 0.421+0.181; handedness 0.001
+- fly LD pca-half: cells 1559; eigenvalues 2.938/1.266/0.885; explained 0.420+0.181; handedness 0.011
+- fly LD dynamic: cells 560; eigenvalues nan/nan/nan; explained 0.800+0.094; handedness 0.054
+- fly DD pca: cells 3414; eigenvalues 2.522/1.247/0.936; explained 0.360+0.178; handedness 0.026
+- fly DD pca-half: cells 1696; eigenvalues 2.561/1.214/0.924; explained 0.366+0.173; handedness 0.025
+- fly DD dynamic: cells 640; eigenvalues nan/nan/nan; explained 0.781+0.109; handedness 0.880
+
+## Rates from all collections (deg/h; cell bootstrap 95% interval)
+- SCN neuron dynamic mean: 15.03 [14.76, 15.34] (cells 11602); RMS departure from the true line 45.5 deg, from the fitted line 45.4 deg (median sampling SE 6.8 deg, dispersion 26.8); information per cell median 0.312
+- SCN neuron dynamic axis: 7.69 [7.32, 8.02] (cells 11602); RMS departure from the true line 45.7 deg, from the fitted line 14.9 deg (median sampling SE 4.5 deg, dispersion 9.6); information per cell median 0.189
+- SCN neuron pca mean: 15.18 [14.91, 15.48] (cells 14640); RMS departure from the true line 44.2 deg, from the fitted line 43.5 deg (median sampling SE 6.1 deg, dispersion 25.1); information per cell median 0.351
+- SCN neuron pca axis: 7.36 [7.10, 7.61] (cells 14640); RMS departure from the true line 43.6 deg, from the fitted line 15.0 deg (median sampling SE 3.8 deg, dispersion 18.0); information per cell median 0.199
+- SCN neuron pca-half mean: 15.30 [14.93, 15.74] (cells 7346); RMS departure from the true line 39.8 deg, from the fitted line 38.6 deg (median sampling SE 7.9 deg, dispersion 16.1); information per cell median 0.336
+- SCN neuron pca-half axis: 7.52 [7.12, 7.89] (cells 7346); RMS departure from the true line 46.4 deg, from the fitted line 16.9 deg (median sampling SE 5.9 deg, dispersion 8.0); information per cell median 0.170
+- SCN all dynamic mean: 14.99 [14.77, 15.20] (cells 38049); RMS departure from the true line 38.1 deg, from the fitted line 38.1 deg (median sampling SE 3.5 deg, dispersion 62.8); information per cell median 0.343
+- SCN all dynamic axis: -0.77 [-0.91, 7.60] (cells 38049); RMS departure from the true line 49.8 deg, from the fitted line 27.4 deg (median sampling SE 3.6 deg, dispersion 32.7); information per cell median 0.075
+- SCN all pca mean: 16.01 [15.73, 16.30] (cells 47745); RMS departure from the true line 55.0 deg, from the fitted line 52.9 deg (median sampling SE 3.8 deg, dispersion 129.8); information per cell median 0.254
+- SCN all pca axis: 7.37 [-7.05, 7.63] (cells 47745); RMS departure from the true line 46.2 deg, from the fitted line 39.2 deg (median sampling SE 3.3 deg, dispersion 79.9); information per cell median 0.085
+- SCN all pca-half mean: 15.79 [15.33, 16.24] (cells 24032); RMS departure from the true line 54.5 deg, from the fitted line 52.3 deg (median sampling SE 5.8 deg, dispersion 65.9); information per cell median 0.229
+- SCN all pca-half axis: 7.32 [-7.00, 7.66] (cells 24032); RMS departure from the true line 44.3 deg, from the fitted line 41.6 deg (median sampling SE 4.5 deg, dispersion 22.5); information per cell median 0.079
+- fly LD dynamic mean: 14.47 [13.71, 15.28] (cells 2529); RMS departure from the true line 41.6 deg, from the fitted line 42.7 deg (median sampling SE 2.9 deg, dispersion 280.9); information per cell median 3.900
+- fly LD dynamic axis: -0.86 [-1.46, -0.17] (cells 2529); RMS departure from the true line 33.3 deg, from the fitted line 38.2 deg (median sampling SE 5.3 deg, dispersion 33.2); information per cell median 0.300
+- fly LD pca mean: 15.12 [14.45, 15.71] (cells 3089); RMS departure from the true line 39.3 deg, from the fitted line 39.0 deg (median sampling SE 5.2 deg, dispersion 73.7); information per cell median 1.006
+- fly LD pca axis: 1.50 [1.07, 1.90] (cells 3089); RMS departure from the true line 46.5 deg, from the fitted line 16.2 deg (median sampling SE 1.6 deg, dispersion 135.2); information per cell median 2.750
+- fly LD pca-half mean: 14.64 [13.58, 15.93] (cells 1530); RMS departure from the true line 56.7 deg, from the fitted line 57.3 deg (median sampling SE 6.7 deg, dispersion 88.5); information per cell median 1.191
+- fly LD pca-half axis: -1.45 [-2.00, -0.89] (cells 1530); RMS departure from the true line 44.7 deg, from the fitted line 16.4 deg (median sampling SE 2.5 deg, dispersion 52.5); information per cell median 2.204
+- fly DD dynamic mean: 14.87 [14.21, 15.65] (cells 2774); RMS departure from the true line 21.7 deg, from the fitted line 22.0 deg (median sampling SE 4.9 deg, dispersion 21.1); information per cell median 1.356
+- fly DD dynamic axis: 0.69 [-0.47, 1.98] (cells 2774); RMS departure from the true line 47.3 deg, from the fitted line 16.8 deg (median sampling SE 5.0 deg, dispersion 23.0); information per cell median 0.339
+- fly DD pca mean: 15.34 [14.63, 16.06] (cells 3414); RMS departure from the true line 31.4 deg, from the fitted line 30.4 deg (median sampling SE 6.8 deg, dispersion 26.2); information per cell median 0.596
+- fly DD pca axis: 2.02 [1.30, 2.61] (cells 3414); RMS departure from the true line 45.5 deg, from the fitted line 23.3 deg (median sampling SE 2.1 deg, dispersion 84.9); information per cell median 1.348
+- fly DD pca-half mean: 15.36 [14.26, 16.45] (cells 1718); RMS departure from the true line 29.0 deg, from the fitted line 27.9 deg (median sampling SE 9.2 deg, dispersion 11.4); information per cell median 0.633
+- fly DD pca-half axis: 2.29 [1.09, 3.09] (cells 1718); RMS departure from the true line 46.9 deg, from the fitted line 24.0 deg (median sampling SE 3.1 deg, dispersion 44.8); information per cell median 1.145
+
+Pilot rates (SCN neurons, dynamic plane): mean 15.33, axis 7.20
+
+## Calibration of pilot predictions (3- and 4-collection schedules, n in 25-400)
+- axis / tolerance declared / kept: predicted 1.000, observed 1.000, MAE 0.000, slope 0.03 [-0.01, 0.10], Spearman 0.01 (3575 rows)
+- axis / tolerance declared / excl far: predicted 0.075, observed 0.044, MAE 0.053, slope 0.63 [0.56, 0.69], Spearman 0.71 (3575 rows)
+- axis / tolerance declared / excl near: predicted 0.013, observed 0.020, MAE 0.019, slope 1.08 [0.90, 1.27], Spearman 0.62 (3575 rows)
+- axis / tolerance declared / excl all: predicted 0.008, observed 0.017, MAE 0.015, slope 1.59 [1.30, 1.88], Spearman 0.58 (3575 rows)
+- axis / tolerance none / kept: predicted 0.927, observed 0.985, MAE 0.060, slope 0.24 [0.22, 0.26], Spearman 0.35 (3575 rows)
+- axis / tolerance none / excl far: predicted 0.145, observed 0.100, MAE 0.104, slope 0.69 [0.64, 0.74], Spearman 0.81 (3575 rows)
+- axis / tolerance none / excl near: predicted 0.087, observed 0.081, MAE 0.059, slope 0.88 [0.83, 0.94], Spearman 0.82 (3575 rows)
+- axis / tolerance none / excl all: predicted 0.058, observed 0.051, MAE 0.053, slope 0.85 [0.76, 0.94], Spearman 0.77 (3575 rows)
+- mean / tolerance declared / kept: predicted 1.000, observed 0.989, MAE 0.011, slope 36.05 [31.80, 40.42], Spearman 0.32 (3575 rows)
+- mean / tolerance declared / excl far: predicted 0.182, observed 0.190, MAE 0.042, slope 0.99 [0.97, 1.00], Spearman 0.93 (3575 rows)
+- mean / tolerance declared / excl near: predicted 0.086, observed 0.064, MAE 0.039, slope 0.72 [0.68, 0.75], Spearman 0.79 (3575 rows)
+- mean / tolerance declared / excl all: predicted 0.074, observed 0.053, MAE 0.031, slope 0.72 [0.68, 0.76], Spearman 0.81 (3575 rows)
+- mean / tolerance none / kept: predicted 0.888, observed 0.827, MAE 0.083, slope 1.04 [1.02, 1.06], Spearman 0.53 (3575 rows)
+- mean / tolerance none / excl far: predicted 0.288, observed 0.279, MAE 0.092, slope 0.95 [0.94, 0.97], Spearman 0.87 (3575 rows)
+- mean / tolerance none / excl near: predicted 0.188, observed 0.172, MAE 0.077, slope 0.85 [0.83, 0.88], Spearman 0.85 (3575 rows)
+- mean / tolerance none / excl all: predicted 0.155, observed 0.139, MAE 0.065, slope 0.88 [0.85, 0.90], Spearman 0.84 (3575 rows)
+
+## Planned and conventional schedules (mean direction, declared tolerance)
+- n=25 K=2 excl far | planned (pilot) 18-54: predicted 0.038, observed 0.070 (range 0.070-0.070), kept 0.997
+- n=25 K=2 excl far | max-min separation 18-54: predicted 0.038, observed 0.070 (range 0.070-0.070), kept 0.997
+- n=25 K=2 excl far | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.072), kept 0.999
+- n=25 K=2 excl far | equal 12 h 14-26;18-30;22-34;26-38;30-42;34-46;38-50;42-54;46-58: predicted 0.010, observed 0.016 (range 0.000-0.072), kept 0.988
+- n=25 K=2 excl far | equal 16 h 14-30;18-34;22-38;26-42;30-46;34-50;38-54;42-58: predicted 0.000, observed 0.000 (range 0.000-0.003), kept 0.994
+- n=25 K=2 excl far | equal 20 h 14-34;18-38;22-42;26-46;30-50;34-54;38-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.999
+- n=25 K=2 excl far | equal 24 h 14-38;18-42;22-46;26-50;30-54;34-58: predicted 0.000, observed 0.000 (range 0.000-0.001), kept 0.999
+- n=25 K=2 excl far | equal 28 h 14-42;18-46;22-50;26-54;30-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.998
+- n=25 K=2 excl far | equal 32 h 14-46;18-50;22-54;26-58: predicted 0.002, observed 0.001 (range 0.000-0.002), kept 0.997
+- n=25 K=2 excl far | equal 36 h 14-50;18-54;22-58: predicted 0.019, observed 0.028 (range 0.000-0.070), kept 0.997
+- n=25 K=2 excl far | equal 4 h 14-18;18-22;22-26;26-30;30-34;34-38;38-42;42-46;46-50;50-54;: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.998
+- n=25 K=2 excl far | equal 40 h 14-54;18-58: predicted 0.002, observed 0.000 (range 0.000-0.000), kept 0.997
+- n=25 K=2 excl far | equal 44 h 14-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=25 K=2 excl far | equal 8 h 14-22;18-26;22-30;26-34;30-38;34-42;38-46;42-50;46-54;50-58: predicted 0.000, observed 0.002 (range 0.000-0.012), kept 0.996
+- n=25 K=2 excl all | planned (pilot) 18-54: predicted 0.014, observed 0.018 (range 0.018-0.018), kept 0.997
+- n=25 K=2 excl all | max-min separation 18-54: predicted 0.014, observed 0.018 (range 0.018-0.018), kept 0.997
+- n=25 K=2 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.018), kept 0.999
+- n=25 K=2 excl all | equal 12 h 14-26;18-30;22-34;26-38;30-42;34-46;38-50;42-54;46-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.988
+- n=25 K=2 excl all | equal 16 h 14-30;18-34;22-38;26-42;30-46;34-50;38-54;42-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.994
+- n=25 K=2 excl all | equal 20 h 14-34;18-38;22-42;26-46;30-50;34-54;38-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.999
+- n=25 K=2 excl all | equal 24 h 14-38;18-42;22-46;26-50;30-54;34-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.999
+- n=25 K=2 excl all | equal 28 h 14-42;18-46;22-50;26-54;30-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.998
+- n=25 K=2 excl all | equal 32 h 14-46;18-50;22-54;26-58: predicted 0.001, observed 0.000 (range 0.000-0.000), kept 0.997
+- n=25 K=2 excl all | equal 36 h 14-50;18-54;22-58: predicted 0.006, observed 0.006 (range 0.000-0.018), kept 0.997
+- n=25 K=2 excl all | equal 4 h 14-18;18-22;22-26;26-30;30-34;34-38;38-42;42-46;46-50;50-54;: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.998
+- n=25 K=2 excl all | equal 40 h 14-54;18-58: predicted 0.002, observed 0.000 (range 0.000-0.000), kept 0.997
+- n=25 K=2 excl all | equal 44 h 14-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=25 K=2 excl all | equal 8 h 14-22;18-26;22-30;26-34;30-38;34-42;38-46;42-50;46-54;50-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.996
+- n=25 K=3 excl far | planned (pilot) 18-42-54: predicted 0.035, observed 0.074 (range 0.074-0.074), kept 0.997
+- n=25 K=3 excl far | max-min separation 14-18-54: predicted 0.030, observed 0.048 (range 0.048-0.048), kept 0.991
+- n=25 K=3 excl far | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.074), kept 0.999
+- n=25 K=3 excl far | equal 12 h 14-26-38;18-30-42;22-34-46;26-38-50;30-42-54;34-46-58: predicted 0.006, observed 0.009 (range 0.000-0.037), kept 0.980
+- n=25 K=3 excl far | equal 16 h 14-30-46;18-34-50;22-38-54;26-42-58: predicted 0.002, observed 0.001 (range 0.000-0.005), kept 0.993
+- n=25 K=3 excl far | equal 20 h 14-34-54;18-38-58: predicted 0.001, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=25 K=3 excl far | equal 4 h 14-18-22;18-22-26;22-26-30;26-30-34;30-34-38;34-38-42;38-42-: predicted 0.000, observed 0.001 (range 0.000-0.004), kept 0.997
+- n=25 K=3 excl far | equal 8 h 14-22-30;18-26-34;22-30-38;26-34-42;30-38-46;34-42-50;38-46-: predicted 0.000, observed 0.003 (range 0.000-0.008), kept 0.994
+- n=25 K=3 excl all | planned (pilot) 14-18-54: predicted 0.010, observed 0.010 (range 0.010-0.010), kept 0.991
+- n=25 K=3 excl all | max-min separation 14-18-54: predicted 0.010, observed 0.010 (range 0.010-0.010), kept 0.991
+- n=25 K=3 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.015), kept 0.999
+- n=25 K=3 excl all | equal 12 h 14-26-38;18-30-42;22-34-46;26-38-50;30-42-54;34-46-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.980
+- n=25 K=3 excl all | equal 16 h 14-30-46;18-34-50;22-38-54;26-42-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.993
+- n=25 K=3 excl all | equal 20 h 14-34-54;18-38-58: predicted 0.001, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=25 K=3 excl all | equal 4 h 14-18-22;18-22-26;22-26-30;26-30-34;30-34-38;34-38-42;38-42-: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.997
+- n=25 K=3 excl all | equal 8 h 14-22-30;18-26-34;22-30-38;26-34-42;30-38-46;34-42-50;38-46-: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.994
+- n=25 K=4 excl far | planned (pilot) 18-34-46-54: predicted 0.026, observed 0.033 (range 0.033-0.033), kept 0.999
+- n=25 K=4 excl far | max-min separation 14-18-50-54: predicted 0.025, observed 0.041 (range 0.041-0.041), kept 0.994
+- n=25 K=4 excl far | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.061), kept 0.999
+- n=25 K=4 excl far | equal 12 h 14-26-38-50;18-30-42-54;22-34-46-58: predicted 0.008, observed 0.015 (range 0.000-0.043), kept 0.979
+- n=25 K=4 excl far | equal 4 h 14-18-22-26;18-22-26-30;22-26-30-34;26-30-34-38;30-34-38-42;: predicted 0.001, observed 0.004 (range 0.000-0.031), kept 0.993
+- n=25 K=4 excl far | equal 8 h 14-22-30-38;18-26-34-42;22-30-38-46;26-34-42-50;30-38-46-54;: predicted 0.000, observed 0.003 (range 0.000-0.009), kept 0.994
+- n=25 K=4 excl all | planned (pilot) 14-18-50-54: predicted 0.011, observed 0.002 (range 0.002-0.002), kept 0.994
+- n=25 K=4 excl all | max-min separation 14-18-50-54: predicted 0.011, observed 0.002 (range 0.002-0.002), kept 0.994
+- n=25 K=4 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.009), kept 0.999
+- n=25 K=4 excl all | equal 12 h 14-26-38-50;18-30-42-54;22-34-46-58: predicted 0.001, observed 0.002 (range 0.000-0.006), kept 0.979
+- n=25 K=4 excl all | equal 4 h 14-18-22-26;18-22-26-30;22-26-30-34;26-30-34-38;30-34-38-42;: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.993
+- n=25 K=4 excl all | equal 8 h 14-22-30-38;18-26-34-42;22-30-38-46;26-34-42-50;30-38-46-54;: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.994
+- n=50 K=2 excl far | planned (pilot) 18-54: predicted 0.238, observed 0.239 (range 0.239-0.239), kept 0.998
+- n=50 K=2 excl far | max-min separation 18-54: predicted 0.238, observed 0.239 (range 0.239-0.239), kept 0.998
+- n=50 K=2 excl far | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.256), kept 1.000
+- n=50 K=2 excl far | equal 12 h 14-26;18-30;22-34;26-38;30-42;34-46;38-50;42-54;46-58: predicted 0.050, observed 0.065 (range 0.000-0.256), kept 0.991
+- n=50 K=2 excl far | equal 16 h 14-30;18-34;22-38;26-42;30-46;34-50;38-54;42-58: predicted 0.006, observed 0.004 (range 0.000-0.023), kept 0.995
+- n=50 K=2 excl far | equal 20 h 14-34;18-38;22-42;26-46;30-50;34-54;38-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.998
+- n=50 K=2 excl far | equal 24 h 14-38;18-42;22-46;26-50;30-54;34-58: predicted 0.000, observed 0.000 (range 0.000-0.001), kept 0.997
+- n=50 K=2 excl far | equal 28 h 14-42;18-46;22-50;26-54;30-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.999
+- n=50 K=2 excl far | equal 32 h 14-46;18-50;22-54;26-58: predicted 0.024, observed 0.008 (range 0.000-0.022), kept 0.999
+- n=50 K=2 excl far | equal 36 h 14-50;18-54;22-58: predicted 0.104, observed 0.099 (range 0.000-0.239), kept 0.999
+- n=50 K=2 excl far | equal 4 h 14-18;18-22;22-26;26-30;30-34;34-38;38-42;42-46;46-50;50-54;: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.997
+- n=50 K=2 excl far | equal 40 h 14-54;18-58: predicted 0.015, observed 0.004 (range 0.000-0.007), kept 0.999
+- n=50 K=2 excl far | equal 44 h 14-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=50 K=2 excl far | equal 8 h 14-22;18-26;22-30;26-34;30-38;34-42;38-46;42-50;46-54;50-58: predicted 0.008, observed 0.011 (range 0.000-0.042), kept 0.997
+- n=50 K=2 excl all | planned (pilot) 18-54: predicted 0.113, observed 0.062 (range 0.062-0.062), kept 0.998
+- n=50 K=2 excl all | max-min separation 18-54: predicted 0.113, observed 0.062 (range 0.062-0.062), kept 0.998
+- n=50 K=2 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.062), kept 1.000
+- n=50 K=2 excl all | equal 12 h 14-26;18-30;22-34;26-38;30-42;34-46;38-50;42-54;46-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.991
+- n=50 K=2 excl all | equal 16 h 14-30;18-34;22-38;26-42;30-46;34-50;38-54;42-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.995
+- n=50 K=2 excl all | equal 20 h 14-34;18-38;22-42;26-46;30-50;34-54;38-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.998
+- n=50 K=2 excl all | equal 24 h 14-38;18-42;22-46;26-50;30-54;34-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.997
+- n=50 K=2 excl all | equal 28 h 14-42;18-46;22-50;26-54;30-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.999
+- n=50 K=2 excl all | equal 32 h 14-46;18-50;22-54;26-58: predicted 0.009, observed 0.003 (range 0.000-0.009), kept 0.999
+- n=50 K=2 excl all | equal 36 h 14-50;18-54;22-58: predicted 0.047, observed 0.024 (range 0.000-0.062), kept 0.999
+- n=50 K=2 excl all | equal 4 h 14-18;18-22;22-26;26-30;30-34;34-38;38-42;42-46;46-50;50-54;: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.997
+- n=50 K=2 excl all | equal 40 h 14-54;18-58: predicted 0.015, observed 0.004 (range 0.000-0.007), kept 0.999
+- n=50 K=2 excl all | equal 44 h 14-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=50 K=2 excl all | equal 8 h 14-22;18-26;22-30;26-34;30-38;34-42;38-46;42-50;46-54;50-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.997
+- n=50 K=3 excl far | planned (pilot) 18-42-54: predicted 0.196, observed 0.261 (range 0.261-0.261), kept 0.998
+- n=50 K=3 excl far | max-min separation 14-18-54: predicted 0.193, observed 0.170 (range 0.170-0.170), kept 0.998
+- n=50 K=3 excl far | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.261), kept 1.000
+- n=50 K=3 excl far | equal 12 h 14-26-38;18-30-42;22-34-46;26-38-50;30-42-54;34-46-58: predicted 0.033, observed 0.044 (range 0.000-0.156), kept 0.989
+- n=50 K=3 excl far | equal 16 h 14-30-46;18-34-50;22-38-54;26-42-58: predicted 0.022, observed 0.006 (range 0.000-0.026), kept 0.994
+- n=50 K=3 excl far | equal 20 h 14-34-54;18-38-58: predicted 0.001, observed 0.001 (range 0.000-0.001), kept 0.999
+- n=50 K=3 excl far | equal 4 h 14-18-22;18-22-26;22-26-30;26-30-34;30-34-38;34-38-42;38-42-: predicted 0.001, observed 0.003 (range 0.000-0.019), kept 0.997
+- n=50 K=3 excl far | equal 8 h 14-22-30;18-26-34;22-30-38;26-34-42;30-38-46;34-42-50;38-46-: predicted 0.018, observed 0.019 (range 0.000-0.058), kept 0.995
+- n=50 K=3 excl all | planned (pilot) 14-18-54: predicted 0.097, observed 0.047 (range 0.047-0.047), kept 0.998
+- n=50 K=3 excl all | max-min separation 14-18-54: predicted 0.097, observed 0.047 (range 0.047-0.047), kept 0.998
+- n=50 K=3 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.047), kept 1.000
+- n=50 K=3 excl all | equal 12 h 14-26-38;18-30-42;22-34-46;26-38-50;30-42-54;34-46-58: predicted 0.000, observed 0.000 (range 0.000-0.001), kept 0.989
+- n=50 K=3 excl all | equal 16 h 14-30-46;18-34-50;22-38-54;26-42-58: predicted 0.001, observed 0.001 (range 0.000-0.002), kept 0.994
+- n=50 K=3 excl all | equal 20 h 14-34-54;18-38-58: predicted 0.001, observed 0.001 (range 0.000-0.001), kept 0.999
+- n=50 K=3 excl all | equal 4 h 14-18-22;18-22-26;22-26-30;26-30-34;30-34-38;34-38-42;38-42-: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.997
+- n=50 K=3 excl all | equal 8 h 14-22-30;18-26-34;22-30-38;26-34-42;30-38-46;34-42-50;38-46-: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.995
+- n=50 K=4 excl far | planned (pilot) 18-34-46-54: predicted 0.256, observed 0.147 (range 0.147-0.147), kept 0.999
+- n=50 K=4 excl far | max-min separation 14-18-50-54: predicted 0.204, observed 0.147 (range 0.147-0.147), kept 0.998
+- n=50 K=4 excl far | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.221), kept 1.000
+- n=50 K=4 excl far | equal 12 h 14-26-38-50;18-30-42-54;22-34-46-58: predicted 0.060, observed 0.065 (range 0.000-0.177), kept 0.990
+- n=50 K=4 excl far | equal 4 h 14-18-22-26;18-22-26-30;22-26-30-34;26-30-34-38;30-34-38-42;: predicted 0.007, observed 0.022 (range 0.000-0.141), kept 0.993
+- n=50 K=4 excl far | equal 8 h 14-22-30-38;18-26-34-42;22-30-38-46;26-34-42-50;30-38-46-54;: predicted 0.015, observed 0.020 (range 0.000-0.068), kept 0.995
+- n=50 K=4 excl all | planned (pilot) 14-18-46-54: predicted 0.078, observed 0.029 (range 0.029-0.029), kept 0.996
+- n=50 K=4 excl all | max-min separation 14-18-50-54: predicted 0.071, observed 0.026 (range 0.026-0.026), kept 0.998
+- n=50 K=4 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.031), kept 1.000
+- n=50 K=4 excl all | equal 12 h 14-26-38-50;18-30-42-54;22-34-46-58: predicted 0.009, observed 0.006 (range 0.000-0.017), kept 0.990
+- n=50 K=4 excl all | equal 4 h 14-18-22-26;18-22-26-30;22-26-30-34;26-30-34-38;30-34-38-42;: predicted 0.000, observed 0.000 (range 0.000-0.001), kept 0.993
+- n=50 K=4 excl all | equal 8 h 14-22-30-38;18-26-34-42;22-30-38-46;26-34-42-50;30-38-46-54;: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.995
+- n=100 K=2 excl far | planned (pilot) 34-46: predicted 0.712, observed 0.480 (range 0.480-0.480), kept 1.000
+- n=100 K=2 excl far | max-min separation 18-54: predicted 0.571, observed 0.694 (range 0.694-0.694), kept 0.999
+- n=100 K=2 excl far | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.763), kept 1.000
+- n=100 K=2 excl far | equal 12 h 14-26;18-30;22-34;26-38;30-42;34-46;38-50;42-54;46-58: predicted 0.177, observed 0.247 (range 0.000-0.763), kept 0.988
+- n=100 K=2 excl far | equal 16 h 14-30;18-34;22-38;26-42;30-46;34-50;38-54;42-58: predicted 0.036, observed 0.036 (range 0.000-0.188), kept 0.992
+- n=100 K=2 excl far | equal 20 h 14-34;18-38;22-42;26-46;30-50;34-54;38-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.998
+- n=100 K=2 excl far | equal 24 h 14-38;18-42;22-46;26-50;30-54;34-58: predicted 0.000, observed 0.001 (range 0.000-0.005), kept 0.994
+- n=100 K=2 excl far | equal 28 h 14-42;18-46;22-50;26-54;30-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=100 K=2 excl far | equal 32 h 14-46;18-50;22-54;26-58: predicted 0.161, observed 0.050 (range 0.000-0.132), kept 0.998
+- n=100 K=2 excl far | equal 36 h 14-50;18-54;22-58: predicted 0.319, observed 0.344 (range 0.000-0.694), kept 1.000
+- n=100 K=2 excl far | equal 4 h 14-18;18-22;22-26;26-30;30-34;34-38;38-42;42-46;46-50;50-54;: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.994
+- n=100 K=2 excl far | equal 40 h 14-54;18-58: predicted 0.104, observed 0.052 (range 0.000-0.105), kept 0.999
+- n=100 K=2 excl far | equal 44 h 14-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=100 K=2 excl far | equal 8 h 14-22;18-26;22-30;26-34;30-38;34-42;38-46;42-50;46-54;50-58: predicted 0.061, observed 0.084 (range 0.000-0.268), kept 0.995
+- n=100 K=2 excl all | planned (pilot) 18-54: predicted 0.421, observed 0.329 (range 0.329-0.329), kept 0.999
+- n=100 K=2 excl all | max-min separation 18-54: predicted 0.421, observed 0.329 (range 0.329-0.329), kept 0.999
+- n=100 K=2 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.329), kept 1.000
+- n=100 K=2 excl all | equal 12 h 14-26;18-30;22-34;26-38;30-42;34-46;38-50;42-54;46-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.988
+- n=100 K=2 excl all | equal 16 h 14-30;18-34;22-38;26-42;30-46;34-50;38-54;42-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.992
+- n=100 K=2 excl all | equal 20 h 14-34;18-38;22-42;26-46;30-50;34-54;38-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.998
+- n=100 K=2 excl all | equal 24 h 14-38;18-42;22-46;26-50;30-54;34-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.994
+- n=100 K=2 excl all | equal 28 h 14-42;18-46;22-50;26-54;30-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=100 K=2 excl all | equal 32 h 14-46;18-50;22-54;26-58: predicted 0.104, observed 0.016 (range 0.000-0.058), kept 0.998
+- n=100 K=2 excl all | equal 36 h 14-50;18-54;22-58: predicted 0.193, observed 0.126 (range 0.000-0.329), kept 1.000
+- n=100 K=2 excl all | equal 4 h 14-18;18-22;22-26;26-30;30-34;34-38;38-42;42-46;46-50;50-54;: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.994
+- n=100 K=2 excl all | equal 40 h 14-54;18-58: predicted 0.104, observed 0.052 (range 0.000-0.105), kept 0.999
+- n=100 K=2 excl all | equal 44 h 14-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=100 K=2 excl all | equal 8 h 14-22;18-26;22-30;26-34;30-38;34-42;38-46;42-50;46-54;50-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.995
+- n=100 K=3 excl far | planned (pilot) 14-34-46: predicted 0.653, observed 0.411 (range 0.411-0.411), kept 0.999
+- n=100 K=3 excl far | max-min separation 14-18-54: predicted 0.521, observed 0.629 (range 0.629-0.629), kept 0.998
+- n=100 K=3 excl far | all schedules (median) : predicted 0.003, observed 0.001 (range 0.000-0.782), kept 1.000
+- n=100 K=3 excl far | equal 12 h 14-26-38;18-30-42;22-34-46;26-38-50;30-42-54;34-46-58: predicted 0.164, observed 0.207 (range 0.000-0.645), kept 0.985
+- n=100 K=3 excl far | equal 16 h 14-30-46;18-34-50;22-38-54;26-42-58: predicted 0.134, observed 0.072 (range 0.000-0.281), kept 0.991
+- n=100 K=3 excl far | equal 20 h 14-34-54;18-38-58: predicted 0.034, observed 0.008 (range 0.000-0.016), kept 1.000
+- n=100 K=3 excl far | equal 4 h 14-18-22;18-22-26;22-26-30;26-30-34;30-34-38;34-38-42;38-42-: predicted 0.018, observed 0.026 (range 0.000-0.172), kept 0.993
+- n=100 K=3 excl far | equal 8 h 14-22-30;18-26-34;22-30-38;26-34-42;30-38-46;34-42-50;38-46-: predicted 0.137, observed 0.179 (range 0.000-0.454), kept 0.990
+- n=100 K=3 excl all | planned (pilot) 14-18-54: predicted 0.383, observed 0.266 (range 0.266-0.266), kept 0.998
+- n=100 K=3 excl all | max-min separation 14-18-54: predicted 0.383, observed 0.266 (range 0.266-0.266), kept 0.998
+- n=100 K=3 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.266), kept 1.000
+- n=100 K=3 excl all | equal 12 h 14-26-38;18-30-42;22-34-46;26-38-50;30-42-54;34-46-58: predicted 0.000, observed 0.000 (range 0.000-0.002), kept 0.985
+- n=100 K=3 excl all | equal 16 h 14-30-46;18-34-50;22-38-54;26-42-58: predicted 0.013, observed 0.003 (range 0.000-0.012), kept 0.991
+- n=100 K=3 excl all | equal 20 h 14-34-54;18-38-58: predicted 0.034, observed 0.007 (range 0.000-0.015), kept 1.000
+- n=100 K=3 excl all | equal 4 h 14-18-22;18-22-26;22-26-30;26-30-34;30-34-38;34-38-42;38-42-: predicted 0.000, observed 0.000 (range 0.000-0.003), kept 0.993
+- n=100 K=3 excl all | equal 8 h 14-22-30;18-26-34;22-30-38;26-34-42;30-38-46;34-42-50;38-46-: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.990
+- n=100 K=4 excl far | planned (pilot) 18-34-46-54: predicted 0.773, observed 0.695 (range 0.695-0.695), kept 1.000
+- n=100 K=4 excl far | max-min separation 14-18-50-54: predicted 0.631, observed 0.650 (range 0.650-0.650), kept 1.000
+- n=100 K=4 excl far | all schedules (median) : predicted 0.006, observed 0.004 (range 0.000-0.770), kept 1.000
+- n=100 K=4 excl far | equal 12 h 14-26-38-50;18-30-42-54;22-34-46-58: predicted 0.226, observed 0.261 (range 0.000-0.665), kept 0.986
+- n=100 K=4 excl far | equal 4 h 14-18-22-26;18-22-26-30;22-26-30-34;26-30-34-38;30-34-38-42;: predicted 0.069, observed 0.119 (range 0.000-0.651), kept 0.987
+- n=100 K=4 excl far | equal 8 h 14-22-30-38;18-26-34-42;22-30-38-46;26-34-42-50;30-38-46-54;: predicted 0.118, observed 0.164 (range 0.000-0.475), kept 0.985
+- n=100 K=4 excl all | planned (pilot) 14-18-46-54: predicted 0.421, observed 0.180 (range 0.180-0.180), kept 0.996
+- n=100 K=4 excl all | max-min separation 14-18-50-54: predicted 0.368, observed 0.192 (range 0.192-0.192), kept 1.000
+- n=100 K=4 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.205), kept 1.000
+- n=100 K=4 excl all | equal 12 h 14-26-38-50;18-30-42-54;22-34-46-58: predicted 0.069, observed 0.031 (range 0.000-0.084), kept 0.986
+- n=100 K=4 excl all | equal 4 h 14-18-22-26;18-22-26-30;22-26-30-34;26-30-34-38;30-34-38-42;: predicted 0.000, observed 0.000 (range 0.000-0.001), kept 0.987
+- n=100 K=4 excl all | equal 8 h 14-22-30-38;18-26-34-42;22-30-38-46;26-34-42-50;30-38-46-54;: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.985
+- n=200 K=2 excl far | planned (pilot) 34-46: predicted 0.986, observed 0.952 (range 0.952-0.952), kept 1.000
+- n=200 K=2 excl far | max-min separation 18-54: predicted 0.923, observed 0.982 (range 0.982-0.982), kept 1.000
+- n=200 K=2 excl far | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.999), kept 1.000
+- n=200 K=2 excl far | equal 12 h 14-26;18-30;22-34;26-38;30-42;34-46;38-50;42-54;46-58: predicted 0.378, observed 0.499 (range 0.000-0.999), kept 0.976
+- n=200 K=2 excl far | equal 16 h 14-30;18-34;22-38;26-42;30-46;34-50;38-54;42-58: predicted 0.132, observed 0.163 (range 0.000-0.748), kept 0.983
+- n=200 K=2 excl far | equal 20 h 14-34;18-38;22-42;26-46;30-50;34-54;38-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.992
+- n=200 K=2 excl far | equal 24 h 14-38;18-42;22-46;26-50;30-54;34-58: predicted 0.001, observed 0.001 (range 0.000-0.007), kept 0.986
+- n=200 K=2 excl far | equal 28 h 14-42;18-46;22-50;26-54;30-58: predicted 0.003, observed 0.000 (range 0.000-0.000), kept 0.999
+- n=200 K=2 excl far | equal 32 h 14-46;18-50;22-54;26-58: predicted 0.428, observed 0.271 (range 0.000-0.622), kept 0.998
+- n=200 K=2 excl far | equal 36 h 14-50;18-54;22-58: predicted 0.595, observed 0.621 (range 0.000-0.982), kept 1.000
+- n=200 K=2 excl far | equal 4 h 14-18;18-22;22-26;26-30;30-34;34-38;38-42;42-46;46-50;50-54;: predicted 0.017, observed 0.000 (range 0.000-0.000), kept 0.985
+- n=200 K=2 excl far | equal 40 h 14-54;18-58: predicted 0.384, observed 0.316 (range 0.000-0.632), kept 0.998
+- n=200 K=2 excl far | equal 44 h 14-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=200 K=2 excl far | equal 8 h 14-22;18-26;22-30;26-34;30-38;34-42;38-46;42-50;46-54;50-58: predicted 0.241, observed 0.341 (range 0.000-0.879), kept 0.987
+- n=200 K=2 excl all | planned (pilot) 18-54: predicted 0.886, observed 0.889 (range 0.889-0.889), kept 1.000
+- n=200 K=2 excl all | max-min separation 18-54: predicted 0.886, observed 0.889 (range 0.889-0.889), kept 1.000
+- n=200 K=2 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.889), kept 1.000
+- n=200 K=2 excl all | equal 12 h 14-26;18-30;22-34;26-38;30-42;34-46;38-50;42-54;46-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.976
+- n=200 K=2 excl all | equal 16 h 14-30;18-34;22-38;26-42;30-46;34-50;38-54;42-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.983
+- n=200 K=2 excl all | equal 20 h 14-34;18-38;22-42;26-46;30-50;34-54;38-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.992
+- n=200 K=2 excl all | equal 24 h 14-38;18-42;22-46;26-50;30-54;34-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.986
+- n=200 K=2 excl all | equal 28 h 14-42;18-46;22-50;26-54;30-58: predicted 0.003, observed 0.000 (range 0.000-0.000), kept 0.999
+- n=200 K=2 excl all | equal 32 h 14-46;18-50;22-54;26-58: predicted 0.358, observed 0.149 (range 0.000-0.501), kept 0.998
+- n=200 K=2 excl all | equal 36 h 14-50;18-54;22-58: predicted 0.497, observed 0.432 (range 0.000-0.889), kept 1.000
+- n=200 K=2 excl all | equal 4 h 14-18;18-22;22-26;26-30;30-34;34-38;38-42;42-46;46-50;50-54;: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.985
+- n=200 K=2 excl all | equal 40 h 14-54;18-58: predicted 0.384, observed 0.316 (range 0.000-0.632), kept 0.998
+- n=200 K=2 excl all | equal 44 h 14-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=200 K=2 excl all | equal 8 h 14-22;18-26;22-30;26-34;30-38;34-42;38-46;42-50;46-54;50-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.987
+- n=200 K=3 excl far | planned (pilot) 14-34-46: predicted 0.993, observed 0.930 (range 0.930-0.930), kept 1.000
+- n=200 K=3 excl far | max-min separation 14-18-54: predicted 0.905, observed 0.983 (range 0.983-0.983), kept 0.998
+- n=200 K=3 excl far | all schedules (median) : predicted 0.028, observed 0.006 (range 0.000-0.999), kept 1.000
+- n=200 K=3 excl far | equal 12 h 14-26-38;18-30-42;22-34-46;26-38-50;30-42-54;34-46-58: predicted 0.422, observed 0.468 (range 0.000-0.967), kept 0.970
+- n=200 K=3 excl far | equal 16 h 14-30-46;18-34-50;22-38-54;26-42-58: predicted 0.347, observed 0.224 (range 0.000-0.866), kept 0.983
+- n=200 K=3 excl far | equal 20 h 14-34-54;18-38-58: predicted 0.289, observed 0.088 (range 0.000-0.177), kept 1.000
+- n=200 K=3 excl far | equal 4 h 14-18-22;18-22-26;22-26-30;26-30-34;30-34-38;34-38-42;38-42-: predicted 0.110, observed 0.164 (range 0.000-0.775), kept 0.984
+- n=200 K=3 excl far | equal 8 h 14-22-30;18-26-34;22-30-38;26-34-42;30-38-46;34-42-50;38-46-: predicted 0.399, observed 0.455 (range 0.000-0.961), kept 0.975
+- n=200 K=3 excl all | planned (pilot) 18-50-54: predicted 0.891, observed 0.776 (range 0.776-0.776), kept 1.000
+- n=200 K=3 excl all | max-min separation 14-18-54: predicted 0.861, observed 0.888 (range 0.888-0.888), kept 0.998
+- n=200 K=3 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.888), kept 1.000
+- n=200 K=3 excl all | equal 12 h 14-26-38;18-30-42;22-34-46;26-38-50;30-42-54;34-46-58: predicted 0.001, observed 0.005 (range 0.000-0.018), kept 0.970
+- n=200 K=3 excl all | equal 16 h 14-30-46;18-34-50;22-38-54;26-42-58: predicted 0.120, observed 0.039 (range 0.000-0.156), kept 0.983
+- n=200 K=3 excl all | equal 20 h 14-34-54;18-38-58: predicted 0.289, observed 0.088 (range 0.000-0.177), kept 1.000
+- n=200 K=3 excl all | equal 4 h 14-18-22;18-22-26;22-26-30;26-30-34;30-34-38;34-38-42;38-42-: predicted 0.000, observed 0.001 (range 0.000-0.006), kept 0.984
+- n=200 K=3 excl all | equal 8 h 14-22-30;18-26-34;22-30-38;26-34-42;30-38-46;34-42-50;38-46-: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.975
+- n=200 K=4 excl far | planned (pilot) 14-34-46-54: predicted 0.999, observed 0.941 (range 0.941-0.941), kept 1.000
+- n=200 K=4 excl far | max-min separation 14-18-50-54: predicted 0.982, observed 0.996 (range 0.996-0.996), kept 0.999
+- n=200 K=4 excl far | all schedules (median) : predicted 0.057, observed 0.045 (range 0.000-1.000), kept 1.000
+- n=200 K=4 excl far | equal 12 h 14-26-38-50;18-30-42-54;22-34-46-58: predicted 0.544, observed 0.542 (range 0.000-0.920), kept 0.975
+- n=200 K=4 excl far | equal 4 h 14-18-22-26;18-22-26-30;22-26-30-34;26-30-34-38;30-34-38-42;: predicted 0.279, observed 0.356 (range 0.000-0.997), kept 0.974
+- n=200 K=4 excl far | equal 8 h 14-22-30-38;18-26-34-42;22-30-38-46;26-34-42-50;30-38-46-54;: predicted 0.397, observed 0.381 (range 0.000-0.979), kept 0.968
+- n=200 K=4 excl all | planned (pilot) 14-18-46-54: predicted 0.955, observed 0.785 (range 0.785-0.785), kept 0.996
+- n=200 K=4 excl all | max-min separation 14-18-50-54: predicted 0.909, observed 0.791 (range 0.791-0.791), kept 0.999
+- n=200 K=4 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-0.828), kept 1.000
+- n=200 K=4 excl all | equal 12 h 14-26-38-50;18-30-42-54;22-34-46-58: predicted 0.363, observed 0.197 (range 0.000-0.415), kept 0.975
+- n=200 K=4 excl all | equal 4 h 14-18-22-26;18-22-26-30;22-26-30-34;26-30-34-38;30-34-38-42;: predicted 0.000, observed 0.001 (range 0.000-0.008), kept 0.974
+- n=200 K=4 excl all | equal 8 h 14-22-30-38;18-26-34-42;22-30-38-46;26-34-42-50;30-38-46-54;: predicted 0.002, observed 0.004 (range 0.000-0.012), kept 0.968
+- n=400 K=2 excl far | planned (pilot) 14-46: predicted 1.000, observed 0.916 (range 0.916-0.916), kept 0.997
+- n=400 K=2 excl far | max-min separation 18-54: predicted 0.999, observed 1.000 (range 1.000-1.000), kept 1.000
+- n=400 K=2 excl far | all schedules (median) : predicted 0.005, observed 0.000 (range 0.000-1.000), kept 1.000
+- n=400 K=2 excl far | equal 12 h 14-26;18-30;22-34;26-38;30-42;34-46;38-50;42-54;46-58: predicted 0.569, observed 0.647 (range 0.000-1.000), kept 0.963
+- n=400 K=2 excl far | equal 16 h 14-30;18-34;22-38;26-42;30-46;34-50;38-54;42-58: predicted 0.255, observed 0.257 (range 0.000-1.000), kept 0.974
+- n=400 K=2 excl far | equal 20 h 14-34;18-38;22-42;26-46;30-50;34-54;38-58: predicted 0.007, observed 0.005 (range 0.000-0.018), kept 0.981
+- n=400 K=2 excl far | equal 24 h 14-38;18-42;22-46;26-50;30-54;34-58: predicted 0.000, observed 0.003 (range 0.000-0.019), kept 0.978
+- n=400 K=2 excl far | equal 28 h 14-42;18-46;22-50;26-54;30-58: predicted 0.094, observed 0.028 (range 0.000-0.114), kept 1.000
+- n=400 K=2 excl far | equal 32 h 14-46;18-50;22-54;26-58: predicted 0.511, observed 0.653 (range 0.000-0.998), kept 0.999
+- n=400 K=2 excl far | equal 36 h 14-50;18-54;22-58: predicted 0.665, observed 0.667 (range 0.000-1.000), kept 1.000
+- n=400 K=2 excl far | equal 4 h 14-18;18-22;22-26;26-30;30-34;34-38;38-42;42-46;46-50;50-54;: predicted 0.088, observed 0.011 (range 0.000-0.121), kept 0.974
+- n=400 K=2 excl far | equal 40 h 14-54;18-58: predicted 0.499, observed 0.498 (range 0.000-0.996), kept 1.000
+- n=400 K=2 excl far | equal 44 h 14-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=400 K=2 excl far | equal 8 h 14-22;18-26;22-30;26-34;30-38;34-42;38-46;42-50;46-54;50-58: predicted 0.440, observed 0.496 (range 0.000-1.000), kept 0.975
+- n=400 K=2 excl all | planned (pilot) 14-46: predicted 1.000, observed 0.325 (range 0.325-0.325), kept 0.997
+- n=400 K=2 excl all | max-min separation 18-54: predicted 0.999, observed 1.000 (range 1.000-1.000), kept 1.000
+- n=400 K=2 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-1.000), kept 1.000
+- n=400 K=2 excl all | equal 12 h 14-26;18-30;22-34;26-38;30-42;34-46;38-50;42-54;46-58: predicted 0.004, observed 0.001 (range 0.000-0.010), kept 0.963
+- n=400 K=2 excl all | equal 16 h 14-30;18-34;22-38;26-42;30-46;34-50;38-54;42-58: predicted 0.000, observed 0.001 (range 0.000-0.008), kept 0.974
+- n=400 K=2 excl all | equal 20 h 14-34;18-38;22-42;26-46;30-50;34-54;38-58: predicted 0.007, observed 0.005 (range 0.000-0.018), kept 0.981
+- n=400 K=2 excl all | equal 24 h 14-38;18-42;22-46;26-50;30-54;34-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.978
+- n=400 K=2 excl all | equal 28 h 14-42;18-46;22-50;26-54;30-58: predicted 0.094, observed 0.028 (range 0.000-0.114), kept 1.000
+- n=400 K=2 excl all | equal 32 h 14-46;18-50;22-54;26-58: predicted 0.501, observed 0.477 (range 0.000-0.997), kept 0.999
+- n=400 K=2 excl all | equal 36 h 14-50;18-54;22-58: predicted 0.662, observed 0.664 (range 0.000-1.000), kept 1.000
+- n=400 K=2 excl all | equal 4 h 14-18;18-22;22-26;26-30;30-34;34-38;38-42;42-46;46-50;50-54;: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.974
+- n=400 K=2 excl all | equal 40 h 14-54;18-58: predicted 0.499, observed 0.498 (range 0.000-0.996), kept 1.000
+- n=400 K=2 excl all | equal 44 h 14-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 1.000
+- n=400 K=2 excl all | equal 8 h 14-22;18-26;22-30;26-34;30-38;34-42;38-46;42-50;46-54;50-58: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.975
+- n=400 K=3 excl far | planned (pilot) 14-50-54: predicted 1.000, observed 1.000 (range 1.000-1.000), kept 1.000
+- n=400 K=3 excl far | max-min separation 14-18-54: predicted 0.999, observed 1.000 (range 1.000-1.000), kept 1.000
+- n=400 K=3 excl far | all schedules (median) : predicted 0.132, observed 0.090 (range 0.000-1.000), kept 1.000
+- n=400 K=3 excl far | equal 12 h 14-26-38;18-30-42;22-34-46;26-38-50;30-42-54;34-46-58: predicted 0.633, observed 0.643 (range 0.000-1.000), kept 0.958
+- n=400 K=3 excl far | equal 16 h 14-30-46;18-34-50;22-38-54;26-42-58: predicted 0.495, observed 0.300 (range 0.000-1.000), kept 0.971
+- n=400 K=3 excl far | equal 20 h 14-34-54;18-38-58: predicted 0.493, observed 0.422 (range 0.000-0.844), kept 1.000
+- n=400 K=3 excl far | equal 4 h 14-18-22;18-22-26;22-26-30;26-30-34;30-34-38;34-38-42;38-42-: predicted 0.288, observed 0.411 (range 0.000-1.000), kept 0.974
+- n=400 K=3 excl far | equal 8 h 14-22-30;18-26-34;22-30-38;26-34-42;30-38-46;34-42-50;38-46-: predicted 0.509, observed 0.500 (range 0.000-1.000), kept 0.956
+- n=400 K=3 excl all | planned (pilot) 14-50-54: predicted 1.000, observed 0.990 (range 0.990-0.990), kept 1.000
+- n=400 K=3 excl all | max-min separation 14-18-54: predicted 0.999, observed 1.000 (range 1.000-1.000), kept 1.000
+- n=400 K=3 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-1.000), kept 1.000
+- n=400 K=3 excl all | equal 12 h 14-26-38;18-30-42;22-34-46;26-38-50;30-42-54;34-46-58: predicted 0.011, observed 0.090 (range 0.000-0.494), kept 0.958
+- n=400 K=3 excl all | equal 16 h 14-30-46;18-34-50;22-38-54;26-42-58: predicted 0.405, observed 0.227 (range 0.000-0.898), kept 0.971
+- n=400 K=3 excl all | equal 20 h 14-34-54;18-38-58: predicted 0.493, observed 0.422 (range 0.000-0.844), kept 1.000
+- n=400 K=3 excl all | equal 4 h 14-18-22;18-22-26;22-26-30;26-30-34;30-34-38;34-38-42;38-42-: predicted 0.000, observed 0.001 (range 0.000-0.014), kept 0.974
+- n=400 K=3 excl all | equal 8 h 14-22-30;18-26-34;22-30-38;26-34-42;30-38-46;34-42-50;38-46-: predicted 0.000, observed 0.000 (range 0.000-0.000), kept 0.956
+- n=400 K=4 excl far | planned (pilot) 14-18-50-54: predicted 1.000, observed 1.000 (range 1.000-1.000), kept 1.000
+- n=400 K=4 excl far | max-min separation 14-18-50-54: predicted 1.000, observed 1.000 (range 1.000-1.000), kept 1.000
+- n=400 K=4 excl far | all schedules (median) : predicted 0.368, observed 0.378 (range 0.000-1.000), kept 1.000
+- n=400 K=4 excl far | equal 12 h 14-26-38-50;18-30-42-54;22-34-46-58: predicted 0.666, observed 0.633 (range 0.000-1.000), kept 0.967
+- n=400 K=4 excl far | equal 4 h 14-18-22-26;18-22-26-30;22-26-30-34;26-30-34-38;30-34-38-42;: predicted 0.540, observed 0.685 (range 0.000-1.000), kept 0.962
+- n=400 K=4 excl far | equal 8 h 14-22-30-38;18-26-34-42;22-30-38-46;26-34-42-50;30-38-46-54;: predicted 0.501, observed 0.475 (range 0.000-1.000), kept 0.949
+- n=400 K=4 excl all | planned (pilot) 14-18-50-54: predicted 1.000, observed 1.000 (range 1.000-1.000), kept 1.000
+- n=400 K=4 excl all | max-min separation 14-18-50-54: predicted 1.000, observed 1.000 (range 1.000-1.000), kept 1.000
+- n=400 K=4 excl all | all schedules (median) : predicted 0.000, observed 0.000 (range 0.000-1.000), kept 1.000
+- n=400 K=4 excl all | equal 12 h 14-26-38-50;18-30-42-54;22-34-46-58: predicted 0.654, observed 0.596 (range 0.000-0.902), kept 0.967
+- n=400 K=4 excl all | equal 4 h 14-18-22-26;18-22-26-30;22-26-30-34;26-30-34-38;30-34-38-42;: predicted 0.000, observed 0.001 (range 0.000-0.006), kept 0.962
+- n=400 K=4 excl all | equal 8 h 14-22-30-38;18-26-34-42;22-30-38-46;26-34-42-50;30-38-46-54;: predicted 0.024, observed 0.033 (range 0.000-0.105), kept 0.949
+
+## Fly plates: dispersion of plate statistics within a time of day (1 = sampling noise only)
+- LD dynamic mean: D/df = 35.78 (df 60)
+- LD dynamic axis: D/df = 6.20 (df 60)
+- LD pca mean: D/df = 13.65 (df 60)
+- LD pca axis: D/df = 7.90 (df 60)
+- DD dynamic mean: D/df = 8.84 (df 80)
+- DD dynamic axis: D/df = 4.19 (df 80)
+- DD pca mean: D/df = 7.77 (df 80)
+- DD pca axis: D/df = 3.28 (df 80)
+
+## Fly single-plate experiments (one plate per time of day)
+- LD dynamic mean: median 14.84 [-7.50, 19.58], median |error| 1.93, within 3 deg/h 0.712
+- LD dynamic axis: median -0.53 [-2.10, 1.48], median |error| 15.54, within 3 deg/h 0.000
+- LD pca mean: median 14.81 [-7.50, 17.35], median |error| 1.29, within 3 deg/h 0.781
+- LD pca axis: median 1.50 [0.26, 3.02], median |error| 13.50, within 3 deg/h 0.000
+- DD dynamic mean: median 15.71 [12.77, 21.90], median |error| 1.29, within 3 deg/h 0.718
+- DD dynamic axis: median 2.22 [-5.58, 35.66], median |error| 13.17, within 3 deg/h 0.015
+- DD pca mean: median 15.83 [12.13, 24.86], median |error| 1.68, within 3 deg/h 0.660
+- DD pca axis: median 1.68 [-2.68, 6.82], median |error| 13.32, within 3 deg/h 0.000

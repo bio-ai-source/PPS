@@ -1,0 +1,471 @@
+panel,quantity,series,x_name,x,y_units,y
+c,angular information per visit,visit 3 earlier,time,0.0,q_k,214.3034311699049
+c,angular information per visit,visit 3 earlier,time,0.3333333333333333,q_k,63.07112347963426
+c,angular information per visit,visit 3 earlier,time,0.5,q_k,34.46093936245156
+c,angular information per visit,visit 3 earlier,time,1.0,q_k,5.670867441009576
+c,closest-law KL divergence,equal spacing,rate_difference,0.0,nats,0.0
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.0,nats,0.0
+c,closest-law KL divergence,equal spacing,rate_difference,0.06283185307179587,nats,0.03148190706953559
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.06283185307179587,nats,0.030027549885693876
+c,closest-law KL divergence,equal spacing,rate_difference,0.12566370614359174,nats,0.12577249121441186
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.12566370614359174,nats,0.11998922312549777
+c,closest-law KL divergence,equal spacing,rate_difference,0.1884955592153876,nats,0.2824070429128033
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.1884955592153876,nats,0.26952286039660583
+c,closest-law KL divergence,equal spacing,rate_difference,0.25132741228718347,nats,0.5006133881682362
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.25132741228718347,nats,0.47802742762264094
+c,closest-law KL divergence,equal spacing,rate_difference,0.3141592653589793,nats,0.7793154117615374
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.3141592653589793,nats,0.7446668573691285
+c,closest-law KL divergence,equal spacing,rate_difference,0.3769911184307752,nats,1.117138010783409
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.3769911184307752,nats,1.0683754149349927
+c,closest-law KL divergence,equal spacing,rate_difference,0.4398229715025711,nats,1.512413499626567
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.4398229715025711,nats,1.4478645766459222
+c,closest-law KL divergence,equal spacing,rate_difference,0.5026548245743669,nats,1.9631894938888192
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.5026548245743669,nats,1.8816314033676445
+c,closest-law KL divergence,equal spacing,rate_difference,0.5654866776461628,nats,2.4672383069634307
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.5654866776461628,nats,2.3679683870554458
+c,closest-law KL divergence,equal spacing,rate_difference,0.6283185307179586,nats,3.0220678993506516
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.6283185307179586,nats,2.9049747420568623
+c,closest-law KL divergence,equal spacing,rate_difference,0.6911503837897546,nats,3.6249344267079553
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.6911503837897546,nats,3.490569105692326
+c,closest-law KL divergence,equal spacing,rate_difference,0.7539822368615504,nats,4.2728564380525205
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.7539822368615504,nats,4.122503604149909
+c,closest-law KL divergence,equal spacing,rate_difference,0.8168140899333463,nats,4.962630779894298
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.8168140899333463,nats,4.798379229736412
+c,closest-law KL divergence,equal spacing,rate_difference,0.8796459430051422,nats,5.690850264816011
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.8796459430051422,nats,5.5156624638217995
+c,closest-law KL divergence,equal spacing,rate_difference,0.942477796076938,nats,6.453923163360944
+c,closest-law KL divergence,visit 3 earlier,rate_difference,0.942477796076938,nats,6.2717030662035
+c,closest-law KL divergence,equal spacing,rate_difference,1.0053096491487339,nats,7.248094575087794
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.0053096491487339,nats,7.063752935934168
+c,closest-law KL divergence,equal spacing,rate_difference,1.0681415022205298,nats,8.069469727162538
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.0681415022205298,nats,7.888985930777609
+c,closest-law KL divergence,equal spacing,rate_difference,1.1309733552923256,nats,8.914039235562209
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.1309733552923256,nats,8.744518512324904
+c,closest-law KL divergence,equal spacing,rate_difference,1.1938052083641215,nats,9.777706343405715
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.1938052083641215,nats,9.627431061448393
+c,closest-law KL divergence,equal spacing,rate_difference,1.2566370614359172,nats,10.656316121571273
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.2566370614359172,nats,10.534789684345107
+c,closest-law KL divergence,equal spacing,rate_difference,1.3194689145077132,nats,11.54568657711272
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.3194689145077132,nats,11.463668303219443
+c,closest-law KL divergence,equal spacing,rate_difference,1.3823007675795091,nats,12.44164156374048
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.3823007675795091,nats,12.411170798146332
+c,closest-law KL divergence,equal spacing,rate_difference,1.4451326206513049,nats,13.340045324875755
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.4451326206513049,nats,13.374452938506959
+c,closest-law KL divergence,equal spacing,rate_difference,1.5079644737231008,nats,14.23683842324945
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.5079644737231008,nats,14.350743814476358
+c,closest-law KL divergence,equal spacing,rate_difference,1.5707963267948968,nats,15.128074722364557
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.5707963267948968,nats,15.337366452458909
+c,closest-law KL divergence,equal spacing,rate_difference,1.6336281798666925,nats,16.009958986260234
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.6336281798666925,nats,16.331757274409277
+c,closest-law KL divergence,equal spacing,rate_difference,1.6964600329384885,nats,16.878884558288053
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.6964600329384885,nats,17.33148404110731
+c,closest-law KL divergence,equal spacing,rate_difference,1.7592918860102844,nats,17.73147047208938
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.7592918860102844,nats,18.33426190525431
+c,closest-law KL divergence,equal spacing,rate_difference,1.8221237390820801,nats,18.564597245409548
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.8221237390820801,nats,19.33796719333864
+c,closest-law KL divergence,equal spacing,rate_difference,1.884955592153876,nats,19.375440518094152
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.884955592153876,nats,20.340648537123524
+c,closest-law KL divergence,equal spacing,rate_difference,1.9477874452256718,nats,20.161501628969834
+c,closest-law KL divergence,visit 3 earlier,rate_difference,1.9477874452256718,nats,21.34053498770026
+c,closest-law KL divergence,equal spacing,rate_difference,2.0106192982974678,nats,20.920634192058113
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.0106192982974678,nats,22.336040768367976
+c,closest-law KL divergence,equal spacing,rate_difference,2.0734511513692637,nats,21.65106573980534
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.0734511513692637,nats,23.325766357758404
+c,closest-law KL divergence,equal spacing,rate_difference,2.1362830044410597,nats,22.351413557006342
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.1362830044410597,nats,24.30849564168982
+c,closest-law KL divergence,equal spacing,rate_difference,2.199114857512855,nats,23.02069393806743
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.199114857512855,nats,25.283188930676694
+c,closest-law KL divergence,equal spacing,rate_difference,2.261946710584651,nats,23.658324262284154
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.261946710584651,nats,26.248971708688153
+c,closest-law KL divergence,equal spacing,rate_difference,2.324778563656447,nats,24.264117492153826
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.324778563656447,nats,27.20511905592032
+c,closest-law KL divergence,equal spacing,rate_difference,2.387610416728243,nats,24.83826894868335
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.387610416728243,nats,28.151035771865082
+c,closest-law KL divergence,equal spacing,rate_difference,2.450442269800039,nats,25.38133549102511
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.450442269800039,nats,29.086232312410626
+c,closest-law KL divergence,equal spacing,rate_difference,2.5132741228718345,nats,25.89420750818868
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.5132741228718345,nats,30.010296743704966
+c,closest-law KL divergence,equal spacing,rate_difference,2.5761059759436304,nats,26.378074399177596
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.5761059759436304,nats,30.922863003980254
+c,closest-law KL divergence,equal spacing,rate_difference,2.6389378290154264,nats,26.834384456428072
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.6389378290154264,nats,31.82357585105051
+c,closest-law KL divergence,equal spacing,rate_difference,2.7017696820872223,nats,27.264800260258628
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.7017696820872223,nats,32.71205295731608
+c,closest-law KL divergence,equal spacing,rate_difference,2.7646015351590183,nats,27.671150827873127
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.7646015351590183,nats,33.587844696638946
+c,closest-law KL divergence,equal spacing,rate_difference,2.8274333882308142,nats,28.055381833388367
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.8274333882308142,nats,34.45039225066252
+c,closest-law KL divergence,equal spacing,rate_difference,2.8902652413026098,nats,28.419505225180345
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.8902652413026098,nats,35.29898474983634
+c,closest-law KL divergence,equal spacing,rate_difference,2.9530970943744057,nats,28.76554951862274
+c,closest-law KL divergence,visit 3 earlier,rate_difference,2.9530970943744057,nats,36.132716261816014
+c,closest-law KL divergence,equal spacing,rate_difference,3.0159289474462017,nats,29.095511945288827
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.0159289474462017,nats,36.95044355341111
+c,closest-law KL divergence,equal spacing,rate_difference,3.0787608005179976,nats,29.411313505904175
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.0787608005179976,nats,37.75074568870268
+c,closest-law KL divergence,equal spacing,rate_difference,3.1415926535897936,nats,29.714757816916464
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.1415926535897936,nats,38.531886691636345
+c,closest-law KL divergence,equal spacing,rate_difference,3.204424506661589,nats,30.007494472294997
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.204424506661589,nats,39.291782700443115
+c,closest-law KL divergence,equal spacing,rate_difference,3.267256359733385,nats,30.29098747434402
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.267256359733385,nats,40.027975273344076
+c,closest-law KL divergence,equal spacing,rate_difference,3.330088212805181,nats,30.566489128812343
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.330088212805181,nats,40.73761276241681
+c,closest-law KL divergence,equal spacing,rate_difference,3.392920065876977,nats,30.835019656532
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.392920065876977,nats,41.41744193634798
+c,closest-law KL divergence,equal spacing,rate_difference,3.455751918948773,nats,31.097352649524105
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.455751918948773,nats,42.06381226897181
+c,closest-law KL divergence,equal spacing,rate_difference,3.518583772020569,nats,31.354006394677945
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.518583772020569,nats,42.67269546608042
+c,closest-law KL divergence,equal spacing,rate_difference,3.5814156250923643,nats,31.605241001273004
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.5814156250923643,nats,43.239722804558916
+c,closest-law KL divergence,equal spacing,rate_difference,3.6442474781641603,nats,31.851061196655618
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.6442474781641603,nats,43.76024261395764
+c,closest-law KL divergence,equal spacing,rate_difference,3.7070793312359562,nats,32.091224593093706
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.7070793312359562,nats,44.2293996409792
+c,closest-law KL divergence,equal spacing,rate_difference,3.769911184307752,nats,32.325255173470175
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.769911184307752,nats,44.64223701200584
+c,closest-law KL divergence,equal spacing,rate_difference,3.832743037379548,nats,32.552461689284016
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.832743037379548,nats,44.9938199971082
+c,closest-law KL divergence,equal spacing,rate_difference,3.8955748904513436,nats,32.7719606071276
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.8955748904513436,nats,45.279378806491216
+c,closest-law KL divergence,equal spacing,rate_difference,3.9584067435231396,nats,32.9827031760493
+c,closest-law KL divergence,visit 3 earlier,rate_difference,3.9584067435231396,nats,45.49446535434077
+c,closest-law KL divergence,equal spacing,rate_difference,4.0212385965949355,nats,33.18350611596815
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.0212385965949355,nats,45.63511657430895
+c,closest-law KL divergence,equal spacing,rate_difference,4.084070449666731,nats,33.37308534624441
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.084070449666731,nats,45.6980148518935
+c,closest-law KL divergence,equal spacing,rate_difference,4.1469023027385274,nats,33.55009208522559
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.1469023027385274,nats,45.680634895695626
+c,closest-law KL divergence,equal spacing,rate_difference,4.209734155810323,nats,33.71315055976664
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.209734155810323,nats,45.58136629883907
+c,closest-law KL divergence,equal spacing,rate_difference,4.272566008882119,nats,33.86089647408101
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.272566008882119,nats,45.399602368672404
+c,closest-law KL divergence,equal spacing,rate_difference,4.335397861953915,nats,33.99201530729537
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.335397861953915,nats,45.13578847895964
+c,closest-law KL divergence,equal spacing,rate_difference,4.39822971502571,nats,34.1052794474528
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.39822971502571,nats,44.79142687125678
+c,closest-law KL divergence,equal spacing,rate_difference,4.461061568097507,nats,34.19958313554664
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.461061568097507,nats,44.36903890824982
+c,closest-law KL divergence,equal spacing,rate_difference,4.523893421169302,nats,34.27397419495995
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.523893421169302,nats,43.872089575677485
+c,closest-law KL divergence,equal spacing,rate_difference,4.586725274241099,nats,34.32768156615687
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.586725274241099,nats,43.3048819408333
+c,closest-law KL divergence,equal spacing,rate_difference,4.649557127312894,nats,34.36013775745995
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.649557127312894,nats,42.67243093461763
+c,closest-law KL divergence,equal spacing,rate_difference,4.71238898038469,nats,34.37099546032192
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.71238898038469,nats,41.98032615378846
+c,closest-law KL divergence,equal spacing,rate_difference,4.775220833456486,nats,34.36013775745995
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.775220833456486,nats,41.23459256682153
+c,closest-law KL divergence,equal spacing,rate_difference,4.838052686528282,nats,34.32768156615687
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.838052686528282,nats,40.44155640478676
+c,closest-law KL divergence,equal spacing,rate_difference,4.900884539600078,nats,34.27397419495995
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.900884539600078,nats,39.607721533305075
+c,closest-law KL divergence,equal spacing,rate_difference,4.9637163926718735,nats,34.19958313554664
+c,closest-law KL divergence,visit 3 earlier,rate_difference,4.9637163926718735,nats,38.73965959247125
+c,closest-law KL divergence,equal spacing,rate_difference,5.026548245743669,nats,34.10527944745281
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.026548245743669,nats,37.84391541580092
+c,closest-law KL divergence,equal spacing,rate_difference,5.089380098815465,nats,33.99201530729536
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.089380098815465,nats,36.92692783735418
+c,closest-law KL divergence,equal spacing,rate_difference,5.152211951887261,nats,33.86089647408102
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.152211951887261,nats,35.994965008045725
+c,closest-law KL divergence,equal spacing,rate_difference,5.215043804959057,nats,33.71315055976664
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.215043804959057,nats,35.05407273726114
+c,closest-law KL divergence,equal spacing,rate_difference,5.277875658030853,nats,33.55009208522559
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.277875658030853,nats,34.11003408525778
+c,closest-law KL divergence,equal spacing,rate_difference,5.340707511102649,nats,33.37308534624441
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.340707511102649,nats,33.16833837364379
+c,closest-law KL divergence,equal spacing,rate_difference,5.403539364174445,nats,33.18350611596815
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.403539364174445,nats,32.234157877923906
+c,closest-law KL divergence,equal spacing,rate_difference,5.46637121724624,nats,32.9827031760493
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.46637121724624,nats,31.312330653153946
+c,closest-law KL divergence,equal spacing,rate_difference,5.529203070318037,nats,32.771960607127596
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.529203070318037,nats,30.407348172605325
+c,closest-law KL divergence,equal spacing,rate_difference,5.592034923389832,nats,32.552461689284016
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.592034923389832,nats,29.52334669660382
+c,closest-law KL divergence,equal spacing,rate_difference,5.6548667764616285,nats,32.32525517347018
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.6548667764616285,nats,28.664101513564844
+c,closest-law KL divergence,equal spacing,rate_difference,5.717698629533424,nats,32.091224593093706
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.717698629533424,nats,27.833023396377985
+c,closest-law KL divergence,equal spacing,rate_difference,5.7805304826052195,nats,31.851061196655614
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.7805304826052195,nats,27.033156789977504
+c,closest-law KL divergence,equal spacing,rate_difference,5.843362335677016,nats,31.605241001273004
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.843362335677016,nats,26.26717938968874
+c,closest-law KL divergence,equal spacing,rate_difference,5.906194188748811,nats,31.354006394677945
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.906194188748811,nats,25.537402886730096
+c,closest-law KL divergence,equal spacing,rate_difference,5.969026041820608,nats,31.097352649524105
+c,closest-law KL divergence,visit 3 earlier,rate_difference,5.969026041820608,nats,24.845774750264514
+c,closest-law KL divergence,equal spacing,rate_difference,6.031857894892403,nats,30.83501965653199
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.031857894892403,nats,24.19388098822359
+c,closest-law KL divergence,equal spacing,rate_difference,6.094689747964199,nats,30.56648912881235
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.094689747964199,nats,23.582949885280826
+c,closest-law KL divergence,equal spacing,rate_difference,6.157521601035995,nats,30.290987474344014
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.157521601035995,nats,23.01385675897957
+c,closest-law KL divergence,equal spacing,rate_difference,6.220353454107791,nats,30.007494472295
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.220353454107791,nats,22.487129806798446
+c,closest-law KL divergence,equal spacing,rate_difference,6.283185307179587,nats,29.714757816916453
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.283185307179587,nats,22.00295714000981
+c,closest-law KL divergence,equal spacing,rate_difference,6.346017160251383,nats,29.41131350590417
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.346017160251383,nats,21.561195116198583
+c,closest-law KL divergence,equal spacing,rate_difference,6.408849013323178,nats,29.09551194528884
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.408849013323178,nats,21.161378092419945
+c,closest-law KL divergence,equal spacing,rate_difference,6.4716808663949745,nats,28.765549518622738
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.4716808663949745,nats,20.80272972592841
+c,closest-law KL divergence,equal spacing,rate_difference,6.53451271946677,nats,28.41950522518035
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.53451271946677,nats,20.48417594956582
+c,closest-law KL divergence,equal spacing,rate_difference,6.597344572538566,nats,28.055381833388367
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.597344572538566,nats,20.204359744292073
+c,closest-law KL divergence,equal spacing,rate_difference,6.660176425610362,nats,27.671150827873134
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.660176425610362,nats,19.961657821746844
+c,closest-law KL divergence,equal spacing,rate_difference,6.7230082786821574,nats,27.264800260258628
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.7230082786821574,nats,19.754199314696823
+c,closest-law KL divergence,equal spacing,rate_difference,6.785840131753954,nats,26.834384456428072
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.785840131753954,nats,19.579886552157852
+c,closest-law KL divergence,equal spacing,rate_difference,6.848671984825749,nats,26.378074399177596
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.848671984825749,nats,19.436417968218382
+c,closest-law KL divergence,equal spacing,rate_difference,6.911503837897546,nats,25.894207508188686
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.911503837897546,nats,19.321313158483374
+c,closest-law KL divergence,equal spacing,rate_difference,6.974335690969341,nats,25.3813354910251
+c,closest-law KL divergence,visit 3 earlier,rate_difference,6.974335690969341,nats,19.231940055082315
+c,closest-law KL divergence,equal spacing,rate_difference,7.037167544041138,nats,24.83826894868335
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.037167544041138,nats,19.165544140067485
+c,closest-law KL divergence,equal spacing,rate_difference,7.099999397112933,nats,24.26411749215382
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.099999397112933,nats,19.119279557871696
+c,closest-law KL divergence,equal spacing,rate_difference,7.162831250184729,nats,23.658324262284168
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.162831250184729,nats,19.09024192092194
+c,closest-law KL divergence,equal spacing,rate_difference,7.225663103256525,nats,23.020693938067428
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.225663103256525,nats,19.075502529782646
+c,closest-law KL divergence,equal spacing,rate_difference,7.288494956328321,nats,22.351413557006342
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.288494956328321,nats,19.072143652345535
+c,closest-law KL divergence,equal spacing,rate_difference,7.351326809400117,nats,21.651065739805322
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.351326809400117,nats,19.077294428410696
+c,closest-law KL divergence,equal spacing,rate_difference,7.4141586624719125,nats,20.920634192058124
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.4141586624719125,nats,19.088166890126537
+c,closest-law KL divergence,equal spacing,rate_difference,7.476990515543708,nats,20.161501628969845
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.476990515543708,nats,19.102091519474172
+c,closest-law KL divergence,equal spacing,rate_difference,7.539822368615504,nats,19.375440518094155
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.539822368615504,nats,19.116551706085943
+c,closest-law KL divergence,equal spacing,rate_difference,7.6026542216873,nats,18.56459724540956
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.6026542216873,nats,19.129216427142534
+c,closest-law KL divergence,equal spacing,rate_difference,7.665486074759096,nats,17.73147047208938
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.665486074759096,nats,19.137970450648737
+c,closest-law KL divergence,equal spacing,rate_difference,7.728317927830892,nats,16.878884558288053
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.728317927830892,nats,19.14094136809834
+c,closest-law KL divergence,equal spacing,rate_difference,7.791149780902687,nats,16.009958986260234
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.791149780902687,nats,19.136522795297818
+c,closest-law KL divergence,equal spacing,rate_difference,7.853981633974484,nats,15.128074722364552
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.853981633974484,nats,19.123393142206645
+c,closest-law KL divergence,equal spacing,rate_difference,7.916813487046279,nats,14.23683842324944
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.916813487046279,nats,19.100529443421333
+c,closest-law KL divergence,equal spacing,rate_difference,7.979645340118076,nats,13.340045324875744
+c,closest-law KL divergence,visit 3 earlier,rate_difference,7.979645340118076,nats,19.06721585763886
+c,closest-law KL divergence,equal spacing,rate_difference,8.042477193189871,nats,12.441641563740474
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.042477193189871,nats,19.023046582309796
+c,closest-law KL divergence,equal spacing,rate_difference,8.105309046261667,nats,11.545686577112733
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.105309046261667,nats,18.967923082208905
+c,closest-law KL divergence,equal spacing,rate_difference,8.168140899333462,nats,10.656316121571283
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.168140899333462,nats,18.90204569003666
+c,closest-law KL divergence,equal spacing,rate_difference,8.23097275240526,nats,9.777706343405708
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.23097275240526,nats,18.825899795044684
+c,closest-law KL divergence,equal spacing,rate_difference,8.293804605477055,nats,8.914039235562202
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.293804605477055,nats,18.740236983806135
+c,closest-law KL divergence,equal spacing,rate_difference,8.35663645854885,nats,8.069469727162543
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.35663645854885,nats,18.646051628235202
+c,closest-law KL divergence,equal spacing,rate_difference,8.419468311620646,nats,7.248094575087799
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.419468311620646,nats,18.54455352385774
+c,closest-law KL divergence,equal spacing,rate_difference,8.482300164692441,nats,6.4539231633609475
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.482300164692441,nats,18.43713726210335
+c,closest-law KL divergence,equal spacing,rate_difference,8.545132017764239,nats,5.690850264815996
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.545132017764239,nats,18.325349072082886
+c,closest-law KL divergence,equal spacing,rate_difference,8.607963870836034,nats,4.9626307798942975
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.607963870836034,nats,18.2108518900764
+c,closest-law KL divergence,equal spacing,rate_difference,8.67079572390783,nats,4.272856438052519
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.67079572390783,nats,18.095389410785717
+c,closest-law KL divergence,equal spacing,rate_difference,8.733627576979625,nats,3.624934426707954
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.733627576979625,nats,17.98074984678834
+c,closest-law KL divergence,equal spacing,rate_difference,8.79645943005142,nats,3.022067899350662
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.79645943005142,nats,17.868730076058895
+c,closest-law KL divergence,equal spacing,rate_difference,8.859291283123218,nats,2.467238306963427
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.859291283123218,nats,17.76110079691394
+c,closest-law KL divergence,equal spacing,rate_difference,8.922123136195014,nats,1.9631894938888155
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.922123136195014,nats,17.659573240347868
+c,closest-law KL divergence,equal spacing,rate_difference,8.984954989266809,nats,1.5124134996265641
+c,closest-law KL divergence,visit 3 earlier,rate_difference,8.984954989266809,nats,17.56576791618969
+c,closest-law KL divergence,equal spacing,rate_difference,9.047786842338605,nats,1.1171380107834126
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.047786842338605,nats,17.481185795926027
+c,closest-law KL divergence,equal spacing,rate_difference,9.1106186954104,nats,0.7793154117615406
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.1106186954104,nats,17.407182264698264
+c,closest-law KL divergence,equal spacing,rate_difference,9.173450548482197,nats,0.5006133881682332
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.173450548482197,nats,17.344944110298755
+c,closest-law KL divergence,equal spacing,rate_difference,9.236282401553993,nats,0.282407042912801
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.236282401553993,nats,17.29546975947545
+c,closest-law KL divergence,equal spacing,rate_difference,9.299114254625788,nats,0.1257724912144124
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.299114254625788,nats,17.259552922194043
+c,closest-law KL divergence,equal spacing,rate_difference,9.361946107697584,nats,0.03148190706953588
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.361946107697584,nats,17.237769762660328
+c,closest-law KL divergence,equal spacing,rate_difference,9.42477796076938,nats,1.3020500635547354e-30
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.42477796076938,nats,17.23046968122578
+c,closest-law KL divergence,equal spacing,rate_difference,9.487609813841177,nats,0.03148190706953669
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.487609813841177,nats,17.237769762660328
+c,closest-law KL divergence,equal spacing,rate_difference,9.550441666912972,nats,0.125772491214412
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.550441666912972,nats,17.259552922194043
+c,closest-law KL divergence,equal spacing,rate_difference,9.613273519984768,nats,0.2824070429128034
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.613273519984768,nats,17.29546975947545
+c,closest-law KL divergence,equal spacing,rate_difference,9.676105373056563,nats,0.5006133881682363
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.676105373056563,nats,17.344944110298755
+c,closest-law KL divergence,equal spacing,rate_difference,9.738937226128359,nats,0.7793154117615326
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.738937226128359,nats,17.407182264698257
+c,closest-law KL divergence,equal spacing,rate_difference,9.801769079200156,nats,1.1171380107834115
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.801769079200156,nats,17.481185795926024
+c,closest-law KL divergence,equal spacing,rate_difference,9.864600932271951,nats,1.5124134996265695
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.864600932271951,nats,17.56576791618969
+c,closest-law KL divergence,equal spacing,rate_difference,9.927432785343747,nats,1.9631894938888215
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.927432785343747,nats,17.65957324034787
+c,closest-law KL divergence,equal spacing,rate_difference,9.990264638415542,nats,2.4672383069634245
+c,closest-law KL divergence,visit 3 earlier,rate_difference,9.990264638415542,nats,17.76110079691394
+c,closest-law KL divergence,equal spacing,rate_difference,10.053096491487338,nats,3.022067899350646
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.053096491487338,nats,17.868730076058892
+c,closest-law KL divergence,equal spacing,rate_difference,10.115928344559135,nats,3.6249344267079615
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.115928344559135,nats,17.98074984678834
+c,closest-law KL divergence,equal spacing,rate_difference,10.17876019763093,nats,4.272856438052528
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.17876019763093,nats,18.095389410785714
+c,closest-law KL divergence,equal spacing,rate_difference,10.241592050702726,nats,4.962630779894294
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.241592050702726,nats,18.21085189007639
+c,closest-law KL divergence,equal spacing,rate_difference,10.304423903774522,nats,5.690850264816006
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.304423903774522,nats,18.32534907208289
+c,closest-law KL divergence,equal spacing,rate_difference,10.367255756846319,nats,6.453923163360958
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.367255756846319,nats,18.437137262103345
+c,closest-law KL divergence,equal spacing,rate_difference,10.430087609918115,nats,7.248094575087807
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.430087609918115,nats,18.54455352385774
+c,closest-law KL divergence,equal spacing,rate_difference,10.49291946298991,nats,8.069469727162536
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.49291946298991,nats,18.64605162823519
+c,closest-law KL divergence,equal spacing,rate_difference,10.555751316061706,nats,8.91403923556221
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.555751316061706,nats,18.740236983806128
+c,closest-law KL divergence,equal spacing,rate_difference,10.618583169133501,nats,9.777706343405713
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.618583169133501,nats,18.82589979504468
+c,closest-law KL divergence,equal spacing,rate_difference,10.681415022205298,nats,10.656316121571296
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.681415022205298,nats,18.90204569003666
+c,closest-law KL divergence,equal spacing,rate_difference,10.744246875277094,nats,11.545686577112727
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.744246875277094,nats,18.96792308220889
+c,closest-law KL divergence,equal spacing,rate_difference,10.80707872834889,nats,12.441641563740484
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.80707872834889,nats,19.023046582309796
+c,closest-law KL divergence,equal spacing,rate_difference,10.869910581420685,nats,13.34004532487576
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.869910581420685,nats,19.06721585763886
+c,closest-law KL divergence,equal spacing,rate_difference,10.93274243449248,nats,14.236838423249436
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.93274243449248,nats,19.10052944342133
+c,closest-law KL divergence,equal spacing,rate_difference,10.995574287564278,nats,15.128074722364564
+c,closest-law KL divergence,visit 3 earlier,rate_difference,10.995574287564278,nats,19.123393142206638
+c,closest-law KL divergence,equal spacing,rate_difference,11.058406140636073,nats,16.00995898626024
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.058406140636073,nats,19.136522795297815
+c,closest-law KL divergence,equal spacing,rate_difference,11.121237993707869,nats,16.878884558288057
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.121237993707869,nats,19.140941368098332
+c,closest-law KL divergence,equal spacing,rate_difference,11.184069846779664,nats,17.731470472089374
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.184069846779664,nats,19.137970450648723
+c,closest-law KL divergence,equal spacing,rate_difference,11.24690169985146,nats,18.564597245409544
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.24690169985146,nats,19.129216427142527
+c,closest-law KL divergence,equal spacing,rate_difference,11.309733552923257,nats,19.37544051809416
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.309733552923257,nats,19.11655170608592
+c,closest-law KL divergence,equal spacing,rate_difference,11.372565405995053,nats,20.161501628969848
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.372565405995053,nats,19.102091519474175
+c,closest-law KL divergence,equal spacing,rate_difference,11.435397259066848,nats,20.920634192058106
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.435397259066848,nats,19.08816689012652
+c,closest-law KL divergence,equal spacing,rate_difference,11.498229112138644,nats,21.651065739805333
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.498229112138644,nats,19.07729442841069
+c,closest-law KL divergence,equal spacing,rate_difference,11.561060965210439,nats,22.351413557006335
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.561060965210439,nats,19.072143652345524
+c,closest-law KL divergence,equal spacing,rate_difference,11.623892818282236,nats,23.020693938067456
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.623892818282236,nats,19.075502529782646
+c,closest-law KL divergence,equal spacing,rate_difference,11.686724671354032,nats,23.658324262284157
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.686724671354032,nats,19.090241920921933
+c,closest-law KL divergence,equal spacing,rate_difference,11.749556524425827,nats,24.264117492153826
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.749556524425827,nats,19.11927955787169
+c,closest-law KL divergence,equal spacing,rate_difference,11.812388377497623,nats,24.838268948683357
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.812388377497623,nats,19.16554414006749
+c,closest-law KL divergence,equal spacing,rate_difference,11.875220230569418,nats,25.381335491025094
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.875220230569418,nats,19.231940055082305
+c,closest-law KL divergence,equal spacing,rate_difference,11.938052083641216,nats,25.894207508188682
+c,closest-law KL divergence,visit 3 earlier,rate_difference,11.938052083641216,nats,19.321313158483363
+c,closest-law KL divergence,equal spacing,rate_difference,12.000883936713011,nats,26.378074399177592
+c,closest-law KL divergence,visit 3 earlier,rate_difference,12.000883936713011,nats,19.436417968218365
+c,closest-law KL divergence,equal spacing,rate_difference,12.063715789784807,nats,26.834384456428072
+c,closest-law KL divergence,visit 3 earlier,rate_difference,12.063715789784807,nats,19.57988655215784
+c,closest-law KL divergence,equal spacing,rate_difference,12.126547642856602,nats,27.26480026025862
+c,closest-law KL divergence,visit 3 earlier,rate_difference,12.126547642856602,nats,19.754199314696812
+c,closest-law KL divergence,equal spacing,rate_difference,12.189379495928398,nats,27.671150827873117
+c,closest-law KL divergence,visit 3 earlier,rate_difference,12.189379495928398,nats,19.96165782174682
+c,closest-law KL divergence,equal spacing,rate_difference,12.252211349000195,nats,28.055381833388363
+c,closest-law KL divergence,visit 3 earlier,rate_difference,12.252211349000195,nats,20.204359744292056
+c,closest-law KL divergence,equal spacing,rate_difference,12.31504320207199,nats,28.419505225180355
+c,closest-law KL divergence,visit 3 earlier,rate_difference,12.31504320207199,nats,20.48417594956582
+c,closest-law KL divergence,equal spacing,rate_difference,12.377875055143786,nats,28.76554951862273
+c,closest-law KL divergence,visit 3 earlier,rate_difference,12.377875055143786,nats,20.802729725928398
+c,closest-law KL divergence,equal spacing,rate_difference,12.440706908215581,nats,29.095511945288827
+c,closest-law KL divergence,visit 3 earlier,rate_difference,12.440706908215581,nats,21.161378092419923
+c,closest-law KL divergence,equal spacing,rate_difference,12.503538761287377,nats,29.411313505904168
+c,closest-law KL divergence,visit 3 earlier,rate_difference,12.503538761287377,nats,21.56119511619858
+c,closest-law KL divergence,equal spacing,rate_difference,12.566370614359172,nats,29.714757816916457
+c,closest-law KL divergence,visit 3 earlier,rate_difference,12.566370614359172,nats,22.002957140009798
+c,local information I_e,equal spacing,,,I_e,15.955473831213595
+c,local information I_e,visit 3 earlier,,,I_e,15.217246097598599
+d,cells per visit for 80% exclusion at the 5% level,Near alias,"I_e at 8,000 cells per visit",44.905637069593325,cells,2260916
+d,cells per visit for 80% exclusion at the 5% level,Nonuniform,"I_e at 8,000 cells per visit",55.37520649331143,cells,183
+e,rate errors of at least pi/2,Equal visits,experiments,5000,percent,25.96
+e,"95% Wilson interval, lower end",Equal visits,experiments,5000,percent,24.76357945665956
+e,"95% Wilson interval, upper end",Equal visits,experiments,5000,percent,27.1933316528588
+e,rate errors of at least pi/2,Local information,experiments,5000,percent,19.46
+e,"95% Wilson interval, lower end",Local information,experiments,5000,percent,18.38627862730449
+e,"95% Wilson interval, upper end",Local information,experiments,5000,percent,20.580612607499603
+e,rate errors of at least pi/2,Classical window,experiments,5000,percent,0.44
+e,"95% Wilson interval, lower end",Classical window,experiments,5000,percent,0.2907564752999219
+e,"95% Wilson interval, upper end",Classical window,experiments,5000,percent,0.6653381414941403
+e,rate errors of at least pi/2,Classical mirror,experiments,5000,percent,5.16
+e,"95% Wilson interval, lower end",Classical mirror,experiments,5000,percent,4.580519305269663
+e,"95% Wilson interval, upper end",Classical mirror,experiments,5000,percent,5.808328205163061
+e,rate errors of at least pi/2,Global kappa,experiments,5000,percent,2.94
+e,"95% Wilson interval, lower end",Global kappa,experiments,5000,percent,2.506688068481259
+e,"95% Wilson interval, upper end",Global kappa,experiments,5000,percent,3.4455680385875183
+e,rate errors of at least pi/2,PPS,experiments,5000,percent,0.32
+e,"95% Wilson interval, lower end",PPS,experiments,5000,percent,0.1970727821902371
+e,"95% Wilson interval, upper end",PPS,experiments,5000,percent,0.5192060830706389
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,17.756332332191334,percent,0.0
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,4.080675965806378,percent,80.28
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,15.095067408077256,percent,0.04
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,8.20823300743369,percent,16.54
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,17.479600363642646,percent,0.04
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,3.277667372158504,percent,56.48
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,15.502567928323273,percent,2.16
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,13.82474789435453,percent,5.56
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,13.478613761191056,percent,7.66
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,13.547679040606852,percent,9.18
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,16.564473165059994,percent,1.04
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,15.337400855669046,percent,10.64
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,14.040829033755628,percent,0.9
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,13.109566556019502,percent,10.06
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,15.363673088545113,percent,30.62
+f,reference retained and upper rival excluded,Cohort 2,tolerance_required_by_reference_deg,14.606418814141989,percent,17.08
+f,reference retained and upper rival excluded,"Cohort 1, reference B",tolerance_required_by_reference_deg,15.295956475480352,percent,0.14
+f,reference retained and upper rival excluded,"Cohort 1, reference B",tolerance_required_by_reference_deg,10.013959007941637,percent,13.72
+f,reference retained and upper rival excluded,"Cohort 1, reference B",tolerance_required_by_reference_deg,2.6759630724226184,percent,40.26
+f,reference retained and upper rival excluded,"Cohort 1, reference B",tolerance_required_by_reference_deg,5.003074482306374,percent,34.78
+f,reference retained and upper rival excluded,"Cohort 1, reference B",tolerance_required_by_reference_deg,6.012222680801187,percent,34.48
+f,reference retained and upper rival excluded,"Cohort 1, reference B",tolerance_required_by_reference_deg,6.361314376550752,percent,33.1
+f,reference retained and upper rival excluded,"Cohort 1, reference B",tolerance_required_by_reference_deg,6.476586337719752,percent,32.32
+f,reference retained and upper rival excluded,"Cohort 1, reference B",tolerance_required_by_reference_deg,6.3475425103882515,percent,33.48
+f,reference retained and upper rival excluded,"Cohort 1, reference B",tolerance_required_by_reference_deg,6.506141936476979,percent,31.64
+f,reference retained and upper rival excluded,"Cohort 1, reference B",tolerance_required_by_reference_deg,6.547406671472089,percent,26.62
+f,reference retained and upper rival excluded,"Cohort 1, reference B",tolerance_required_by_reference_deg,7.184706072582941,percent,23.84
+f,reference retained and upper rival excluded,"Cohort 1, reference B",tolerance_required_by_reference_deg,7.614228343837652,percent,22.72
+f,reference retained and upper rival excluded,"Cohort 1, reference B",tolerance_required_by_reference_deg,7.9900944758976635,percent,23.08
+f,reference retained and upper rival excluded,"Cohort 1, reference A",tolerance_required_by_reference_deg,17.200759753731546,percent,0.04
+f,reference retained and upper rival excluded,"Cohort 1, reference A",tolerance_required_by_reference_deg,11.990442625516891,percent,6.76
+f,reference retained and upper rival excluded,"Cohort 1, reference A",tolerance_required_by_reference_deg,1.592310664494363,percent,61.18
+f,reference retained and upper rival excluded,"Cohort 1, reference A",tolerance_required_by_reference_deg,1.9941579228124908,percent,78.04
+f,reference retained and upper rival excluded,"Cohort 1, reference A",tolerance_required_by_reference_deg,3.0360778629020615,percent,80.46
+f,reference retained and upper rival excluded,"Cohort 1, reference A",tolerance_required_by_reference_deg,2.7110643772697074,percent,82.22
+f,reference retained and upper rival excluded,"Cohort 1, reference A",tolerance_required_by_reference_deg,3.2167028458515716,percent,82.94
+f,reference retained and upper rival excluded,"Cohort 1, reference A",tolerance_required_by_reference_deg,3.1826223009779966,percent,83.48
+f,reference retained and upper rival excluded,"Cohort 1, reference A",tolerance_required_by_reference_deg,3.848935221089974,percent,85.26
+f,reference retained and upper rival excluded,"Cohort 1, reference A",tolerance_required_by_reference_deg,3.443712286808605,percent,86.52
+f,reference retained and upper rival excluded,"Cohort 1, reference A",tolerance_required_by_reference_deg,3.904690063430394,percent,81.64
+f,reference retained and upper rival excluded,"Cohort 1, reference A",tolerance_required_by_reference_deg,3.6723688335705447,percent,77.5
+f,reference retained and upper rival excluded,"Cohort 1, reference A",tolerance_required_by_reference_deg,3.898191526936074,percent,67.56

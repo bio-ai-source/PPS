@@ -1,0 +1,104 @@
+accession,reason,detail
+GSE242144,no parseable times,
+GSE230085,fewer than 3 distinct times,"char:treatment: ['clock'] [168.0, 336.0]"
+GSE306714,no parseable times,
+GSE261428,fewer than 3 distinct times,"field:Sample_title: ['clock'] [72.0, 120.0]"
+GSE301342,fewer than 3 distinct times,char:hashtag assignment: ['clock'] [128.0]
+GSE295942,no parseable times,
+GSE301961,fewer than 3 distinct times,"char:age weeks: ['clock'] [1176.0, 3024.0]"
+GSE301271,fewer than 3 distinct times,char:condition detailed_organ: ['clock'] [168.0]
+GSE289042,samples labelled bulk RNA-seq,
+GSE263763,SuperSeries of included sub-series,GSE263760;GSE263761
+GSE263761,fewer than 3 distinct times,"char:treatment: ['clock'] [6.0, 24.0]"
+GSE263760,fewer than 3 distinct times,char:treatment: ['clock'] [2.0]
+GSE298892,no parseable times,
+GSE297097,SuperSeries of included sub-series,GSE301271;GSE301961
+GSE271619,no parseable times,
+GSE267785,no parseable times,
+GSE288624,fewer than 3 distinct times,"char:time: ['clock'] [6.0, 24.0]"
+GSE255865,fewer than 3 distinct times,char:developmental stage: ['clock'] [64.0]
+GSE287051,no parseable times,
+GSE283763,no parseable times,
+GSE250130,no parseable times,
+GSE276177,no parseable times,
+GSE276176,samples labelled bulk RNA-seq,
+GSE253173,no parseable times,
+GSE252990,no parseable times,
+GSE255888,no parseable times,
+GSE274608,no parseable times,
+GSE247571,samples labelled bulk RNA-seq,
+GSE250341,no parseable times,
+GSE261409,no parseable times,
+GSE247934,single-cell term refers to an embryo stage,
+GSE247933,single-cell term refers to an embryo stage,
+GSE247930,single-cell term refers to an embryo stage,
+GSE248549,no parseable times,
+GSE247613,no parseable times,
+GSE204716,fewer than 3 distinct times,char:time point: ['clock'] [168.0]
+GSE220242,no parseable times,
+GSE222761,no parseable times,
+GSE213810,fewer than 3 distinct times,"field:Sample_title: ['clock'] [36.0, 60.0]"
+GSE242681,no parseable times,
+GSE242419,fewer than 3 distinct times,"field:Sample_title: ['clock'] [24.0, 48.0]"
+GSE236802,SuperSeries of included sub-series,GSE236801
+GSE236801,fewer than 3 distinct times,char:timepoint (min): ['clock'] [2.0]
+GSE210639,SuperSeries of included sub-series,GSE208153
+GSE208153,fewer than 3 distinct times,"char:developmental stage: ['E'] [144.0, 186.0]"
+GSE204769,fewer than 3 distinct times,char:treatment: ['clock'] [840.0]
+GSE204755,fewer than 3 distinct times,char:treatment: ['clock'] [840.0]
+GSE226081,SuperSeries of included sub-series,GSE226076;GSE226077
+GSE226076,samples labelled bulk RNA-seq,
+GSE223128,no parseable times,
+GSE168412,no parseable times,
+GSE205738,SuperSeries of included sub-series,GSE205737
+GSE161421,fewer than 3 distinct times,"char:developmental stage: ['clock'] [1176.0, 2520.0]"
+GSE199711,no parseable times,
+GSE183277,no parseable times,
+GSE183276,no parseable times,
+GSE183274,no parseable times,
+GSE183273,no parseable times,
+GSE213296,fewer than 3 distinct times,char:timepoint: ['clock'] [0.0]
+GSE185137,SuperSeries of included sub-series,GSE185136
+GSE198714,no parseable times,
+GSE198012,fewer than 3 distinct times,"char:time point: ['clock'] [1344.0, 2352.0]"
+GSE196657,no parseable times,
+GSE154213,fewer than 3 distinct times,field:Sample_source_name_ch1: ['clock'] [672.0]
+GSE166470,fewer than 3 distinct times,char:treatment: ['clock'] [24.0]
+GSE148093,SuperSeries of included sub-series,GSE148090
+GSE145845,SuperSeries of included sub-series,GSE145825;GSE145844
+GSE184554,SuperSeries of included sub-series,GSE184602
+GSE141714,fewer than 3 distinct times,char:time course: ['E'] [384.0]
+GSE168071,samples labelled bulk RNA-seq,
+GSE163856,no parseable times,
+GSE165291,no parseable times,
+GSE156755,no parseable times,
+GSE134339,fewer than 3 distinct times,char:developmental stage: ['E'] [396.0]
+GSE145170,fewer than 3 distinct times,char:days after uuo: ['clock'] [240.0]
+GSE142168,fewer than 3 distinct times,"char:hours after ionizing radiation (ir): ['clock'] [8.0, 72.0]"
+GSE136880,no parseable times,
+GSE150766,no parseable times,
+GSE149180,SuperSeries of included sub-series,GSE149175;GSE149178;GSE149179;GSE150766
+GSE149175,no parseable times,
+GSE150311,fewer than 3 distinct times,field:Sample_title: ['clock'] [0.0]
+GSE145638,no parseable times,
+GSE143492,fewer than 3 distinct times,"char:day of differentiation: ['clock'] [0.0, 72.0]"
+GSE143452,fewer than 3 distinct times,"char:day of differentiation: ['clock'] [72.0, 120.0]"
+GSE134174,no parseable times,
+GSE145139,samples labelled bulk RNA-seq,
+GSE145137,no parseable times,
+GSE147405,no parseable times,
+GSE139200,fewer than 3 distinct times,"field:Sample_title: ['clock'] [72.0, 480.0]"
+GSE101076,no parseable times,
+GSE115301,fewer than 3 distinct times,"field:Sample_title: ['clock'] [48.0, 96.0]"
+GSE129122,fewer than 3 distinct times,"char:age: ['P'] [168.0, 672.0]"
+GSE100725,SuperSeries of included sub-series,GSE100722;GSE101076;GSE101132
+GSE126579,fewer than 3 distinct times,char:developmental day: ['E'] [348.0]
+GSE122332,SuperSeries of included sub-series,GSE122331
+GSE124308,no parseable times,
+GSE107864,SuperSeries of included sub-series,GSE107858;GSE107863
+GSE113074,no parseable times,
+GSE104158,SuperSeries of included sub-series,GSE103983;GSE104156
+GSE103983,fewer than 3 distinct times,"char:age: ['E'] [324.0, 348.0]"
+GSE102066,no sample metadata,
+GSE69926,fewer than 3 distinct times,"field:Sample_title: ['clock'] [24.0, 72.0]"
+GSE222762,manual correction,"manual correction: 30/60/90 min label cell states defined by secretion onset in a live assay, not collection times"

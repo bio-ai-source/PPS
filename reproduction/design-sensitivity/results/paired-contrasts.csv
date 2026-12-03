@@ -1,0 +1,25 @@
+true_damping,contrast,left_first_tick,left_second_tick,left_fit,right_first_tick,right_second_tick,right_fit,left_only_errors,right_only_errors,risk_difference,paired_mcse
+0.35,Nominal PPS minus earlier classical (nominal fit),8,12,0.9,4,16,0.9,0,0,0.0,0.0
+0.35,Nominal PPS minus earlier classical (oracle fit),8,12,0.35,4,16,0.35,0,0,0.0,0.0
+0.35,Oracle PPS minus earlier classical (oracle fit),5,15,0.35,4,16,0.35,0,0,0.0,0.0
+0.35,Update PPS design only (nominal fit),5,15,0.9,8,12,0.9,0,0,0.0,0.0
+0.35,Update PPS fit only (nominal design),8,12,0.35,8,12,0.9,0,0,0.0,0.0
+0.35,Update PPS design only (oracle fit),5,15,0.35,8,12,0.35,0,0,0.0,0.0
+0.35,Update PPS fit only (oracle design),5,15,0.35,5,15,0.9,0,0,0.0,0.0
+0.35,Oracle PPS minus oracle weighted window (oracle fit),5,15,0.35,5,15,0.35,0,0,0.0,0.0
+0.9,Nominal PPS minus earlier classical (nominal fit),8,12,0.9,4,16,0.9,10,16,-0.0012,0.0010197646708906911
+0.9,Nominal PPS minus earlier classical (oracle fit),8,12,0.9,4,16,0.9,10,16,-0.0012,0.0010197646708906911
+0.9,Oracle PPS minus earlier classical (oracle fit),8,12,0.9,4,16,0.9,10,16,-0.0012,0.0010197646708906911
+0.9,Update PPS design only (nominal fit),8,12,0.9,8,12,0.9,0,0,0.0,0.0
+0.9,Update PPS fit only (nominal design),8,12,0.9,8,12,0.9,0,0,0.0,0.0
+0.9,Update PPS design only (oracle fit),8,12,0.9,8,12,0.9,0,0,0.0,0.0
+0.9,Update PPS fit only (oracle design),8,12,0.9,8,12,0.9,0,0,0.0,0.0
+0.9,Oracle PPS minus oracle weighted window (oracle fit),8,12,0.9,8,12,0.9,0,0,0.0,0.0
+1.6,Nominal PPS minus earlier classical (nominal fit),8,12,0.9,4,16,0.9,317,151,0.0332,0.004301540729846703
+1.6,Nominal PPS minus earlier classical (oracle fit),8,12,1.6,4,16,1.6,341,84,0.0514,0.004058928797182346
+1.6,Oracle PPS minus earlier classical (oracle fit),7,10,1.6,4,16,1.6,140,150,-0.002,0.003406100454194035
+1.6,Update PPS design only (nominal fit),7,10,0.9,8,12,0.9,26,294,-0.0536,0.003496834793168551
+1.6,Update PPS fit only (nominal design),8,12,1.6,8,12,0.9,35,68,-0.0066,0.0020278339236940524
+1.6,Update PPS design only (oracle fit),7,10,1.6,8,12,1.6,9,276,-0.0534,0.0032911782648276855
+1.6,Update PPS fit only (oracle design),7,10,1.6,7,10,0.9,17,49,-0.0064,0.001622447061353121
+1.6,Oracle PPS minus oracle weighted window (oracle fit),7,10,1.6,7,10,1.6,0,0,0.0,0.0

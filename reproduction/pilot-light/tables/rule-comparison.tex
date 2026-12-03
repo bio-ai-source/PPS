@@ -1,0 +1,50 @@
+\begin{tabular}{p{3.4cm}p{4.1cm}p{2.3cm}rp{3.6cm}}\toprule
+Setting & Rule & Schedule & Success (\%) & Note\\\midrule
+RPE1 live imaging (9 acquisitions, $n = 50$) & Equal spacing & 0, 3, 6 h & 0.0 & minimum over acquisitions 0.0\%\\
+ & Unweighted window (continuous domain) & 0, 2.58, 6 h & 0.0 & minimum over acquisitions 0.0\%\\
+ & Quarter turn, early & 0, 1.5, 6 h & 86.3 & minimum over acquisitions 52.4\%\\
+ & Quarter turn, late & 0, 4.5, 6 h & 85.9 & minimum over acquisitions 63.4\%\\
+ & PPS, dense 20\% pilot & pilot-planned & 80.9 & minimum over acquisitions 69.4\%\\
+ & PPS, other acquisitions only & planned from history & 81.3 & minimum over acquisitions 60.6\%\\
+ & PPS, 60 fixed pilot cells & planned from snapshots & 82.2 & minimum over acquisitions 58.8\%\\
+ & PPS, other acquisitions only, tolerance-aware & planned from history & 86.8 & minimum over acquisitions 71.2\%\\
+\addlinespace
+RPE1 palbociclib (73 tracks, $n = 24$) & Equal spacing & 0, 3, 6 h & 0.0 & retention 90.8\%; bootstrap arcs 0.0\%\\
+ & Shifted (untreated plan) & 0, 2.58, 6 h & 4.6 & retention 82.7\%; bootstrap arcs 1.0\%\\
+ & Quarter turn, early & 0, 1.5, 6 h & 49.5 & retention 93.9\%; bootstrap arcs 50.6\%\\
+ & Quarter turn, late & 0, 4.5, 6 h & 20.6 & retention 89.1\%; bootstrap arcs 13.4\%\\
+ & PPS, untreated weights & 0, 0.83, 3.42 h & 76.9 & retention 96.4\%; bootstrap arcs 76.1\%\\
+ & PPS, treated weights & 0, 0.83, 1 h & 98.0 & retention 98.3\%; bootstrap arcs 95.7\%\\
+ & Unweighted window (band optimum) & 0, 0.75, 2.25 h & 83.5 & unweighted score 0.4119; $\Psi(60)$/cell 7.289\\
+ & Unweighted window, tied twin & 0, 1.5, 2.25 h & 59.4 & unweighted score 0.4119; $\Psi(60)$/cell 2.425\\
+ & Unweighted window, mirrored twin & 3.75, 5.25, 6 h & 0.2 & unweighted score 0.4119; $\Psi(60)$/cell 0.024\\
+\addlinespace
+Mouse SCN Drop-seq (3 collections, $n = 200$) & Best equispaced triple & CT14-34-54 & 17.7 & 30 equispaced triples; median 0.0\%\\
+ & Weight-blind optimum & CT14-22-58 & 0.0 & $\Psi_{\min}$ per cell 0.0049\\
+ & Weight-blind optimum, mirrored twin & CT14-50-58 & 0.0 & $\Psi_{\min}$ per cell 0.1690\\
+ & PPS, information-weighted & CT14-18-54 & 88.8 & $\Psi_{\min}$ per cell 0.4285\\
+\addlinespace
+RPE1 scEU-seq emulation ($n = 50$) & Equal spacing & middle 3.00 h & 0.0 & \\
+ & Unweighted window (continuous domain) & middle 2.58 h & 0.0 & \\
+ & Quarter turn, early & middle 1.50 h & 84.2 & \\
+ & Quarter turn, late & middle 4.50 h & 99.0 & \\
+ & PPS, pilot-planned & middle 4.83 h & 98.3 & \\
+\addlinespace
+RPE1-calibrated continuous domain ($n = 50$) & Equal spacing & middle 3.00 h & 32.9 & MSE 6,022\\
+ & Unweighted window & middle 2.58 h & 95.8 & MSE 233\\
+ & Unweighted window, mirrored twin & middle 3.42 h & 96.6 & MSE 181\\
+ & PowerCHORD & middle 0.08 h & 60.4 & MSE 1,069\\
+ & PowerCHORD, mirrored twin & middle 5.92 h & 39.4 & MSE 3,596\\
+ & Geometric spacing & middle 0.67 h & 99.9 & MSE 1.87\\
+ & PPS, targeted & middle 0.83 h & 100.0 & MSE 1.07\\
+ & PPS-risk (MSE) & middle 0.83 h & 100.0 & MSE 1.07\\
+\addlinespace
+Four-visit benchmark (relaxation 1.6, $n = 1{,}600$) & Equal spacing & (8,16) & 70.0 & MSE 23.7\\
+ & Unweighted window & (4,16) & 92.9 & MSE 0.745\\
+ & Unweighted window, mirrored twin & (8,20) & 72.3 & MSE 20.6\\
+ & PowerCHORD & (4,9) & 97.9 & MSE 0.392\\
+ & Geometric spacing & (3,10) & 96.7 & MSE 0.483\\
+ & Six equal visits, same cells & equal-6 & 96.5 & MSE 0.599\\
+ & PPS-risk with allocation & (5,10) & 99.8 & MSE 0.195\\
+ & Robust PPS-risk (MSE) & (4,12) & 96.4 & MSE 0.488\\
+\bottomrule\end{tabular}

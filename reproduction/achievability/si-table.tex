@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Theoretical bounds and achievable sample sizes for excluding a rival at separation $\pi$ ($\alpha=0.05$). The KL column gives the closest-law divergence at which the indicated endpoint reached 80\% across the 88 three-visit schedules of main-text Fig.~3 (isotonic regression on $\log\mathrm{KL}$ with 95\% schedule-bootstrap intervals). Cells per visit: equal per-visit counts required for the indicated endpoint to reach 80\% (with 95\% Monte Carlo bootstrap intervals; reported in millions for the near-aliased schedule).}
+\label{tab:achievability}
+\resizebox{\linewidth}{!}{\begin{tabular}{lccc}\toprule
+ & KL for 80\% (nats) & \multicolumn{2}{c}{Cells per visit for 80\%}\\\cmidrule(lr){3-4}
+Procedure & 88 schedules & $(0,0.29,0.73)$ & $(0,1,1.01)$, millions\\\midrule
+Theorem~2 cap (universal bound, any valid set) & 1.65 & 98 & 1.21\\
+Closest-law Neyman--Pearson test (lower bound) & 3.11 [3.11, 3.15] & 183 & 2.26\\
+Most powerful invariant test (maximin, named rival) & 3.12 [3.12, 3.19] & 209 [208, 210] & 2.27 [2.25, 2.27]\\
+Calibrated profile-likelihood set (rival excluded) & 4.28 [4.26, 4.74] & 271 [267, 274] & 3.53 [3.48, 3.57]\\
+Calibrated profile-likelihood set (truth kept, rival excluded) & 5.08 [4.52, 5.35] & 295 [291, 301] & 3.90 [3.84, 3.96]\\
+Variance-gated projection set (truth kept, rival excluded) & 9.68 [9.55, 12.1] & 1{,}171 [1{,}152, 1{,}183] & 4.75 [4.68, 4.84]\\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize For exclusion alone the variance-gated set required 1,162 and 4,652,553 cells per visit on the two named schedules. Corresponding profile-likelihood counts were 271 and 3,527,840, respectively.
+\end{table}

@@ -1,0 +1,88 @@
+ 0 random     KL=   5.450 c= 5.830 kept=3799 excl=3366 joint=3220
+ 1 random     KL= 140.029 c= 3.836 kept=3771 excl=4000 joint=3771
+ 2 random     KL=  59.524 c= 3.954 kept=3777 excl=4000 joint=3777
+ 3 random     KL=  11.788 c= 4.912 kept=3795 excl=3949 joint=3760
+ 4 random     KL= 121.280 c= 3.921 kept=3793 excl=4000 joint=3793
+ 5 random     KL=   4.505 c= 5.049 kept=3799 excl=3294 joint=3188
+ 6 random     KL= 126.821 c= 3.826 kept=3776 excl=4000 joint=3776
+ 7 random     KL=   8.511 c= 5.474 kept=3791 excl=3823 joint=3641
+ 8 random     KL= 115.473 c= 3.857 kept=3785 excl=4000 joint=3785
+ 9 random     KL=  95.291 c= 4.240 kept=3801 excl=4000 joint=3801
+10 random     KL=  88.460 c= 3.962 kept=3819 excl=4000 joint=3819
+11 random     KL= 116.374 c= 3.879 kept=3819 excl=4000 joint=3819
+12 random     KL= 101.402 c= 4.203 kept=3800 excl=4000 joint=3800
+13 random     KL= 207.776 c= 3.855 kept=3804 excl=4000 joint=3804
+14 random     KL=  99.474 c= 3.912 kept=3790 excl=4000 joint=3790
+15 random     KL= 164.118 c= 3.875 kept=3794 excl=4000 joint=3794
+16 random     KL=  77.942 c= 3.910 kept=3808 excl=4000 joint=3808
+17 random     KL=  58.353 c= 4.917 kept=3799 excl=4000 joint=3799
+18 random     KL=   0.112 c= 4.946 kept=3790 excl=251 joint=66
+19 random     KL=  31.531 c= 4.745 kept=3808 excl=4000 joint=3808
+20 random     KL=  88.799 c= 4.586 kept=3783 excl=4000 joint=3783
+21 random     KL=   4.093 c= 6.032 kept=3794 excl=3116 joint=3003
+22 random     KL= 112.814 c= 3.850 kept=3802 excl=4000 joint=3802
+23 random     KL= 112.930 c= 3.855 kept=3799 excl=4000 joint=3799
+24 random     KL= 156.032 c= 3.841 kept=3782 excl=4000 joint=3782
+25 random     KL= 108.820 c= 3.886 kept=3776 excl=4000 joint=3776
+26 random     KL= 106.011 c= 3.933 kept=3773 excl=4000 joint=3773
+27 random     KL=  22.693 c= 4.966 kept=3801 excl=3999 joint=3801
+28 random     KL= 120.958 c= 3.880 kept=3798 excl=4000 joint=3798
+29 random     KL=  67.569 c= 5.933 kept=3793 excl=4000 joint=3793
+30 random     KL=  59.753 c= 3.897 kept=3814 excl=4000 joint=3814
+31 random     KL=  90.817 c= 4.247 kept=3790 excl=4000 joint=3790
+32 random     KL= 122.807 c= 3.852 kept=3802 excl=4000 joint=3802
+33 random     KL= 116.932 c= 3.862 kept=3803 excl=4000 joint=3803
+34 random     KL=  83.351 c= 3.854 kept=3794 excl=4000 joint=3794
+35 random     KL=  84.554 c= 3.900 kept=3820 excl=4000 joint=3820
+36 random     KL=   2.797 c= 5.576 kept=3803 excl=2447 joint=2337
+37 random     KL= 208.495 c= 3.848 kept=3790 excl=4000 joint=3790
+38 random     KL=  17.072 c= 5.573 kept=3793 excl=3994 joint=3792
+39 random     KL=   9.124 c= 5.890 kept=3817 excl=3900 joint=3746
+40 random     KL=  78.582 c= 3.953 kept=3777 excl=4000 joint=3777
+41 random     KL= 193.013 c= 3.839 kept=3799 excl=4000 joint=3799
+42 random     KL=  64.486 c= 5.586 kept=3799 excl=4000 joint=3799
+43 random     KL= 112.744 c= 3.901 kept=3804 excl=4000 joint=3804
+44 random     KL=   4.514 c= 5.049 kept=3799 excl=3305 joint=3196
+45 random     KL= 119.054 c= 3.897 kept=3784 excl=4000 joint=3784
+46 random     KL=   4.621 c= 4.349 kept=3800 excl=3371 joint=3273
+47 random     KL=  80.065 c= 3.960 kept=3807 excl=4000 joint=3807
+48 random     KL=   1.816 c= 6.332 kept=3789 excl=1488 joint=1346
+49 random     KL=  36.518 c= 4.789 kept=3821 excl=4000 joint=3821
+50 random     KL=  82.280 c= 4.540 kept=3821 excl=4000 joint=3821
+51 random     KL=  99.747 c= 4.312 kept=3783 excl=4000 joint=3783
+52 random     KL= 123.430 c= 3.823 kept=3792 excl=4000 joint=3792
+53 random     KL=  90.351 c= 4.835 kept=3820 excl=4000 joint=3820
+54 random     KL=  67.696 c= 5.477 kept=3810 excl=4000 joint=3810
+55 random     KL= 111.110 c= 3.854 kept=3770 excl=4000 joint=3770
+56 random     KL=  71.855 c= 3.958 kept=3814 excl=4000 joint=3814
+57 random     KL=   2.435 c= 6.264 kept=3802 excl=2001 joint=1889
+58 random     KL=   3.635 c= 6.332 kept=3811 excl=2806 joint=2693
+59 random     KL=   1.975 c= 5.569 kept=3773 excl=1864 joint=1732
+60 random     KL=  59.067 c= 5.516 kept=3784 excl=4000 joint=3784
+61 random     KL= 127.274 c= 3.865 kept=3820 excl=4000 joint=3820
+62 random     KL= 204.281 c= 3.858 kept=3792 excl=4000 joint=3792
+63 random     KL= 135.477 c= 3.869 kept=3814 excl=4000 joint=3814
+64 random     KL=   2.765 c= 6.169 kept=3791 excl=2385 joint=2268
+65 random     KL=   1.712 c= 6.284 kept=3779 excl=1439 joint=1291
+66 random     KL= 115.524 c= 3.896 kept=3817 excl=4000 joint=3817
+67 random     KL=  35.230 c= 5.944 kept=3794 excl=4000 joint=3794
+68 random     KL=  37.057 c= 5.802 kept=3796 excl=4000 joint=3796
+69 random     KL=  50.374 c= 4.866 kept=3814 excl=4000 joint=3814
+70 random     KL=   2.669 c= 6.266 kept=3791 excl=2314 joint=2190
+71 random     KL=   2.446 c= 6.112 kept=3788 excl=1958 joint=1812
+72 path       KL=   0.364 c= 4.907 kept=3807 excl=474 joint=370
+73 path       KL=   1.785 c= 5.197 kept=3809 excl=1603 joint=1497
+74 path       KL=   4.739 c= 5.712 kept=3798 excl=3199 joint=3062
+75 path       KL=   9.728 c= 5.879 kept=3802 excl=3896 joint=3724
+76 path       KL=  17.237 c= 5.452 kept=3790 excl=3995 joint=3789
+77 path       KL=  27.675 c= 4.634 kept=3792 excl=4000 joint=3792
+78 path       KL=  41.271 c= 4.099 kept=3778 excl=4000 joint=3778
+79 path       KL=  57.937 c= 3.926 kept=3793 excl=4000 joint=3793
+80 path       KL=  77.077 c= 3.875 kept=3791 excl=4000 joint=3791
+81 path       KL=  97.351 c= 3.868 kept=3796 excl=4000 joint=3796
+82 path       KL= 116.473 c= 3.853 kept=3789 excl=4000 joint=3789
+83 path       KL= 131.274 c= 3.848 kept=3786 excl=4000 joint=3786
+84 path       KL= 138.405 c= 3.855 kept=3796 excl=4000 joint=3796
+85 Regular    KL=  87.086 c= 3.859 kept=3814 excl=4000 joint=3814
+86 Near alias KL=   0.011 c= 4.182 kept=3805 excl=194 joint=14
+87 Nonuniform KL= 135.714 c= 3.856 kept=3801 excl=4000 joint=3801

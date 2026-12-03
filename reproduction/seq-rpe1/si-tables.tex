@@ -1,0 +1,92 @@
+\begin{table}[H]
+\centering\small
+\caption{Agreement of the transcriptome-only plane with the FUCCI order of 5,422 sequenced RPE1 cells (95\% bootstrap intervals). $r$, Fisher--Lee circular correlation; $R$, mean resultant length of the angle difference after optimal common rotation; MAD, median absolute deviation about that rotation.}
+\label{tab:seq-plane}
+\begin{tabular}{llrrr}\toprule
+Plane fit & Cycle coordinate & $r$ & $R$ & MAD ($\degrees$)\\\midrule
+All cells & FUCCI order & 0.54 [0.53, 0.55] & 0.73 [0.72, 0.74] & 28 [27, 28]\\
+All cells & Steady-state fraction & 0.51 [0.49, 0.52] & 0.71 [0.70, 0.72] & 31 [30, 32]\\
+Held-out half & FUCCI order & 0.54 [0.53, 0.55] & 0.73 [0.72, 0.74] & 27 [27, 28]\\
+Held-out half & Steady-state fraction & 0.51 [0.49, 0.52] & 0.71 [0.70, 0.72] & 31 [30, 32]\\
+Without 2--3\,h pulses & FUCCI order & 0.52 [0.51, 0.54] & 0.72 [0.71, 0.73] & 27 [26, 28]\\
+Without 2--3\,h pulses & Steady-state fraction & 0.49 [0.47, 0.51] & 0.71 [0.69, 0.72] & 30 [30, 31]\\
+Pulse plates only & FUCCI order & 0.65 [0.63, 0.67] & 0.80 [0.79, 0.81] & 22 [21, 23]\\
+Pulse plates only & Steady-state fraction & 0.63 [0.62, 0.65] & 0.79 [0.78, 0.81] & 25 [24, 26]\\
+Centred within plate & FUCCI order & 0.54 [0.53, 0.56] & 0.74 [0.73, 0.75] & 27 [26, 28]\\
+Centred within plate & Steady-state fraction & 0.51 [0.50, 0.53] & 0.72 [0.71, 0.73] & 30 [30, 31]\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Rotational geometry of dense live-imaged reference cohorts (synchronized at division) and their cycle-matched sequenced cohorts. Rate gives axial circular regression slope ($\degrees\,\mathrm{h}^{-1}$); Alignment gives median absolute angle between the covariance axis and mean progression direction; Information gives median per-cell sandwich angular information; $\rho$ gives median eigengap-to-trace anisotropy.}
+\label{tab:seq-geometry}
+\begin{tabular}{lllrrrr}\toprule
+Window & Mapping & Plane & Rate ($\degrees\,\mathrm{h}^{-1}$) & Alignment ($\degrees$) & Information & $\rho$\\\midrule
+0.5--6.5\,h & -- & Live FUCCI & $-16.0$ & 9 & 1.36 & 0.73\\
+0.5--6.5\,h & Steady state & Index-sort FUCCI & $+2.8$ & 61 & 2.07 & 0.62\\
+0.5--6.5\,h & Steady state & Expression & $-8.1$ & 23 & 2.50 & 0.65\\
+0.5--6.5\,h & Pulse plates & Index-sort FUCCI & $+3.7$ & 61 & 1.25 & 0.54\\
+0.5--6.5\,h & Pulse plates & Expression & $-8.3$ & 30 & 2.07 & 0.56\\
+0.5--6.5\,h & Published order & Index-sort FUCCI & $+3.3$ & 46 & 0.08 & 0.17\\
+0.5--6.5\,h & Published order & Expression & $-13.0$ & 24 & 1.79 & 0.54\\
+0.5--6.5\,h & G1/S landmark & Index-sort FUCCI & $-2.7$ & 45 & 1.83 & 0.63\\
+0.5--6.5\,h & G1/S landmark & Expression & $-7.4$ & 23 & 4.58 & 0.72\\
+\addlinespace
+6.5--12.5\,h & -- & Live FUCCI & $-16.8$ & 6 & 3.24 & 0.74\\
+6.5--12.5\,h & Steady state & Index-sort FUCCI & $-11.3$ & 7 & 1.66 & 0.55\\
+6.5--12.5\,h & Steady state & Expression & $+10.8$ & 31 & 0.96 & 0.43\\
+6.5--12.5\,h & Pulse plates & Index-sort FUCCI & $-12.0$ & 7 & 1.84 & 0.58\\
+6.5--12.5\,h & Pulse plates & Expression & $+13.2$ & 36 & 0.32 & 0.29\\
+6.5--12.5\,h & Published order & Index-sort FUCCI & $-10.1$ & 4 & 1.47 & 0.58\\
+6.5--12.5\,h & Published order & Expression & $+12.7$ & 15 & 3.57 & 0.62\\
+6.5--12.5\,h & G1/S landmark & Index-sort FUCCI & $-12.7$ & 6 & 1.75 & 0.57\\
+6.5--12.5\,h & G1/S landmark & Expression & $+11.7$ & 31 & 0.75 & 0.40\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Cells per collection required for an 80\% probability that Bonferroni Wald confidence sets retain the gold-standard rate and exclude both $\pm 60\degrees\,\mathrm{h}^{-1}$ rivals under the pilot Gaussian snapshot-moment law (steady-state mapping across all sequenced cells; 4,000 Monte Carlo draws interpolated in $\log n$). Never: $<80\%$ at 12,800 cells (equal spacing is an exact alias). Wald: nominal pivot arcs; Tol.: arcs widened by the pilot-declared schedule tolerance. Planned middle visits are selected separately at each $n$.}
+\label{tab:seq-cells}
+\begin{tabular}{llrrrrr}\toprule
+Window & Schedule & \multicolumn{2}{c}{Live FUCCI} & \multicolumn{2}{c}{Expression plane} & FUCCI, seq.\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+ & & Wald & Tol. & Wald & Tol. & Wald\\\midrule
+0.5--6.5\,h & Equal $(0, 3, 6\,\mathrm{h})$ & never & never & never & never & never\\
+0.5--6.5\,h & Shifted $(0, 2\,\mathrm{h}\,35\,\mathrm{min}, 6\,\mathrm{h})$ & never & 2,504 & never & never & never\\
+0.5--6.5\,h & Quarter turn $(0, 1.5, 6\,\mathrm{h})$ & 110 & 116 & 48 & 47 & 59\\
+0.5--6.5\,h & Quarter turn $(0, 4.5, 6\,\mathrm{h})$ & 88 & 89 & never & 28 & 120\\
+0.5--6.5\,h & Planned from pilot & 88 & 89 & $\le 25$ & $\le 25$ & 49\\
+\addlinespace
+6.5--12.5\,h & Equal $(0, 3, 6\,\mathrm{h})$ & never & never & never & never & never\\
+6.5--12.5\,h & Shifted $(0, 2\,\mathrm{h}\,35\,\mathrm{min}, 6\,\mathrm{h})$ & never & never & never & never & never\\
+6.5--12.5\,h & Quarter turn $(0, 1.5, 6\,\mathrm{h})$ & 35 & 30 & never & 98 & never\\
+6.5--12.5\,h & Quarter turn $(0, 4.5, 6\,\mathrm{h})$ & never & $\le 25$ & never & 694 & never\\
+6.5--12.5\,h & Planned from pilot & never & $\le 25$ & 57 & 63 & 97\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Without-replacement destructive sequencing replays over 0.5--6.5\,h post-division: percentage of 2,000 replays per entry retaining the reference rate and excluding both $\pm 60\degrees\,\mathrm{h}^{-1}$ rivals using pilot-declared tolerances (95\% Wilson intervals within $\pm 2.2$ percentage points). Pred.\ gives the pilot Gaussian prediction in the expression plane; Pairing gap (\%) gives the 95th-percentile cycle-fraction discrepancy ($\times 100\%$) between drawn live tracks and matched sequenced cells at the first collection.}
+\label{tab:seq-replays}
+\begin{tabular}{lrrrrrr}\toprule
+Schedule & $n$ & Expression & Pred. & FUCCI, seq. & Live FUCCI & Pairing gap (\%)\\\midrule
+Equal $(0, 3, 6\,\mathrm{h})$ & 50 & 0.0 & 0.0 & 0.0 & 0.0 & 0.03\\
+ & 100 & 0.0 & 0.0 & 0.0 & 0.0 & 0.23\\
+ & 200 & 0.0 & 0.0 & 0.0 & 0.0 & 1.01\\
+Shifted $(0, 2\,\mathrm{h}\,35\,\mathrm{min}, 6\,\mathrm{h})$ & 50 & 0.0 & 0.0 & 0.0 & 0.0 & 0.03\\
+ & 100 & 0.0 & 0.0 & 0.0 & 0.1 & 0.23\\
+ & 200 & 0.0 & 0.0 & 0.0 & 0.5 & 1.01\\
+Quarter turn $(0, 1.5, 6\,\mathrm{h})$ & 50 & 84.2 & 84.1 & 85.4 & 83.0 & 0.03\\
+ & 100 & 100.0 & 99.6 & 98.0 & 94.8 & 0.23\\
+ & 200 & 100.0 & 100.0 & 100.0 & 98.3 & 1.01\\
+Quarter turn $(0, 4.5, 6\,\mathrm{h})$ & 50 & 99.0 & 98.8 & 78.8 & 85.2 & 0.03\\
+ & 100 & 100.0 & 100.0 & 96.0 & 95.9 & 0.23\\
+ & 200 & 100.0 & 100.0 & 100.0 & 98.8 & 1.01\\
+Planned from pilot & 50 & 98.3 & 99.9 & 85.2 & 85.2 & 0.03\\
+ & 100 & 100.0 & 100.0 & 100.0 & 95.9 & 0.23\\
+ & 200 & 100.0 & 100.0 & 100.0 & 98.8 & 1.01\\
+\bottomrule\end{tabular}
+\end{table}

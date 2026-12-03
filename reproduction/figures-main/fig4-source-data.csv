@@ -1,0 +1,79 @@
+baseline,cells_per_visit,counts,damping,large_error_rate,losses,metric,middle_time_h,mse,mse_deg2_h2,panel,pps_rule,rule,schedule,settings,ties,wins
+,1600,"[1600, 1600, 1600, 1600]",0.35,0.2624,,,,23.295055067561798,,a,,Equal visits,"(8,16)",,,
+,1600,"[1600, 1600, 1600, 1600]",0.9,0.2546,,,,22.42976908112296,,a,,Equal visits,"(8,16)",,,
+,1600,"[1600, 1600, 1600, 1600]",1.6,0.3002,,,,23.741350876777403,,a,,Equal visits,"(8,16)",,,
+,1600,"[1067, 1067, 1067, 1067, 1066, 1066]",0.35,0.0,,,,0.0225999478882339,,a,,Equal-6,equal-6,,,
+,1600,"[1067, 1067, 1067, 1067, 1066, 1066]",0.9,0.0002,,,,0.0997008112392,,a,,Equal-6,equal-6,,,
+,1600,"[1067, 1067, 1067, 1067, 1066, 1066]",1.6,0.0346,,,,0.5991750429505213,,a,,Equal-6,equal-6,,,
+,1600,"[1600, 1600, 1600, 1600]",0.35,0.0,,,,0.0178833789625418,,a,,Classical mirror,"(8,20)",,,
+,1600,"[1600, 1600, 1600, 1600]",0.9,0.0538,,,,4.611947573963118,,a,,Classical mirror,"(8,20)",,,
+,1600,"[1600, 1600, 1600, 1600]",1.6,0.2766,,,,20.599972293069243,,a,,Classical mirror,"(8,20)",,,
+,1600,"[1600, 1600, 1600, 1600]",0.35,0.0,,,,0.0195626287350005,,a,,Classical window,"(4,16)",,,
+,1600,"[1600, 1600, 1600, 1600]",0.9,0.0038,,,,0.1159108189065372,,a,,Classical window,"(4,16)",,,
+,1600,"[1600, 1600, 1600, 1600]",1.6,0.0712,,,,0.7452455942915223,,a,,Classical window,"(4,16)",,,
+,1600,"[1600, 1600, 1600, 1600]",0.35,0.0,,,,0.0252096215035719,,a,,Saunders geometric,"(3,10)",,,
+,1600,"[1600, 1600, 1600, 1600]",0.9,0.0014,,,,0.1046173306983861,,a,,Saunders geometric,"(3,10)",,,
+,1600,"[1600, 1600, 1600, 1600]",1.6,0.0334,,,,0.4830562036046529,,a,,Saunders geometric,"(3,10)",,,
+,1600,"[1600, 1600, 1600, 1600]",0.35,0.0,,,,0.0273288806358096,,a,,PowerCHORD,"(4,9)",,,
+,1600,"[1600, 1600, 1600, 1600]",0.9,0.0008,,,,0.1044543632464568,,a,,PowerCHORD,"(4,9)",,,
+,1600,"[1600, 1600, 1600, 1600]",1.6,0.021,,,,0.3917460983220683,,a,,PowerCHORD,"(4,9)",,,
+,1600,"[1600, 1600, 1600, 1600]",0.35,0.0,,,,0.0239897054787134,,a,,PPS,"(8,12)",,,
+,1600,"[1600, 1600, 1600, 1600]",0.9,0.0034,,,,0.3180469156745275,,a,,PPS,"(8,12)",,,
+,1600,"[1600, 1600, 1600, 1600]",1.6,0.1002,,,,7.207147608235609,,a,,PPS,"(8,12)",,,
+,1600,"[1600, 1600, 1600, 1600]",0.35,0.0,,,,0.0236056683244739,,a,,"Robust PPS-risk (MSE, ZZ)","(4,12)",,,
+,1600,"[1600, 1600, 1600, 1600]",0.9,0.0006,,,,0.0918848853812236,,a,,"Robust PPS-risk (MSE, ZZ)","(4,12)",,,
+,1600,"[1600, 1600, 1600, 1600]",1.6,0.0362,,,,0.4883248773762357,,a,,"Robust PPS-risk (MSE, ZZ)","(4,12)",,,
+,1600,"[1358, 1236, 3646, 160]",0.35,0.0,,,,0.0261544492520655,,a,,"PPS-risk (MSE, ZZ) + allocation","(5,15)",,,
+,1600,"[1358, 1236, 3646, 160]",0.9,0.0004,,,,0.0700854007152022,,a,,"PPS-risk (MSE, ZZ) + allocation","(5,15)",,,
+,1600,"[1358, 1236, 3646, 160]",1.6,0.0332,,,,0.9295834006295354,,a,,"PPS-risk (MSE, ZZ) + allocation","(5,15)",,,
+,1600,"[1494, 1456, 3290, 160]",0.35,0.0,,,,0.0482660345614171,,a,,PPS-risk (LE) + allocation,"(5,10)",,,
+,1600,"[1494, 1456, 3290, 160]",0.9,0.0,,,,0.0828871078229335,,a,,PPS-risk (LE) + allocation,"(5,10)",,,
+,1600,"[1494, 1456, 3290, 160]",1.6,0.002,,,,0.1954305647973285,,a,,PPS-risk (LE) + allocation,"(5,10)",,,
+Equal visits,,,,,0,large errors,,,,b,"Robust PPS-risk (MSE, ZZ)",,,9,0,9
+Equal visits,,,,,0,MSE,,,,b,"Robust PPS-risk (MSE, ZZ)",,,9,0,9
+Equal visits,,,,,0,large errors,,,,b,"PPS-risk (MSE, ZZ) + allocation",,,9,0,9
+Equal visits,,,,,0,MSE,,,,b,"PPS-risk (MSE, ZZ) + allocation",,,9,0,9
+Equal visits,,,,,0,large errors,,,,b,PPS-risk (LE) + allocation,,,9,0,9
+Equal visits,,,,,0,MSE,,,,b,PPS-risk (LE) + allocation,,,9,0,9
+Equal-6,,,,,1,large errors,,,,b,"Robust PPS-risk (MSE, ZZ)",,,9,7,1
+Equal-6,,,,,1,MSE,,,,b,"Robust PPS-risk (MSE, ZZ)",,,9,5,3
+Equal-6,,,,,1,large errors,,,,b,"PPS-risk (MSE, ZZ) + allocation",,,9,6,2
+Equal-6,,,,,4,MSE,,,,b,"PPS-risk (MSE, ZZ) + allocation",,,9,1,4
+Equal-6,,,,,1,large errors,,,,b,PPS-risk (LE) + allocation,,,9,5,3
+Equal-6,,,,,4,MSE,,,,b,PPS-risk (LE) + allocation,,,9,3,2
+Classical mirror,,,,,0,large errors,,,,b,"Robust PPS-risk (MSE, ZZ)",,,9,3,6
+Classical mirror,,,,,2,MSE,,,,b,"Robust PPS-risk (MSE, ZZ)",,,9,1,6
+Classical mirror,,,,,0,large errors,,,,b,"PPS-risk (MSE, ZZ) + allocation",,,9,3,6
+Classical mirror,,,,,2,MSE,,,,b,"PPS-risk (MSE, ZZ) + allocation",,,9,1,6
+Classical mirror,,,,,0,large errors,,,,b,PPS-risk (LE) + allocation,,,9,3,6
+Classical mirror,,,,,2,MSE,,,,b,PPS-risk (LE) + allocation,,,9,1,6
+Classical window,,,,,0,large errors,,,,b,"Robust PPS-risk (MSE, ZZ)",,,9,4,5
+Classical window,,,,,2,MSE,,,,b,"Robust PPS-risk (MSE, ZZ)",,,9,1,6
+Classical window,,,,,1,large errors,,,,b,"PPS-risk (MSE, ZZ) + allocation",,,9,3,5
+Classical window,,,,,3,MSE,,,,b,"PPS-risk (MSE, ZZ) + allocation",,,9,1,5
+Classical window,,,,,0,large errors,,,,b,PPS-risk (LE) + allocation,,,9,3,6
+Classical window,,,,,4,MSE,,,,b,PPS-risk (LE) + allocation,,,9,2,3
+Saunders geometric,,,,,0,large errors,,,,b,"Robust PPS-risk (MSE, ZZ)",,,9,6,3
+Saunders geometric,,,,,0,MSE,,,,b,"Robust PPS-risk (MSE, ZZ)",,,9,2,7
+Saunders geometric,,,,,1,large errors,,,,b,"PPS-risk (MSE, ZZ) + allocation",,,9,5,3
+Saunders geometric,,,,,2,MSE,,,,b,"PPS-risk (MSE, ZZ) + allocation",,,9,2,5
+Saunders geometric,,,,,0,large errors,,,,b,PPS-risk (LE) + allocation,,,9,4,5
+Saunders geometric,,,,,4,MSE,,,,b,PPS-risk (LE) + allocation,,,9,2,3
+PowerCHORD,,,,,2,large errors,,,,b,"Robust PPS-risk (MSE, ZZ)",,,9,7,0
+PowerCHORD,,,,,1,MSE,,,,b,"Robust PPS-risk (MSE, ZZ)",,,9,4,4
+PowerCHORD,,,,,2,large errors,,,,b,"PPS-risk (MSE, ZZ) + allocation",,,9,4,3
+PowerCHORD,,,,,2,MSE,,,,b,"PPS-risk (MSE, ZZ) + allocation",,,9,4,3
+PowerCHORD,,,,,0,large errors,,,,b,PPS-risk (LE) + allocation,,,9,4,5
+PowerCHORD,,,,,5,MSE,,,,b,PPS-risk (LE) + allocation,,,9,0,4
+,25,,,0.672,,,3.0,,6103.866987930757,c,,Equal visits,,,,
+,50,,,0.6714,,,3.0,,6021.786217621591,c,,Equal visits,,,,
+,100,,,0.6672,,,3.0,,5995.336319427526,c,,Equal visits,,,,
+,25,,,0.1432,,,2.5833,,1031.828121691645,c,,Shifted (paper),,,,
+,50,,,0.0416,,,2.5833,,233.41160281134455,c,,Shifted (paper),,,,
+,100,,,0.0044,,,2.5833,,27.991690223459788,c,,Shifted (paper),,,,
+,25,,,0.0154,,,0.6667,,25.515891105186853,c,,Saunders geometric,,,,
+,50,,,0.0008,,,0.6667,,1.8715755564757224,c,,Saunders geometric,,,,
+,100,,,0.0,,,0.6667,,0.500465941093996,c,,Saunders geometric,,,,
+,25,,,0.0042,,,0.75,,8.836273289720479,c,,PPS-risk (LE),,,,
+,50,,,0.0,,,0.75,,1.071087307742694,c,,PPS-risk (LE),,,,
+,100,,,0.0,,,0.75,,0.5008827954530163,c,,PPS-risk (LE),,,,

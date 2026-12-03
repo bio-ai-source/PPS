@@ -1,0 +1,44 @@
+
+PPS-risk (MSE) (6,17) n=1600 damping=0.9: predicted MSE 0.0688 (1/I_e = 0.0688); ZZ planning MSE 0.2345; simulated MSE 1.1238, large errors 41
+   minimum h = 12.5664 (4.000 pi): Psi =     3.901, weight 0.0000, MSE contribution 0
+   large errors: |error| quantiles (5,50,95%) = [ 1.799 12.257 12.554]; truth within pi/2 of a domain end in 0.80 of them; they carry 92.9% of the squared error
+
+Robust PPS-risk (6,18) n=6400 damping=0.9: predicted MSE 0.0173 (1/I_e = 0.0173); ZZ planning MSE 0.2950; simulated MSE 1.2755, large errors 41
+   minimum h = 12.5664 (4.000 pi): Psi =     0.000, weight 0.0000, MSE contribution 0
+   large errors: |error| quantiles (5,50,95%) = [12.228 12.393 12.527]; truth within pi/2 of a domain end in 1.00 of them; they carry 98.6% of the squared error
+
+Classical window (4,16) n=1600 damping=0.9: predicted MSE 0.0752 (1/I_e = 0.0752); ZZ planning MSE 0.0906; simulated MSE 0.1226, large errors 22
+   minimum h =  9.4248 (3.000 pi): Psi =   115.862, weight 0.5000, MSE contribution 1.64e-06
+   minimum h = 12.5664 (4.000 pi): Psi =    81.299, weight 0.0000, MSE contribution 0
+   large errors: |error| quantiles (5,50,95%) = [1.789 2.531 3.725]; truth within pi/2 of a domain end in 0.05 of them; they carry 28.0% of the squared error
+
+PPS-risk (LE) (5,10) n=1600 damping=0.9: predicted MSE 0.0810 (1/I_e = 0.0810); ZZ planning MSE 0.0862; simulated MSE 0.0939, large errors 2
+   minimum h =  6.8016 (2.165 pi): Psi =   102.700, weight 0.9175, MSE contribution 8.57e-06
+   minimum h =  8.6333 (2.748 pi): Psi =   106.034, weight 0.6260, MSE contribution 6.12e-06
+   minimum h = 12.5664 (4.000 pi): Psi =    44.533, weight 0.0000, MSE contribution 0
+   large errors: |error| quantiles (5,50,95%) = [1.948 2.306 2.663]; truth within pi/2 of a domain end in 0.00 of them; they carry 2.3% of the squared error
+
+Distinct (schedule, setting) pairs: 171
+   interval errors: Spearman 0.909; median ratio 0.769; ratio < 0.2 in 27 pairs; worst ratio 0.00656
+   Ziv-Zakai (planning approx.): Spearman 0.989; median ratio 0.344; ratio < 0.2 in 21 pairs; worst ratio 0.112
+
+Cases with rigorous large-error bound above the simulated rate (5,000 trials each):
+   Classical window                   d=0.35 n=1600: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   Classical mirror                   d=0.35 n=1600: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   Weighted window                    d=0.35 n=1600: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   PPS                                d=0.35 n=1600: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   PowerCHORD                         d=0.35 n=1600: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   PowerCHORD mirror                  d=0.35 n=1600: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   PPS-risk (LE)                      d=0.35 n=1600: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   PPS-risk (MSE)                     d=0.35 n=1600: bound 0.0024% (expected 0.12 errors), observed 0; P(X <= 0) = 0.888
+   Robust PPS-risk (LE)               d=0.35 n=1600: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   Classical window + PPS allocation  d=0.35 n=1600: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   Local information                  d=0.35 n=6400: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   Equal-6                            d=0.9  n=1600: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   PPS-risk (LE) + allocation         d=0.9  n=1600: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   PPS-risk (MSE)                     d=0.9  n=6400: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   Equal + PPS allocation             d=0.9  n=6400: bound 25.0000% (expected 1250.00 errors), observed 1233; P(X <= 1233) = 0.296
+   Classical window + PPS allocation  d=0.9  n=6400: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   Equal-6                            d=1.6  n=6400: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   Saunders geometric                 d=1.6  n=6400: bound 0.0000% (expected 0.00 errors), observed 0; P(X <= 0) = 1.000
+   smallest tail probability: 0.296

@@ -1,0 +1,76 @@
+\begin{table}[H]
+\centering\small
+\caption{Progression rates estimated across all circadian collections ($\degrees\,\mathrm{h}^{-1}$, with 95\% intervals from 1,000 within-collection bootstrap resamples). Ground-truth circadian rate is $15.0$--$15.2\degrees\,\mathrm{h}^{-1}$ for collection means and $7.5$--$7.6\degrees\,\mathrm{h}^{-1}$ for the SCN covariance axis. Departure gives root-mean-square angular residual around uniform rotation; SE gives median per-collection angular standard error; Information gives median per-cell Fisher weight ($p$ for mean, $q$ for axis).}\label{tab:seq-rates}
+\begin{tabular}{llrlrrr}\toprule
+Cells & Plane & Signal & Rate [95\% CI] & Departure ($\degrees$) & SE ($\degrees$) & Information \\ \midrule
+SCN neurons & Pilot dynamic & Mean & $15.03$ [14.76, 15.34] & 45 & 6.8 & 0.31 \\
+SCN neurons & Pilot dynamic & Axis & $7.69$ [7.32, 8.02] & 15 & 4.5 & 0.19 \\
+SCN neurons & Label-free PCA & Mean & $15.18$ [14.91, 15.48] & 43 & 6.1 & 0.35 \\
+SCN neurons & Label-free PCA & Axis & $7.36$ [7.10, 7.61] & 15 & 3.8 & 0.20 \\
+SCN neurons & Split-sample PCA & Mean & $15.30$ [14.93, 15.74] & 39 & 7.9 & 0.34 \\
+SCN neurons & Split-sample PCA & Axis & $7.52$ [7.12, 7.89] & 17 & 5.9 & 0.17 \\
+\addlinespace
+SCN, all cells & Pilot dynamic & Mean & $14.99$ [14.77, 15.20] & 38 & 3.5 & 0.34 \\
+SCN, all cells & Pilot dynamic & Axis & $-0.77$ [$-0.91$, 7.60] & 27 & 3.6 & 0.08 \\
+SCN, all cells & Label-free PCA & Mean & $16.01$ [15.73, 16.30] & 53 & 3.8 & 0.25 \\
+SCN, all cells & Label-free PCA & Axis & $7.37$ [$-7.05$, 7.63] & 39 & 3.3 & 0.08 \\
+\addlinespace
+Fly, LD & Pilot dynamic & Mean & $14.47$ [13.71, 15.28] & 43 & 2.9 & 3.90 \\
+Fly, LD & Pilot dynamic & Axis & $-0.86$ [$-1.46$, $-0.17$] & 38 & 5.3 & 0.30 \\
+Fly, LD & Label-free PCA & Mean & $15.12$ [14.45, 15.71] & 39 & 5.2 & 1.01 \\
+Fly, LD & Label-free PCA & Axis & $1.50$ [1.07, 1.90] & 16 & 1.6 & 2.75 \\
+\addlinespace
+Fly, DD & Pilot dynamic & Mean & $14.87$ [14.21, 15.65] & 22 & 4.9 & 1.36 \\
+Fly, DD & Pilot dynamic & Axis & $0.69$ [$-0.47$, 1.98] & 17 & 5.0 & 0.34 \\
+Fly, DD & Label-free PCA & Mean & $15.34$ [14.63, 16.06] & 30 & 6.8 & 0.60 \\
+Fly, DD & Label-free PCA & Axis & $2.02$ [1.30, 2.61] & 23 & 2.1 & 1.35 \\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Without-replacement destructive replays of mouse SCN neurons (mean direction, confidence sets expanded by pilot-declared tolerance; 1,000 replays per cell). Entries report the percentage of replays retaining $[15.0,15.2]\degrees\,\mathrm{h}^{-1}$ while excluding distant rivals ($0$ and $30\degrees\,\mathrm{h}^{-1}$) or all four rivals (including $12.0$ and $20.0\degrees\,\mathrm{h}^{-1}$) at $n$ neurons per collection. Equal-spacing rows average every schedule of that spacing over its start times on the 4-h grid.}\label{tab:seq-designs}
+\begin{tabular}{rlrrrrrr}\toprule
+ & & \multicolumn{3}{c}{Far rivals excluded (\%)} & \multicolumn{3}{c}{All rivals excluded (\%)} \\ \cmidrule(lr){3-5}\cmidrule(lr){6-8}
+$K$ & Schedule & $n=100$ & 200 & 400 & 100 & 200 & 400 \\ \midrule
+2 & PPS max--min (CT18, 54) & 69.4 & 98.2 & 100.0 & 32.9 & 88.9 & 100.0 \\
+2 & Every 12\,h & 24.7 & 49.9 & 64.7 & 0.0 & 0.0 & 0.1 \\
+2 & Every 24\,h & 0.1 & 0.1 & 0.3 & 0.0 & 0.0 & 0.0 \\
+\addlinespace
+3 & PPS max--min (CT14, 18, 54) & 62.9 & 98.3 & 100.0 & 26.6 & 88.8 & 100.0 \\
+3 & PPS, pilot-simulated & 41.1 & 93.0 & 100.0 & 26.6 & 77.6 & 99.0 \\
+3 & Every 4\,h & 2.6 & 16.4 & 41.1 & 0.0 & 0.1 & 0.1 \\
+3 & Every 8\,h & 17.9 & 45.5 & 50.0 & 0.0 & 0.0 & 0.0 \\
+3 & Every 12\,h & 20.7 & 46.8 & 64.3 & 0.0 & 0.5 & 9.0 \\
+3 & Every 16\,h & 7.2 & 22.4 & 30.0 & 0.3 & 3.9 & 22.7 \\
+3 & Every 20\,h & 0.8 & 8.8 & 42.2 & 0.8 & 8.8 & 42.2 \\
+3 & Median across all 220 schedules & 0.1 & 0.6 & 9.0 & 0.0 & 0.0 & 0.0 \\
+\addlinespace
+4 & PPS max--min (CT14, 18, 50, 54) & 65.0 & 99.6 & 100.0 & 19.2 & 79.1 & 100.0 \\
+4 & Every 4\,h & 11.9 & 35.6 & 68.5 & 0.0 & 0.1 & 0.1 \\
+4 & Every 8\,h & 16.4 & 38.1 & 47.5 & 0.0 & 0.4 & 3.3 \\
+4 & Every 12\,h & 26.1 & 54.2 & 63.3 & 3.1 & 19.7 & 59.6 \\
+4 & Median across all 495 schedules & 0.4 & 4.5 & 37.8 & 0.0 & 0.0 & 0.0 \\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Calibration of 20\%-pilot predictions against destructive outcomes across all 715 three- and four-collection schedules and $n\in\{25,50,100,200,400\}$ (3,575 schedule-by-budget pairs per row; 95\% bootstrap slope intervals; MAE in percentage points).}\label{tab:seq-calibration}
+\begin{tabular}{lllrrrlr}\toprule
+Signal & Tolerance & Event & Predicted & Observed & MAE & Slope [95\% CI] & Spearman \\  & & & (\%) & (\%) & (points) & & \\ \midrule
+Mean & None & Reference kept & 88.8 & 82.7 & 8.3 & 1.04 [1.02, 1.06] & 0.53 \\
+Mean & None & Far rivals excluded & 28.8 & 27.9 & 9.2 & 0.95 [0.94, 0.97] & 0.87 \\
+Mean & None & All rivals excluded & 15.5 & 13.9 & 6.5 & 0.88 [0.85, 0.90] & 0.84 \\
+Mean & Declared & Reference kept & 100.0 & 98.9 & 1.1 & -- & 0.32 \\
+Mean & Declared & Far rivals excluded & 18.2 & 19.0 & 4.2 & 0.99 [0.97, 1.00] & 0.93 \\
+Mean & Declared & All rivals excluded & 7.4 & 5.3 & 3.1 & 0.72 [0.68, 0.76] & 0.81 \\
+\addlinespace
+Axis & None & Reference kept & 92.7 & 98.5 & 6.0 & 0.24 [0.22, 0.26] & 0.35 \\
+Axis & None & Far rivals excluded & 14.5 & 10.0 & 10.4 & 0.69 [0.64, 0.74] & 0.81 \\
+Axis & None & All rivals excluded & 5.8 & 5.1 & 5.3 & 0.85 [0.76, 0.94] & 0.77 \\
+Axis & Declared & Reference kept & 100.0 & 100.0 & 0.0 & -- & 0.01 \\
+Axis & Declared & Far rivals excluded & 7.5 & 4.5 & 5.3 & 0.63 [0.56, 0.69] & 0.71 \\
+Axis & Declared & All rivals excluded & 0.8 & 1.7 & 1.5 & 1.59 [1.30, 1.88] & 0.58 \\
+\bottomrule\end{tabular}
+\end{table}

@@ -1,0 +1,37 @@
+{
+  "validation included: class correct": {
+    "count": 30,
+    "of": 30,
+    "fraction": 1.0,
+    "wilson_low": 0.8864866068260312,
+    "wilson_high": 0.9999999999999999
+  },
+  "validation included: times exactly correct": {
+    "count": 27,
+    "of": 30,
+    "fraction": 0.9,
+    "wilson_low": 0.7437891742081593,
+    "wilson_high": 0.9654001112526658
+  },
+  "validation included: single-cell time course": {
+    "count": 21,
+    "of": 30,
+    "fraction": 0.7,
+    "wilson_low": 0.5212421254128503,
+    "wilson_high": 0.833352517317562
+  },
+  "validation excluded: exclusion correct under protocol": {
+    "count": 19,
+    "of": 20,
+    "fraction": 0.95,
+    "wilson_low": 0.763868806553258,
+    "wilson_high": 0.9911185511992047
+  },
+  "validation excluded: true time course, not recoverable by protocol": {
+    "count": 7,
+    "of": 20,
+    "fraction": 0.35,
+    "wilson_low": 0.18119182410108206,
+    "wilson_high": 0.5671457233147638
+  }
+}

@@ -1,0 +1,11 @@
+# Power to exclude a specified Gaussian rival
+
+Run `python rival-power/gaussian_power.py` from the paper directory. The script uses the core NumPy and SciPy dependencies. It regenerates `gaussian-power.csv` in this directory from the 88 benchmark schedules in `source-data/figure-3-exclusion.csv`, runs an analytical F-distribution check and draws 250,000 independent scatter matrices per simple law for each visit of the near-aliased schedule. The simulation seed is 28351. The mathematical derivation is given in `power-note.tex`.
+
+The `simple_pair_power` column is the upper bound on the probability that a uniformly valid 95% set excludes the rival at a rate gap of π. Each row compares two fully specified Gaussian laws with matching spectra at the KL-minimizing relative phase. The simple-pair bound can be calculated even though attaining it with a confidence set that covers every phase and rate is a different problem. The last two columns contain the empirical frequencies of the joint event of retaining the true rate and excluding the rival, with 4,000 experiments per design. Table entries are rounded to 10 decimals. A printed 1.0000000000 can denote a value sufficiently close to one to round to one. The distributional expression is exact and its inversion uses floating point. The separate two-design simulation of 5,000 trials per schedule is in `example-outputs/schedule-check.csv`.
+
+Numerical inversion follows the characteristic-function approach to quadratic forms in normal variables. [Imhof (1961), Biometrika](https://doi.org/10.1093/biomet/48.3-4.419)
+
+`oracle-counts.csv` reports minimum equal cells per visit at which the simple-pair power reaches 80% or 90% for the two named schedules. This is a necessary sample size for the composite confidence-set problem, conditional on the Gaussian model, equal allocation and planning spectra. The neighboring integer counts verify each crossing.
+
+`python rival-power/check_tolerance_geometry.py` checks the separate angular-deviation threshold from the model-tolerance analysis. It minimizes the maximum allowed angular deviation by linear programming under separate constraints for the true and competing slope families. It compares the results with the largest-circular-gap formula on the RPE1 three-visit offsets and 31 random configurations.

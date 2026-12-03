@@ -1,0 +1,166 @@
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Confirmatory four-visit benchmark at 400 cells per visit (1,600 total cells; 5,000 independent experiments per setting). All rules were selected at planning relaxation rate $\lambda=0.9$ without access to confirmatory draws. Large errors denote rate errors $\ge\pi/2$ (\%); interior visits are given in ticks of $1/24$, with bracketed percentages indicating optimized PPS cell shares.}
+\label{tab:fair-confirm-400}
+\begin{tabular}{llrrrrrr}\toprule
+& & \multicolumn{3}{c}{Large errors (\%)} & \multicolumn{3}{c}{MSE}\\\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Rule & Schedule & 0.35 & 0.90 & 1.60 & 0.35 & 0.90 & 1.60\\\midrule
+Equal, 4 visits & 8,16 & 26.66 & 32.86 & 45.96 & 23.4 & 23.5 & 22.9\\
+Equal, 6 visits & 6 equal & 0.26 & 8.18 & 29.08 & 0.175 & 2.70 & 8.14\\
+Unweighted window, earlier & 4,16 & 2.42 & 15.62 & 31.44 & 0.554 & 2.36 & 4.59\\
+Unweighted window, reflected & 8,20 & 4.36 & 28.62 & 48.06 & 3.10 & 18.0 & 25.0\\
+PowerCHORD, earlier & 4,9 & 1.06 & 9.00 & 22.32 & 0.209 & 1.15 & 3.37\\
+Geometric (Saunders) & 3,10 & 1.58 & 10.88 & 26.14 & 0.563 & 1.96 & 3.92\\
+Targeted PPS & 8,12 & 1.62 & 15.28 & 37.54 & 1.10 & 9.01 & 18.9\\
+PPS-risk, MSE (interval errors) & 6,17 & 2.28 & 15.40 & 33.22 & 1.79 & 8.02 & 13.3\\
+PPS-risk, large errors & 7,11 & 1.02 & 11.26 & 30.46 & 0.885 & 6.49 & 15.5\\
+Robust PPS-risk, large errors & 6,10 & 0.56 & 8.50 & 24.92 & 0.355 & 3.64 & 9.89\\
+PPS-risk, large errors + allocation & 6,11 [22/26/50/2\%] & 0.52 & 3.98 & 18.82 & 0.767 & 2.78 & 9.11\\
+PPS-risk, MSE (Ziv--Zakai) & 5,10 & 0.72 & 7.70 & 22.56 & 0.298 & 1.81 & 5.33\\
+Robust PPS-risk, MSE (Ziv--Zakai) & 4,9 & 1.06 & 9.00 & 22.32 & 0.209 & 1.15 & 3.37\\
+PPS-risk, MSE (Ziv--Zakai) + allocation & 5,10 [25/31/42/2\%] & 0.34 & 2.60 & 14.34 & 0.269 & 1.03 & 3.82\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Confirmatory four-visit benchmark at 1,600 cells per visit (6,400 total cells; 5,000 independent experiments per setting). All rules were selected at planning relaxation rate $\lambda=0.9$ without access to confirmatory draws. Large errors denote rate errors $\ge\pi/2$ (\%); interior visits are given in ticks of $1/24$, with bracketed percentages indicating optimized PPS cell shares.}
+\label{tab:fair-confirm-1600}
+\begin{tabular}{llrrrrrr}\toprule
+& & \multicolumn{3}{c}{Large errors (\%)} & \multicolumn{3}{c}{MSE}\\\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Rule & Schedule & 0.35 & 0.90 & 1.60 & 0.35 & 0.90 & 1.60\\\midrule
+Equal, 4 visits & 8,16 & 26.24 & 25.46 & 30.02 & 23.3 & 22.4 & 23.7\\
+Equal, 6 visits & 6 equal & 0.00 & 0.02 & 3.46 & 0.0226 & 0.0997 & 0.599\\
+Unweighted window, earlier & 4,16 & 0.00 & 0.38 & 7.12 & 0.0196 & 0.116 & 0.745\\
+Unweighted window, reflected & 8,20 & 0.00 & 5.38 & 27.66 & 0.0179 & 4.61 & 20.6\\
+PowerCHORD, earlier & 4,9 & 0.00 & 0.08 & 2.10 & 0.0273 & 0.104 & 0.392\\
+Geometric (Saunders) & 3,10 & 0.00 & 0.14 & 3.34 & 0.0252 & 0.105 & 0.483\\
+Targeted PPS & 8,12 & 0.00 & 0.34 & 10.02 & 0.0240 & 0.318 & 7.21\\
+PPS-risk, MSE (interval errors) & 6,17 & 0.06 & 1.02 & 8.42 & 0.113 & 1.43 & 6.07\\
+PPS-risk, large errors & 5,10 & 0.00 & 0.02 & 1.84 & 0.0266 & 0.0906 & 0.546\\
+Robust PPS-risk, large errors & 5,8 & 0.00 & 0.02 & 1.60 & 0.0289 & 0.103 & 0.452\\
+PPS-risk, large errors + allocation & 5,10 [23/23/51/2\%] & 0.00 & 0.00 & 0.20 & 0.0483 & 0.0829 & 0.195\\
+PPS-risk, MSE (Ziv--Zakai) & 5,15 & 0.00 & 0.08 & 4.74 & 0.0210 & 0.107 & 0.991\\
+Robust PPS-risk, MSE (Ziv--Zakai) & 4,12 & 0.00 & 0.06 & 3.62 & 0.0236 & 0.0919 & 0.488\\
+PPS-risk, MSE (Ziv--Zakai) + allocation & 5,15 [21/19/57/2\%] & 0.00 & 0.04 & 3.32 & 0.0262 & 0.0701 & 0.930\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Confirmatory four-visit benchmark at 6,400 cells per visit (25,600 total cells; 5,000 independent experiments per setting). All rules were selected at planning relaxation rate $\lambda=0.9$ without access to confirmatory draws. Large errors denote rate errors $\ge\pi/2$ (\%); interior visits are given in ticks of $1/24$, with bracketed percentages indicating optimized PPS cell shares.}
+\label{tab:fair-confirm-6400}
+\begin{tabular}{llrrrrrr}\toprule
+& & \multicolumn{3}{c}{Large errors (\%)} & \multicolumn{3}{c}{MSE}\\\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Rule & Schedule & 0.35 & 0.90 & 1.60 & 0.35 & 0.90 & 1.60\\\midrule
+Equal, 4 visits & 8,16 & 25.48 & 26.34 & 27.40 & 22.6 & 23.4 & 24.2\\
+Equal, 6 visits & 6 equal & 0.00 & 0.00 & 0.02 & 0.00583 & 0.0173 & 0.0778\\
+Unweighted window, earlier & 4,16 & 0.00 & 0.00 & 0.18 & 0.00473 & 0.0196 & 0.124\\
+Unweighted window, reflected & 8,20 & 0.00 & 0.02 & 11.62 & 0.00440 & 0.0338 & 10.2\\
+PowerCHORD, earlier & 4,9 & 0.00 & 0.00 & 0.00 & 0.00655 & 0.0231 & 0.0845\\
+Geometric (Saunders) & 3,10 & 0.00 & 0.00 & 0.02 & 0.00601 & 0.0226 & 0.0973\\
+Targeted PPS & 8,12 & 0.00 & 0.00 & 0.28 & 0.00590 & 0.0168 & 0.303\\
+PPS-risk, MSE (interval errors) & 10,15 & 0.00 & 0.00 & 3.68 & 0.00504 & 0.0149 & 2.08\\
+PPS-risk, large errors & 5,9 & 0.00 & 0.00 & 0.00 & 0.00671 & 0.0220 & 0.0749\\
+Robust PPS-risk, large errors & 5,8 & 0.00 & 0.00 & 0.00 & 0.00697 & 0.0233 & 0.0766\\
+PPS-risk, large errors + allocation & 4,10 [21/23/54/2\%] & 0.00 & 0.00 & 0.00 & 0.0120 & 0.0216 & 0.0505\\
+PPS-risk, MSE (Ziv--Zakai) & 11,16 & 0.00 & 0.00 & 7.30 & 0.00474 & 0.0144 & 3.23\\
+Robust PPS-risk, MSE (Ziv--Zakai) & 5,16 & 0.00 & 0.00 & 0.08 & 0.00489 & 0.0187 & 0.133\\
+PPS-risk, MSE (Ziv--Zakai) + allocation & 11,16 [23/18/56/2\%] & 0.00 & 0.00 & 3.74 & 0.00546 & 0.0134 & 1.52\\
+\bottomrule\end{tabular}
+\end{table}
+
+% Generated by make_tables.py from results/performance.csv and selected-schedules.csv
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Four-visit design benchmark at 400 cells per visit (1,600 total cells; 5,000 trials per setting). All rules were selected at planning relaxation rate $\lambda=0.9$, and the estimator uses planning amplitudes. Large errors denote rate errors $\ge\pi/2$ (\%); interior visits are given in ticks of $1/24$, with bracketed percentages indicating optimized PPS cell shares.}
+\label{tab:fair-benchmark-400}
+\begin{tabular}{llrrrrrr}\toprule
+& & \multicolumn{3}{c}{Large errors (\%)} & \multicolumn{3}{c}{MSE}\\\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Rule & Schedule & 0.35 & 0.90 & 1.60 & 0.35 & 0.90 & 1.60\\\midrule
+Equal, 4 visits & 8,16 & 27.14 & 33.10 & 46.68 & 23.7 & 24.2 & 22.8\\
+Equal, 5 visits & 5 equal & 2.48 & 11.78 & 32.58 & 3.26 & 7.22 & 12.4\\
+Equal, 6 visits & 6 equal & 0.62 & 8.26 & 30.10 & 0.363 & 2.73 & 8.21\\
+Local Fisher information & 15,17 & 13.18 & 48.04 & 67.90 & 7.61 & 19.2 & 25.8\\
+Global $\kappa$ & 2,4 & 15.88 & 23.16 & 33.04 & 1.61 & 2.06 & 2.89\\
+Unweighted window, earlier & 4,16 & 2.84 & 14.46 & 30.96 & 0.600 & 2.25 & 4.53\\
+Unweighted window, reflected & 8,20 & 4.82 & 27.42 & 49.02 & 3.32 & 17.6 & 24.9\\
+PowerCHORD, earlier & 4,9 & 1.44 & 7.70 & 22.06 & 0.244 & 1.22 & 3.31\\
+PowerCHORD, reflected & 15,20 & 7.70 & 47.34 & 69.06 & 2.75 & 19.1 & 27.0\\
+Geometric (Saunders) & 3,10 & 1.86 & 10.24 & 25.64 & 0.567 & 1.87 & 3.89\\
+Targeted PPS & 8,12 & 2.12 & 14.32 & 37.88 & 1.42 & 8.53 & 19.4\\
+PPS-risk, large errors & 7,11 & 1.36 & 10.36 & 31.66 & 1.06 & 5.91 & 15.9\\
+PPS-risk, MSE (interval errors) & 6,17 & 2.62 & 14.58 & 34.00 & 2.04 & 7.43 & 13.6\\
+Robust PPS-risk, MSE & 4,8 & 1.98 & 8.22 & 21.48 & 0.287 & 1.13 & 3.15\\
+Robust PPS-risk, large errors & 6,10 & 0.98 & 7.66 & 25.48 & 0.514 & 3.28 & 10.0\\
+PPS-risk, MSE + allocation & 6,18 [22/20/36/23\%] & 4.22 & 17.50 & 38.08 & 3.81 & 9.14 & 14.8\\
+PPS-risk, large errors + allocation & 6,11 [22/26/50/2\%] & 0.70 & 3.70 & 19.46 & 0.796 & 2.77 & 9.50\\
+Equal times + PPS allocation & 8,16 [22/17/30/32\%] & 27.26 & 35.98 & 51.86 & 23.6 & 24.6 & 23.4\\
+Unweighted-window times + PPS allocation & 4,16 [12/28/29/31\%] & 3.34 & 16.84 & 33.86 & 1.05 & 3.36 & 5.59\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Four-visit design benchmark at 1,600 cells per visit (6,400 total cells; 5,000 trials per setting). All rules were selected at planning relaxation rate $\lambda=0.9$, and the estimator uses planning amplitudes. Large errors denote rate errors $\ge\pi/2$ (\%); interior visits are given in ticks of $1/24$, with bracketed percentages indicating optimized PPS cell shares.}
+\label{tab:fair-benchmark-1600}
+\begin{tabular}{llrrrrrr}\toprule
+& & \multicolumn{3}{c}{Large errors (\%)} & \multicolumn{3}{c}{MSE}\\\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Rule & Schedule & 0.35 & 0.90 & 1.60 & 0.35 & 0.90 & 1.60\\\midrule
+Equal, 4 visits & 8,16 & 25.44 & 25.96 & 30.40 & 22.5 & 23.0 & 23.6\\
+Equal, 5 visits & 5 equal & 1.00 & 1.86 & 7.38 & 1.56 & 2.85 & 6.02\\
+Equal, 6 visits & 6 equal & 0.00 & 0.00 & 3.50 & 0.0241 & 0.0719 & 0.598\\
+Local Fisher information & 15,17 & 0.40 & 19.46 & 57.92 & 0.370 & 8.71 & 23.0\\
+Global $\kappa$ & 2,4 & 0.64 & 2.94 & 9.60 & 0.0858 & 0.333 & 0.836\\
+Unweighted window, earlier & 4,16 & 0.00 & 0.44 & 6.76 & 0.0191 & 0.123 & 0.719\\
+Unweighted window, reflected & 8,20 & 0.00 & 5.16 & 27.12 & 0.0175 & 4.32 & 20.0\\
+PowerCHORD, earlier & 4,9 & 0.00 & 0.08 & 2.42 & 0.0268 & 0.107 & 0.402\\
+PowerCHORD, reflected & 15,20 & 0.00 & 13.30 & 58.28 & 0.0148 & 5.37 & 23.6\\
+Geometric (Saunders) & 3,10 & 0.00 & 0.10 & 4.04 & 0.0247 & 0.107 & 0.521\\
+Targeted PPS & 8,12 & 0.00 & 0.32 & 10.08 & 0.0235 & 0.323 & 7.15\\
+PPS-risk, large errors & 5,10 & 0.00 & 0.04 & 1.98 & 0.0261 & 0.0939 & 0.459\\
+PPS-risk, MSE (interval errors) & 6,17 & 0.00 & 0.82 & 9.32 & 0.0192 & 1.12 & 7.08\\
+Robust PPS-risk, MSE & 5,14 & 0.00 & 0.08 & 4.40 & 0.0215 & 0.0867 & 0.871\\
+Robust PPS-risk, large errors & 5,8 & 0.00 & 0.06 & 1.46 & 0.0284 & 0.107 & 0.392\\
+PPS-risk, MSE + allocation & 6,18 [22/20/36/23\%] & 0.90 & 2.10 & 11.24 & 1.40 & 2.89 & 7.11\\
+PPS-risk, large errors + allocation & 5,10 [23/23/51/2\%] & 0.00 & 0.00 & 0.12 & 0.0482 & 0.0843 & 0.235\\
+Equal times + PPS allocation & 8,16 [22/17/30/32\%] & 25.66 & 26.02 & 32.36 & 22.8 & 23.0 & 23.3\\
+Unweighted-window times + PPS allocation & 4,16 [22/22/28/29\%] & 0.00 & 0.36 & 7.90 & 0.0187 & 0.110 & 0.880\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Four-visit design benchmark at 6,400 cells per visit (25,600 total cells; 5,000 trials per setting). All rules were selected at planning relaxation rate $\lambda=0.9$, and the estimator uses planning amplitudes. Large errors denote rate errors $\ge\pi/2$ (\%); interior visits are given in ticks of $1/24$, with bracketed percentages indicating optimized PPS cell shares.}
+\label{tab:fair-benchmark-6400}
+\begin{tabular}{llrrrrrr}\toprule
+& & \multicolumn{3}{c}{Large errors (\%)} & \multicolumn{3}{c}{MSE}\\\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Rule & Schedule & 0.35 & 0.90 & 1.60 & 0.35 & 0.90 & 1.60\\\midrule
+Equal, 4 visits & 8,16 & 25.14 & 25.08 & 25.38 & 22.3 & 22.3 & 22.5\\
+Equal, 5 visits & 5 equal & 0.40 & 0.82 & 1.54 & 0.630 & 1.28 & 2.37\\
+Equal, 6 visits & 6 equal & 0.00 & 0.00 & 0.00 & 0.00599 & 0.0170 & 0.0789\\
+Local Fisher information & 15,17 & 0.00 & 1.16 & 35.90 & 0.00425 & 0.566 & 13.4\\
+Global $\kappa$ & 2,4 & 0.00 & 0.02 & 0.38 & 0.00682 & 0.0400 & 0.214\\
+Unweighted window, earlier & 4,16 & 0.00 & 0.00 & 0.18 & 0.00481 & 0.0195 & 0.130\\
+Unweighted window, reflected & 8,20 & 0.00 & 0.04 & 11.74 & 0.00455 & 0.0519 & 10.2\\
+PowerCHORD, earlier & 4,9 & 0.00 & 0.00 & 0.00 & 0.00672 & 0.0230 & 0.0864\\
+PowerCHORD, reflected & 15,20 & 0.00 & 0.18 & 33.82 & 0.00393 & 0.0450 & 14.3\\
+Geometric (Saunders) & 3,10 & 0.00 & 0.00 & 0.00 & 0.00611 & 0.0225 & 0.101\\
+Targeted PPS & 8,12 & 0.00 & 0.00 & 0.22 & 0.00612 & 0.0167 & 0.239\\
+PPS-risk, large errors & 5,9 & 0.00 & 0.00 & 0.00 & 0.00693 & 0.0218 & 0.0760\\
+PPS-risk, MSE (interval errors) & 10,15 & 0.00 & 0.00 & 3.66 & 0.00523 & 0.0149 & 2.05\\
+Robust PPS-risk, MSE & 6,18 & 0.34 & 0.82 & 1.84 & 0.534 & 1.28 & 2.76\\
+Robust PPS-risk, large errors & 5,8 & 0.00 & 0.00 & 0.00 & 0.00722 & 0.0232 & 0.0772\\
+PPS-risk, MSE + allocation & 12,18 [22/26/50/2\%] & 0.48 & 0.76 & 8.30 & 0.752 & 1.18 & 4.90\\
+PPS-risk, large errors + allocation & 4,10 [21/23/54/2\%] & 0.00 & 0.00 & 0.00 & 0.0121 & 0.0221 & 0.0505\\
+Equal times + PPS allocation & 8,16 [23/8/66/2\%] & 25.60 & 24.66 & 25.50 & 22.7 & 21.9 & 22.4\\
+Unweighted-window times + PPS allocation & 4,16 [21/9/67/2\%] & 0.00 & 0.00 & 0.20 & 0.00511 & 0.0140 & 0.108\\
+\bottomrule\end{tabular}
+\end{table}
+

@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrrrrrr}\toprule
+ & \multicolumn{2}{c}{30\,min, $n=50$, pilot tol.} & \multicolumn{2}{c}{30\,min, $n=50$, none} & \multicolumn{2}{c}{Mitosis, $n=50$, pilot tol.} & \multicolumn{2}{c}{30\,min, $n=100$, hist.} & \multicolumn{2}{c}{Mitosis, $n=100$, hist.}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Schedule & Wald / PL & PL kept (min) & Wald / PL & PL kept (min) & Wald / PL & PL kept (min) & Wald / PL & PL kept (min) & Wald / PL & PL kept (min)\\\midrule
+Equal (0, 3, 6\,h) & 0.0 / 0.0 & 47.4 & 0.0 / 0.0 & 43.5 & 0.0 / 0.0 & 46.1 & 0.0 / 0.0 & 85.4 & 0.0 / 0.0 & 68.0\\
+Shifted (0, 2\,h\,35\,min, 6\,h) & 0.0 / 4.0 & 32.4 & 0.5 / 2.8 & 34.4 & 0.0 / 0.2 & 15.8 & 0.0 / 18.2 & 62.6 & 0.0 / 0.1 & 70.7\\
+Quarter turn, early & 74.5 / 78.4 & 63.1 & 55.8 / 53.5 & 47.8 & 45.6 / 44.5 & 19.0 & 96.3 / 55.2 & 55.5 & 83.5 / 95.7 & 76.5\\
+Quarter turn, late & 86.4 / 62.2 & 49.2 & 79.9 / 47.2 & 38.1 & 53.2 / 42.6 & 13.9 & 97.3 / 43.9 & 38.6 & 94.7 / 56.6 & 53.9\\
+Dense-pilot plan & 80.1 / 73.2 & 51.0 & 77.7 / 46.1 & 37.9 & 30.0 / 42.6 & 27.3 & 93.5 / 50.7 & 39.8 & 50.1 / 66.8 & 61.9\\
+History plan & 82.2 / 53.3 & 51.3 & 81.5 / 44.0 & 38.6 & 41.1 / 44.3 & 16.1 & 97.8 / 41.0 & 40.0 & 2.4 / 60.7 & 60.7\\
+History plan, tol.-aware & 86.8 / 60.8 & 48.4 & 82.1 / 45.7 & 36.9 & 45.6 / 44.5 & 19.0 & 92.2 / 46.2 & 41.7 & 83.5 / 95.7 & 76.5\\
+\bottomrule\end{tabular}

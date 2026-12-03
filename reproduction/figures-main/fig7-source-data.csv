@@ -1,0 +1,139 @@
+panel,group,hours_after_window_start,information_per_cell,design,visit_hours_after_window_start,inference,percent_truth_kept,percent_both_aliases_excluded,psi60_per_cell,cells_per_visit,comparison,median_difference_points,p2_5,p97_5,share_cohorts_positive,arc_method
+a,untreated,0.0,6.757605304829384,,,,,,,,,,,,,
+a,untreated,0.25,6.575187408405374,,,,,,,,,,,,,
+a,untreated,0.5,5.475861047937356,,,,,,,,,,,,,
+a,untreated,0.75,5.687557897865147,,,,,,,,,,,,,
+a,untreated,1.0,3.7895829026723966,,,,,,,,,,,,,
+a,untreated,1.25,2.3979861865903005,,,,,,,,,,,,,
+a,untreated,1.5,1.518939490512169,,,,,,,,,,,,,
+a,untreated,1.75,1.0935929368831687,,,,,,,,,,,,,
+a,untreated,2.0,0.8895485795575424,,,,,,,,,,,,,
+a,untreated,2.25,0.7455225700709358,,,,,,,,,,,,,
+a,untreated,2.5,0.7090597437695744,,,,,,,,,,,,,
+a,untreated,2.75,0.7995759255511218,,,,,,,,,,,,,
+a,untreated,3.0,0.9128248393919156,,,,,,,,,,,,,
+a,untreated,3.25,1.054563542800195,,,,,,,,,,,,,
+a,untreated,3.5,1.14351027165292,,,,,,,,,,,,,
+a,untreated,3.75,1.0585494251711476,,,,,,,,,,,,,
+a,untreated,4.0,0.8794194066758532,,,,,,,,,,,,,
+a,untreated,4.25,0.6987040038184313,,,,,,,,,,,,,
+a,untreated,4.5,0.6463096020336369,,,,,,,,,,,,,
+a,untreated,4.75,0.6155147193558996,,,,,,,,,,,,,
+a,untreated,5.0,0.605224870023462,,,,,,,,,,,,,
+a,untreated,5.25,0.5349887031867977,,,,,,,,,,,,,
+a,untreated,5.5,0.4613114319152238,,,,,,,,,,,,,
+a,untreated,5.75,0.3624107146143098,,,,,,,,,,,,,
+a,untreated,6.0,0.3221646505898016,,,,,,,,,,,,,
+a,palbociclib,0.0,32.260464890473415,,,,,,,,,,,,,
+a,palbociclib,0.25,29.918835810751503,,,,,,,,,,,,,
+a,palbociclib,0.5,25.316048539247934,,,,,,,,,,,,,
+a,palbociclib,0.75,18.984727441502613,,,,,,,,,,,,,
+a,palbociclib,1.0,27.60606113635546,,,,,,,,,,,,,
+a,palbociclib,1.25,1.0803815488797968,,,,,,,,,,,,,
+a,palbociclib,1.5,2.172602969116186,,,,,,,,,,,,,
+a,palbociclib,1.75,1.688948916271603,,,,,,,,,,,,,
+a,palbociclib,2.0,0.4153474360550596,,,,,,,,,,,,,
+a,palbociclib,2.25,0.5096978159995283,,,,,,,,,,,,,
+a,palbociclib,2.5,0.4935389937529472,,,,,,,,,,,,,
+a,palbociclib,2.75,0.5235406235525673,,,,,,,,,,,,,
+a,palbociclib,3.0,0.5009372407047856,,,,,,,,,,,,,
+a,palbociclib,3.25,0.4809736280862885,,,,,,,,,,,,,
+a,palbociclib,3.5,0.2628441070183379,,,,,,,,,,,,,
+a,palbociclib,3.75,0.2670626006556458,,,,,,,,,,,,,
+a,palbociclib,4.0,0.13219270438898,,,,,,,,,,,,,
+a,palbociclib,4.25,0.2511250610730398,,,,,,,,,,,,,
+a,palbociclib,4.5,0.1515191481219693,,,,,,,,,,,,,
+a,palbociclib,4.75,0.0746706618796181,,,,,,,,,,,,,
+a,palbociclib,5.0,0.0426118362613856,,,,,,,,,,,,,
+a,palbociclib,5.25,0.0195913756210858,,,,,,,,,,,,,
+a,palbociclib,5.5,0.0136451301634653,,,,,,,,,,,,,
+a,palbociclib,5.75,0.0009750060057038,,,,,,,,,,,,,
+a,palbociclib,6.0,0.0087322133758952,,,,,,,,,,,,,
+b,,,,Equal spacing,0.00 3.00 6.00,"profile likelihood, bootstrap-calibrated",90.75,0.0,7.913712340493455e-33,,,,,,,
+b,,,,Equal spacing,0.00 3.00 6.00,angle (studentized bootstrap),82.55,0.0,7.913712340493455e-33,,,,,,,
+b,,,,Shifted (untreated plan),0.00 2.58 6.00,"profile likelihood, bootstrap-calibrated",82.7,4.6,0.1202321768682202,,,,,,,
+b,,,,Shifted (untreated plan),0.00 2.58 6.00,angle (studentized bootstrap),83.25,1.0,0.1202321768682202,,,,,,,
+b,,,,Quarter turn,0.00 1.50 6.00,"profile likelihood, bootstrap-calibrated",93.9,49.45,2.172602969116186,,,,,,,
+b,,,,Quarter turn,0.00 1.50 6.00,angle (studentized bootstrap),88.45,50.65,2.172602969116186,,,,,,,
+b,,,,"Unweighted window, mirrored twin",3.75 5.25 6.00,"profile likelihood, bootstrap-calibrated",89.85,0.2,0.0238804755476752,,,,,,,
+b,,,,"Unweighted window, mirrored twin",3.75 5.25 6.00,angle (studentized bootstrap),95.15,0.15,0.0238804755476752,,,,,,,
+b,,,,Unweighted window,0.00 0.75 2.25,"profile likelihood, bootstrap-calibrated",97.65,83.55,7.289382274083882,,,,,,,
+b,,,,Unweighted window,0.00 0.75 2.25,angle (studentized bootstrap),96.1,88.3,7.289382274083882,,,,,,,
+b,,,,"PPS, untreated weights",0.00 0.83 3.42,"profile likelihood, bootstrap-calibrated",96.35,76.9,9.988452892622211,,,,,,,
+b,,,,"PPS, untreated weights",0.00 0.83 3.42,angle (studentized bootstrap),95.85,76.1,9.988452892622211,,,,,,,
+b,,,,"PPS, treated weights",0.00 0.83 1.00,"profile likelihood, bootstrap-calibrated",98.3,97.95,17.156850513884805,,,,,,,
+b,,,,"PPS, treated weights",0.00 0.83 1.00,angle (studentized bootstrap),99.5,95.7,17.156850513884805,,,,,,,
+c,,,,Equal spacing,,,99.2,0.0,,6,,,,,,
+c,,,,Equal spacing,,,95.0,0.0,,8,,,,,,
+c,,,,Equal spacing,,,89.2,0.0,,12,,,,,,
+c,,,,Equal spacing,,,87.35,0.0,,16,,,,,,
+c,,,,Equal spacing,,,88.45,0.0,,20,,,,,,
+c,,,,Equal spacing,,,90.75,0.0,,24,,,,,,
+c,,,,Shifted (untreated plan),,,98.85,0.0,,6,,,,,,
+c,,,,Shifted (untreated plan),,,92.9,0.5,,8,,,,,,
+c,,,,Shifted (untreated plan),,,84.5,1.55,,12,,,,,,
+c,,,,Shifted (untreated plan),,,81.55,2.45,,16,,,,,,
+c,,,,Shifted (untreated plan),,,82.5,2.95,,20,,,,,,
+c,,,,Shifted (untreated plan),,,82.7,4.6,,24,,,,,,
+c,,,,Quarter turn,,,98.95,2.35,,6,,,,,,
+c,,,,Quarter turn,,,94.7,12.6,,8,,,,,,
+c,,,,Quarter turn,,,89.3,21.9,,12,,,,,,
+c,,,,Quarter turn,,,88.75,33.8,,16,,,,,,
+c,,,,Quarter turn,,,90.45,38.45,,20,,,,,,
+c,,,,Quarter turn,,,93.9,49.45,,24,,,,,,
+c,,,,"Unweighted window, mirrored twin",,,99.65,0.05,,6,,,,,,
+c,,,,"Unweighted window, mirrored twin",,,96.25,0.65,,8,,,,,,
+c,,,,"Unweighted window, mirrored twin",,,92.15,0.6,,12,,,,,,
+c,,,,"Unweighted window, mirrored twin",,,89.85,0.95,,16,,,,,,
+c,,,,"Unweighted window, mirrored twin",,,89.15,0.55,,20,,,,,,
+c,,,,"Unweighted window, mirrored twin",,,89.85,0.2,,24,,,,,,
+c,,,,Unweighted window,,,99.55,3.4,,6,,,,,,
+c,,,,Unweighted window,,,98.05,19.75,,8,,,,,,
+c,,,,Unweighted window,,,96.1,46.35,,12,,,,,,
+c,,,,Unweighted window,,,97.1,66.05,,16,,,,,,
+c,,,,Unweighted window,,,96.95,73.65,,20,,,,,,
+c,,,,Unweighted window,,,97.65,83.55,,24,,,,,,
+c,,,,"PPS, untreated weights",,,99.6,1.2,,6,,,,,,
+c,,,,"PPS, untreated weights",,,98.0,7.95,,8,,,,,,
+c,,,,"PPS, untreated weights",,,96.95,23.95,,12,,,,,,
+c,,,,"PPS, untreated weights",,,96.85,42.2,,16,,,,,,
+c,,,,"PPS, untreated weights",,,96.9,59.85,,20,,,,,,
+c,,,,"PPS, untreated weights",,,96.35,76.9,,24,,,,,,
+c,,,,"PPS, treated weights",,,99.9,5.2,,6,,,,,,
+c,,,,"PPS, treated weights",,,99.15,26.8,,8,,,,,,
+c,,,,"PPS, treated weights",,,97.95,66.25,,12,,,,,,
+c,,,,"PPS, treated weights",,,98.15,86.9,,16,,,,,,
+c,,,,"PPS, treated weights",,,97.95,94.7,,20,,,,,,
+c,,,,"PPS, treated weights",,,98.3,97.95,,24,,,,,,
+d,,,,,,,,,,16,"PPS, treated weights minus Unweighted window",15.2,-2.16,46.67,0.935,
+d,,,,,,,,,,16,"PPS, treated weights minus PPS, untreated weights",39.45,13.03,58.03,1.0,
+d,,,,,,,,,,16,"PPS, treated weights minus Quarter turn",46.45,15.49,65.52,1.0,
+d,,,,,,,,,,24,"PPS, treated weights minus Unweighted window",9.25,-0.91,53.41,0.945,
+d,,,,,,,,,,24,"PPS, treated weights minus PPS, untreated weights",23.45,1.09,62.66,0.98,
+d,,,,,,,,,,24,"PPS, treated weights minus Quarter turn",42.05,13.48,73.91,1.0,
+e,,,,,,,75.45,49.1,,6,,,,,,delta-method angle
+e,,,,,,,84.0,60.75,,8,,,,,,delta-method angle
+e,,,,,,,92.4,80.7,,12,,,,,,delta-method angle
+e,,,,,,,95.7,92.4,,16,,,,,,delta-method angle
+e,,,,,,,97.7,97.7,,24,,,,,,delta-method angle
+e,,,,,,,100.0,0.1,,6,,,,,,studentized bootstrap
+e,,,,,,,99.55,12.1,,8,,,,,,studentized bootstrap
+e,,,,,,,99.15,41.35,,12,,,,,,studentized bootstrap
+e,,,,,,,99.4,70.0,,16,,,,,,studentized bootstrap
+e,,,,,,,99.1,96.2,,24,,,,,,studentized bootstrap
+e,,,,,,,91.5,23.65,,6,,,,,,spatial sign
+e,,,,,,,94.7,30.25,,8,,,,,,spatial sign
+e,,,,,,,97.65,43.95,,12,,,,,,spatial sign
+e,,,,,,,98.9,59.1,,16,,,,,,spatial sign
+e,,,,,,,99.6,84.6,,24,,,,,,spatial sign
+e,,,,,,,99.6,0.25,,6,,,,,,moment ellipse
+e,,,,,,,99.8,0.25,,8,,,,,,moment ellipse
+e,,,,,,,100.0,0.95,,12,,,,,,moment ellipse
+e,,,,,,,99.95,1.6,,16,,,,,,moment ellipse
+e,,,,,,,99.95,2.85,,24,,,,,,moment ellipse
+e,,,,,,,99.9,5.2,,6,,,,,,"profile likelihood, bootstrap-calibrated"
+e,,,,,,,99.15,26.8,,8,,,,,,"profile likelihood, bootstrap-calibrated"
+e,,,,,,,97.95,66.25,,12,,,,,,"profile likelihood, bootstrap-calibrated"
+e,,,,,,,98.15,86.9,,16,,,,,,"profile likelihood, bootstrap-calibrated"
+e,,,,,,,97.95,94.7,,20,,,,,,"profile likelihood, bootstrap-calibrated"
+e,,,,,,,98.3,97.95,,24,,,,,,"profile likelihood, bootstrap-calibrated"

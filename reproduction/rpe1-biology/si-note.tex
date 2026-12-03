@@ -1,0 +1,76 @@
+\subsection{Reporter identity and G1 duration markers}
+We analysed all 358 untreated test tracks (\texttt{0303}), all 5,188 untreated training tracks (\texttt{0403}--\texttt{0611}) and the 73 drug-treated tracks (file prefixes \texttt{0304}, $n=30$, and \texttt{0305}, $n=43$, extracted via CRC-verified HTTP range requests in \path{rpe1-drugged/fetch_drugged_labels.py}; treated with 10\,nM palbociclib, a CDK4/6 inhibitor, according to the data authors' preprint \citep{leger2025arxiv}) \citep{leger2025rpe1,leger2026source}. Within each mitosis-to-mitosis trajectory, reporters are min--max normalized to $[0,1]$. Across normalized cycle fraction, component~1 rises during G1, peaks at 0.43 and degrades at S-phase entry to 0.05 (Cdt1), whereas component~0 remains at 0.03 in early G1, crosses 0.50 at 0.40 of the cycle and averages 0.93 over the final fifth (Geminin) \citep{sakaue2008} (Supplementary Fig.~\ref{fig:bio-identity}a). Ordering coordinates as $(\text{Geminin},\text{Cdt1})$, the nine untreated acquisitions form two series: \texttt{0303}--\texttt{0603} (series~1) and \texttt{0607}--\texttt{0611} (series~2), differing systematically in G1 duration (defined by 5-frame smoothed Geminin exceeding 0.30 after 30\,min, with robustness verified across thresholds 0.20--0.50 and Cdt1 landmarks; Supplementary Fig.~\ref{fig:bio-identity}b,c).
+
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{rpe1-biology/supp-biology-1.pdf}
+\caption{Reporter identity and G1 duration markers across RPE1 cohorts. \textbf{a}, Mean per-track normalized reporter trajectories across normalized cycle fraction ($n=5{,}546$ untreated tracks). \textbf{b}, Distribution of G1 durations by acquisition (boxes, quartiles; whiskers, 10th--90th percentiles; orange, series~1; green, series~2; vermillion, drug-treated). \textbf{c}, Pearson correlation across the nine untreated acquisitions between the dense 0.5--6.5\,h axial rotation rate and median G1/cycle markers, annotated with exact two-sided permutation $P$ values.}
+\label{fig:bio-identity}
+\end{figure}
+
+\subsection{Alignment between the covariance axis and cohort progression}
+Across post-mitotic ages 1--10\,h (tracks spanning $\ge 124$ frames; 354--1,767 per acquisition), we compared the sample covariance major axis against the instantaneous mean progression tangent estimated by $\pm 15$\,min central differences. Across all nine untreated acquisitions, median absolute angular discrepancy spanned $4.95\degrees$--$13.1\degrees$ (95\% whole-track bootstrap intervals within $4.18\degrees$--$17.4\degrees$), while the fraction of total variance along the progression tangent reached 0.763--0.861, within 0.05 of the maximal major-axis share (Supplementary Fig.~\ref{fig:bio-alignment}a,b). Same-age spread therefore reflects dispersion in how far individual cells have advanced along a shared cell-cycle trajectory, turning clockwise from Cdt1 accumulation, through dual-reporter co-rise and Geminin accumulation, to S-entry Cdt1 degradation. In the drug-treated cohort, progression variance share collapsed to 0.508 after approximately 5\,h as the cloud approached isotropy.
+
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{rpe1-biology/supp-biology-2.pdf}
+\caption{Alignment of the covariance axis with mean cohort progression. \textbf{a}, Signed angular difference between the covariance major axis and mean progression tangent across untreated acquisitions (orange, series~1; green, series~2) and the drug-treated cohort (vermillion, plotted where eigengap-to-trace anisotropy $\ge 0.15$). \textbf{b}, Fraction of total cohort variance along the progression direction (dotted line, isotropic value $0.50$).}
+\label{fig:bio-alignment}
+\end{figure}
+
+\subsection{Axial rotation speed, G1 duration and common-path decomposition}
+Dense axial rotation rates over 0.5--6.5\,h were estimated via trace-normalized circular regression $\argmax_{v\in[-90,90]}|\sum_t u_te^{-2\ii vt}|$, agreeing with unwrapped linear fits within $0.25\degrees\,\mathrm{h}^{-1}$ across all nine untreated acquisitions while avoiding branch jumps at low anisotropy (Supplementary Table~\ref{tab:bio-acq}).
+
+\begin{table}[H]
+\centering\small
+\caption{Dense covariance-axis rotation rates (0.5--6.5\,h post-division, $\degrees\,\mathrm{h}^{-1}$, with 2,000 whole-track bootstrap 95\% intervals) and median G1 and cycle durations across acquisitions.}
+\label{tab:bio-acq}
+\begin{tabular}{lrlrr}\toprule
+Acquisition & Tracks & Rate (95\% CI) & Median G1 (h) & Median cycle (h)\\\midrule
+0303 & 358 & $-18.17$ ($-20.07$, $-16.83$) & 6.83 & 20.33\\
+0403 & 381 & $-17.79$ ($-18.47$, $-17.08$) & 6.67 & 19.58\\
+0503 & 316 & $-17.26$ ($-18.70$, $-16.36$) & 6.88 & 20.33\\
+0603 & 359 & $-19.20$ ($-21.46$, $-17.41$) & 6.58 & 19.83\\
+0607 & 655 & $-14.94$ ($-15.75$, $-14.19$) & 5.75 & 18.08\\
+0608 & 311 & $-15.42$ ($-16.38$, $-14.38$) & 5.25 & 17.25\\
+0609 & 979 & $-14.79$ ($-15.43$, $-14.17$) & 5.50 & 17.92\\
+0610 & 1,768 & $-15.43$ ($-16.08$, $-14.86$) & 5.75 & 19.08\\
+0611 & 419 & $-14.69$ ($-15.34$, $-14.00$) & 5.42 & 17.33\\\addlinespace
+Drug-treated & 73 & $+0.26$ ($-14.57$, $+7.48$) & 9.08 & 38.83\\\bottomrule
+\end{tabular}
+\end{table}
+
+Within every acquisition, stratifying tracks into G1-duration tertiles confirmed that faster-progressing cohorts rotate the axis faster ($-17.4$ to $-25.3\degrees\,\mathrm{h}^{-1}$ in the fastest tertile versus $+0.60$ to $-10.2\degrees\,\mathrm{h}^{-1}$ in the slowest; mean within-acquisition slope $+4.64\degrees\,\mathrm{h}^{-1}$ per hour of G1, 95\% CI 3.60--5.69). Uniform $s$-fold time-stretching across all 5,546 untreated tracks yielded dense rates of $-19.27$, $-17.25$, $-16.20$, $-15.19$, $-13.63$, $-10.87$, $-7.03$ and $-6.35\degrees\,\mathrm{h}^{-1}$ at $s=0.8$, $0.9$, $1.0$, $1.1$, $1.25$, $1.5$, $1.9$ and $2.0$ (matching exact time-rescaling within $0.01\degrees\,\mathrm{h}^{-1}$). Across acquisitions, series~1 exhibited longer median G1 than series~2 (6.74 versus 5.53\,h) alongside faster rotation ($-18.10$ versus $-15.06\degrees\,\mathrm{h}^{-1}$; difference $-3.05\degrees\,\mathrm{h}^{-1}$, 95\% CI $-3.97$ to $-2.32$). Counterfactually swapping mean reporter paths and two-segment G1/post-G1 pace distributions in a minimal common-path model attributed $-2.66\degrees\,\mathrm{h}^{-1}$ of the inter-series difference to reporter-path geometry and $-2.05\degrees\,\mathrm{h}^{-1}$ to pace distributions (Supplementary Fig.~\ref{fig:bio-model}a), while within each acquisition the pace-only common-path model accounted for 62.9--90.8\% of the observed rotation rate (Supplementary Fig.~\ref{fig:bio-model}b).
+
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{rpe1-biology/supp-biology-3.pdf}
+\caption{Common-path decomposition of covariance-axis rotation. \textbf{a}, Counterfactual 0.5--6.5\,h axial rotation rate when the mean reporter path of one acquisition (rows) is traversed under the empirical G1 and post-G1 duration distribution of another (columns). \textbf{b}, Observed axial rotation rates versus pace-only common-path predictions across untreated acquisitions (orange, series~1; green, series~2; dotted line, identity).}
+\label{fig:bio-model}
+\end{figure}
+
+\subsection{Drug-treated cohort and information-weighted schedule design}
+Relative to untreated test cells (\texttt{0303}), the pooled drug-treated tracks exhibited 1.91-fold longer cycles (median 38.83 versus 20.33\,h; 95\% CI 1.77--2.07), 1.33-fold later Geminin onset (9.08 versus 6.83\,h; 95\% CI 1.24--1.44) and 3.08-fold later Cdt1 peak (25.83 versus 8.38\,h; 95\% CI 2.81--3.32). Treated anisotropy dropped from 0.92 at 1\,h to 0.54 at 2\,h, 0.34 at 4\,h and 0.09 at 6\,h (falling below 0.15 at 5.3\,h, versus 0.48--0.92 in untreated cells), reducing per-cell sandwich angular information $q=4|m|^2/\mathrm{Var}\{\mathrm{Im}(c^2e^{-\ii\arg m})\}$ from 13--41 during 0.5--1.5\,h to 0.50 at 3.5\,h and 0.009 at 6.5\,h. Over the strongly anisotropic 0.5--1.5\,h window, treated rotation stalled at $-1.42\degrees\,\mathrm{h}^{-1}$ ($-5.65$, $+3.91$) versus $-11.37\degrees\,\mathrm{h}^{-1}$ ($-14.52$, $-8.73$) in untreated controls (slowing $9.95\degrees\,\mathrm{h}^{-1}$, 95\% CI 5.25--15.88).
+
+Comparing six candidate three-visit designs over the 6\,h window starting 30\,min post-division confirmed that concentrating visits within the early high-information window (ages 0.50, 1.33 and 1.50\,h) gave working separation $\Psi(60)=17.16$ at one cell per visit, compared with $0.12$ on the untreated shifted plan, enabling 97.8\% dual-alias exclusion across 5,000 finite-cohort 72-cell partitions ($n=24$ per visit) under delta-method angle arcs (Supplementary Table~\ref{tab:bio-designs} and Supplementary Fig.~\ref{fig:bio-drug}a--c). Supplementary Table~\ref{tab:bio-designs} provides large-sample asymptotic benchmarks under delta-method angle and sandwich-moment arcs; because asymptotic delta-method arcs under-cover at the small per-visit counts available within a 73-track cohort (particularly at low-anisotropy visits of wide-span schedules), Supplementary Note~11 (Section~\ref{sec:palbociclib}) pairs finite-cohort without-replacement partitions with studentized-bootstrap arcs and bootstrap-calibrated profile-likelihood sets, reaching 80\% dual-alias exclusion at approximately 18 and 15 cells per visit (95.7\% and 98.0\% at 24 cells), respectively. Because radial kurtosis immediately post-division inflates raw second-moment magnitude variance ninefold relative to Gaussian snapshots, raw moment ellipses required larger sample sizes (159--170 cells per visit), whereas wide-span schedules lost truth retention at high budgets due to non-constant rotation after elongation collapse.
+
+\begin{table}[H]
+\centering\small
+\caption{Three-visit snapshot schedules for the drug-treated RPE1 cohort. $\Psi(60)$ is the working separation score computed on the treated sandwich-information profile with one cell per visit. Cells per visit give sample sizes reaching 80\% retention and $-60\degrees\,\mathrm{h}^{-1}$ exclusion (2,000 resampled trials per budget). Destructive replays partition 72 of the 73 treated tracks into three disjoint visits of 24 cells (5,000 partitions, angle arcs): Kept, dense rate retained; Aliases, both $\pm 60\degrees\,\mathrm{h}^{-1}$ aliases excluded; Slower, every compatible rate slower than matched untreated controls.}
+\label{tab:bio-designs}
+{\setlength{\tabcolsep}{5.8pt}\begin{tabular}{llrrrrrr}\toprule
+& & \multicolumn{1}{c}{$\Psi(60)$} & \multicolumn{2}{c}{Cells per visit (80\%)} & \multicolumn{3}{c}{24 cells per visit (\%)}\\\cmidrule(lr){4-5}\cmidrule(lr){6-8}
+Design & Visit ages (h) & per cell & Angle arcs & Moment arcs & Kept & Aliases & Slower\\\midrule
+Equal & 0.50, 3.50, 6.50 & 0.00 & never & never & 45.0 & 0.0 & 0.0\\
+Shifted (untreated plan) & 0.50, 3.08, 6.50 & 0.12 & never & never & 46.5 & 4.2 & 0.1\\
+Unweighted window & 0.50, 1.25, 2.75 & 7.29 & 50 & 165 & 80.3 & 80.2 & 47.6\\
+PPS, untreated weights & 0.50, 1.33, 3.92 & 9.99 & 61 & 244 & 85.2 & 83.1 & 66.2\\
+PPS, treated weights & 0.50, 1.33, 1.50 & 17.16 & 11 & 170 & 97.8 & 97.8 & 40.2\\
+PPS, treated, rivals $\ge 10$ & 0.50, 1.50, 2.08 & 17.87 & 13 & 159 & 93.7 & 93.7 & 55.7\\\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{rpe1-biology/supp-biology-4.pdf}
+\caption{Drug-treated cohort cycle durations and schedule power curves. \textbf{a}, Cycle-duration distributions of untreated (\texttt{0303}) and pooled drug-treated cells. \textbf{b},\,\textbf{c}, Simulated probability of retaining the dense rate and excluding the $-60\degrees\,\mathrm{h}^{-1}$ alias versus treated cells per visit (2,000 trials per point; dotted line, 80\%) using delta-method angle arcs (\textbf{b}) and sandwich moment ellipses (\textbf{c}).}
+\label{fig:bio-drug}
+\end{figure}
+
+\paragraph{Scope and interpretation.} Across acquisitions, reporter-path geometry covaries with cycle duration, so biological perturbations should be evaluated against matched controls within the same experimental series. Axial rotation rates represent window-specific estimands ($-11.4\degrees\,\mathrm{h}^{-1}$ over 0.5--1.5\,h versus $-18.2\degrees\,\mathrm{h}^{-1}$ over 0.5--6.5\,h in untreated \texttt{0303} cells) weighted toward variance-bearing fast-progressing cells, and 72-cell destructive partitions of the 73 archived drug-treated tracks characterize finite-cohort performance. Whereas steady-state fixed-cell methods \citep{kafri2013} reconstruct rates from asynchronous populations given an independent doubling time, PPS resolves non-steady-state progression directly from timed snapshots.

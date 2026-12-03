@@ -1,0 +1,17 @@
+\begin{tabular}{lllll}\toprule
+ & \multicolumn{2}{c}{Observed clouds} & \multicolumn{2}{c}{Aligned diagnostic}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Setting (origin 30 min) & Wald & Bootstrap & Wald & Bootstrap\\\midrule
+Split halves, $n=100$, with replacement, no tolerance & 83.6 / 31.4 & 79.7 / 59.6 & 88.2 / 30.9 & 86.1 / 64.1\\
+Split halves, $n=100$, with replacement, pilot tolerance & 95.9 / 0.6 & 93.9 / 1.9 & 100.0 / 0.5 & 99.7 / 2.0\\
+Split halves, $n=50$, destructive, no tolerance & 72.1 / 1.5 & 71.8 / 11.0 & 78.3 / 2.0 & 74.8 / 11.9\\
+Split halves, $n=50$, destructive, pilot tolerance & 96.6 / 0.0 & 93.1 / 0.2 & 99.7 / 0.1 & 99.4 / 0.1\\
+Pooled, $n=100$, shifted, no tolerance & 46.8 / 0.3 & 39.7 / 5.2 & 97.0 / 1.5 & 93.0 / 19.6\\
+Pooled, $n=100$, shifted, pilot tolerance & 97.1 / 0.0 & 93.2 / 1.9 & 100.0 / 0.0 & 99.5 / 0.2\\
+Pooled, $n=100$, planned, no tolerance & 51.3 / 50.5 & 43.5 / 43.2 & 99.4 / 97.7 & 98.6 / 97.7\\
+Pooled, $n=100$, planned, pilot tolerance & 98.6 / 96.6 & 96.9 / 95.3 & 100.0 / 98.0 & 100.0 / 98.4\\
+9 acquisitions (median), shifted, no tolerance & 72.2 / 0.3 & 53.0 / 6.2 & 99.2 / 2.1 & 95.1 / 14.8\\
+9 acquisitions (median), shifted, pilot tolerance & 99.9 / 0.0 & 99.6 / 0.0 & 100.0 / 0.0 & 100.0 / 0.1\\
+9 acquisitions (median), planned, no tolerance & 80.6 / 78.7 & 59.9 / 59.4 & 99.4 / 83.8 & 99.2 / 94.3\\
+9 acquisitions (median), planned, pilot tolerance & 100.0 / 81.3 & 99.8 / 94.0 & 100.0 / 79.4 & 100.0 / 98.6\\
+\bottomrule\end{tabular}

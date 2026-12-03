@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering\small
+\caption{Cells per collection required for an 80\% probability that Bonferroni Wald confidence sets retain the reference rate and exclude both $\pm 60\degrees\,\mathrm{h}^{-1}$ rivals under the pilot Gaussian snapshot-moment law (steady-state mapping across all sequenced cells; 4,000 Monte Carlo draws interpolated in $\log n$). Never: $<80\%$ at 12,800 cells (equal spacing is an exact alias). Wald: nominal pivot arcs; Tol.: arcs widened by the pilot-declared schedule tolerance. Planned middle visits are selected separately at each $n$.}
+\label{tab:seq-cells}
+\begin{tabular}{llrrrrr}\toprule
+Window & Schedule & \multicolumn{2}{c}{Live FUCCI} & \multicolumn{2}{c}{Expression plane} & FUCCI, seq.\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+ & & Wald & Tol. & Wald & Tol. & Wald\\\midrule
+0.5--6.5\,h & Equal $(0, 3, 6\,\mathrm{h})$ & never & never & never & never & never\\
+0.5--6.5\,h & Shifted $(0, 2\,\mathrm{h}\,35\,\mathrm{min}, 6\,\mathrm{h})$ & never & 2,504 & never & never & never\\
+0.5--6.5\,h & Quarter turn $(0, 1.5, 6\,\mathrm{h})$ & 110 & 116 & 48 & 47 & 59\\
+0.5--6.5\,h & Quarter turn $(0, 4.5, 6\,\mathrm{h})$ & 88 & 89 & never & 28 & 120\\
+0.5--6.5\,h & Planned from pilot & 88 & 89 & $\le 25$ & $\le 25$ & 49\\
+\addlinespace
+6.5--12.5\,h & Equal $(0, 3, 6\,\mathrm{h})$ & never & never & never & never & never\\
+6.5--12.5\,h & Shifted $(0, 2\,\mathrm{h}\,35\,\mathrm{min}, 6\,\mathrm{h})$ & never & never & never & never & never\\
+6.5--12.5\,h & Quarter turn $(0, 1.5, 6\,\mathrm{h})$ & 35 & 30 & never & 98 & never\\
+6.5--12.5\,h & Quarter turn $(0, 4.5, 6\,\mathrm{h})$ & never & $\le 25$ & never & 694 & never\\
+6.5--12.5\,h & Planned from pilot & never & $\le 25$ & 57 & 63 & 97\\
+\bottomrule\end{tabular}
+\end{table}
+

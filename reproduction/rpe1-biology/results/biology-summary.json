@@ -1,0 +1,31 @@
+{
+  "identity": {
+    "component1_peak_cycle_fraction": 0.425,
+    "component0_half_rise_cycle_fraction": 0.4,
+    "component0_mean_last_20pct": 0.9334664826850717,
+    "component1_mean_late": 0.05256874272439442,
+    "tracks": 5546
+  },
+  "series_slope_early": -18.1035,
+  "series_slope_late": -15.0554,
+  "series_difference": -3.0481,
+  "series_difference_ci": [
+    -3.9736137499999997,
+    -2.324331250000001
+  ],
+  "g1_early": 6.739583333333333,
+  "g1_late": 5.533333333333333,
+  "ss": {
+    "path": 146.93495454321004,
+    "pace": 162.97413054321004,
+    "interaction": 3.0672470123456765
+  },
+  "path_gap": -2.6629222222222246,
+  "pace_gap": -2.052322222222223,
+  "within_coefficient_mean": 4.644158838526902,
+  "within_coefficient_ci": [
+    3.600751132702014,
+    5.687566544351791
+  ],
+  "within_coefficient_positive": 9
+}

@@ -1,0 +1,34 @@
+\subsection{Collection schedules in published single-cell time courses}
+\label{sec:design-survey}
+
+To quantify how frequently published time-course designs are exposed to periodic aliasing, we surveyed single-cell sequencing time-course series deposited in the Gene Expression Omnibus (GEO). The target population was fixed prior to analysis: all GEO series of type ``expression profiling by high throughput sequencing'' released between 1 January 2016 and 31 December 2025 matching both a single-cell or single-nucleus term and a time-course term in any metadata field (NCBI E-utilities, database \texttt{gds}; 311 series returned and cached for offline reproduction in \path{design-survey/cache/}).
+
+\paragraph{Time extraction and schedule classification.} Collection times were parsed hierarchically from sample characteristics naming temporal fields, sample titles and source names (requiring explicit time units or embryonic/postnatal day staging with mouse P0 mapped to E19.5; donor ages in months or years were treated as covariates, and series-level text lists were used only when sample metadata lacked three distinct times). SuperSeries duplicating included sub-series, bulk-labelled series, and series with fewer than three distinct times on a shared axis were excluded. Schedules were classified as: \emph{equally spaced} if consecutive intervals agreed within 5\%; \emph{common lattice} if non-equispaced but every pairwise difference was an integer multiple of a smallest interval occurring at least twice; \emph{geometric} if successive intervals or positive times grew by ratios $\ge 1.5$ with non-decreasing gaps; and \emph{irregular} otherwise. On an exact equal-spacing or lattice schedule with common step $g$ (in hours), axial statistics of rates differing by $180/g\degrees\,\mathrm{h}^{-1}$ produce identically distributed snapshots at every collection.
+
+\paragraph{Manual verification and survey findings.} Following parser development on 101 manually inspected series, frozen-parser validation on an independent seeded random sample of 30 included and 20 excluded series achieved 100\% schedule-class accuracy across all 30 included series (95\% Wilson CI 88.6--100.0\%, with exact time sets recovered in 27/30) and 19/20 excluded series (with two unambiguous metadata edge cases corrected). Across all 311 series, 208 met inclusion criteria (103 excluded: 43 lacking parseable times, 34 with fewer than three times, 15 SuperSeries duplicates, 6 bulk RNA-seq, 3 embryo-stage-only matches, 1 empty record, 1 manual exclusion). Included series spanned a median of 5 distinct collection times (interquartile range 4--7, range 3--39; Supplementary Table~\ref{tab:design-survey} and Supplementary Fig.~\ref{fig:design-survey}a). Nearly half (102/208, 49.0\%) were equally spaced (24.0\%) or restricted to a common integer lattice (25.0\%; Supplementary Fig.~\ref{fig:design-survey}b), and in 85/208 (40.9\%) the shared grid step satisfied $g\ge 6$\,h (modal step 24\,h in 40 series; median 24\,h, interquartile range 12--48\,h; Supplementary Fig.~\ref{fig:design-survey}c), placing the first axial half-turn alias at $\le 30\degrees\,\mathrm{h}^{-1}$. Restricting to the 165 series explicitly naming a single-cell platform without bulk arms yielded 47.9\% (95\% CI 40.4--55.5\%) equal or lattice schedules and 39.4\% (95\% CI 32.3--47.0\%) with $g\ge 6$\,h; restricting to sample-metadata-parsed series (186 series) yielded 50.5\% and 41.9\%.
+
+\paragraph{Implication for design.} For collections on an exact lattice with step $g$ hours, rotating axial readouts admit indistinguishable candidates separated by multiples of $180/g$ degrees per hour when both candidates lie in the rate domain. Small deviations from the lattice give near aliases whose separation depends on the time offsets, the information at each visit and the cell budget. The survey describes timing conventions in the included GEO series.
+
+\begin{table}[htbp]
+\centering
+\caption{Classification of collection schedules across 208 GEO single-cell sequencing time-course series (2016--2025; 95\% Wilson intervals). Under common grid spacing \(g\) (hours), the first axial half-turn alias lies at \(180/g\degrees\,\mathrm{h}^{-1}\).}
+\label{tab:design-survey}
+\begin{tabular}{lrr}\toprule
+Schedule class & Series & Share (95\% CI)\\\midrule
+Equally spaced & 50 & 24.0\% (18.7--30.3)\\
+Common lattice (non-equispaced) & 52 & 25.0\% (19.6--31.3)\\
+Equally spaced or common lattice (combined) & 102 & 49.0\% (42.3--55.8)\\
+\quad with \(g\ge 6\)\,h (first alias \(\le 30\degrees\,\mathrm{h}^{-1}\)) & 85 & 40.9\% (34.4--47.7)\\
+\quad with \(g\ge 24\)\,h (first alias \(\le 7.5\degrees\,\mathrm{h}^{-1}\)) & 72 & 34.6\% (28.5--41.3)\\
+Geometric & 40 & 19.2\% (14.5--25.1)\\
+Irregular & 66 & 31.7\% (25.8--38.3)\\\addlinespace
+Single-cell platform named, no bulk arm ($n=165$): equal or lattice & 79 & 47.9\% (40.4--55.5)\\
+\quad with \(g\ge 6\)\,h & 65 & 39.4\% (32.3--47.0)\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{design-survey/fig-survey.pdf}
+\caption{Survey of collection schedules in 208 GEO single-cell time-course series. \textbf{a}, Distribution of distinct collection time points per series. \textbf{b}, Proportions of schedule classes with 95\% Wilson intervals. \textbf{c}, Distribution of common grid spacing \(g\) across the 102 equispaced or lattice series (vertical dashed lines mark 6\,h and 24\,h, corresponding to first axial half-turn aliases at 30 and $7.5\degrees\,\mathrm{h}^{-1}$).}
+\label{fig:design-survey}
+\end{figure}

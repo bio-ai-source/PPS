@@ -1,0 +1,13 @@
+arc_method,design,control_cells_per_visit,drug_cells_per_visit,trials,control_span_rate,drug_span_rate,true_difference,control_reference_retained,difference_retained,retained_and_minus60_excluded,retained_and_both_aliases_excluded,retained_and_sign_determined
+moment ellipse (Wald),"Equal (0, 3, 6 h)",100,24,5000,-18.167,0.26300000000000023,18.430000000000003,0.8032,0.9974,0.0,0.0,0.0
+moment ellipse (Wald),"Shifted (0, 2 h 35, 6 h)",100,24,5000,-18.167,0.26300000000000023,18.430000000000003,0.794,0.9996,0.0012,0.0,0.0
+moment ellipse (Wald),Unweighted window,100,24,5000,-14.802,-4.109999999999999,10.692,0.9776,1.0,0.0512,0.002,0.0002
+moment ellipse (Wald),"PPS, control weights",100,24,5000,-19.171,-3.922999999999999,15.248000000000001,0.867,0.9886,0.0228,0.0036,0.0
+moment ellipse (Wald),"PPS, drug weights",100,24,5000,-11.373,-1.4229999999999994,9.95,0.9938,1.0,0.0412,0.0068,0.0
+moment ellipse (Wald),"PPS, drug weights, rivals from 10 deg/h",100,24,5000,-12.556999999999999,-2.0429999999999997,10.514,0.9846,1.0,0.0378,0.0152,0.0
+angle delta method,"Equal (0, 3, 6 h)",100,24,5000,-18.167,0.26300000000000023,18.430000000000003,0.7198,0.6046,0.0,0.0,0.0
+angle delta method,"Shifted (0, 2 h 35, 6 h)",100,24,5000,-18.167,0.26300000000000023,18.430000000000003,0.718,0.7496,0.2502,0.0108,0.0014
+angle delta method,Unweighted window,100,24,5000,-14.802,-4.109999999999999,10.692,0.9404,0.8996,0.899,0.8938,0.116
+angle delta method,"PPS, control weights",100,24,5000,-19.171,-3.922999999999999,15.248000000000001,0.7726,0.8492,0.8202,0.8012,0.518
+angle delta method,"PPS, drug weights",100,24,5000,-11.373,-1.4229999999999994,9.95,0.9786,0.9906,0.9906,0.9792,0.0178
+angle delta method,"PPS, drug weights, rivals from 10 deg/h",100,24,5000,-12.556999999999999,-2.0429999999999997,10.514,0.9624,0.968,0.9676,0.9672,0.0506

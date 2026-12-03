@@ -1,0 +1,19 @@
+Supplementary Note 12. Fixed-age allocation with treated RPE1 angular information
+"Source: Fig2f information, column E. Calculation: verify_rival_band.py and verify_allocation.py. Weight-sensitivity scenario uses column F."
+age_h,workbook_row,frame,q_per_cell
+0.5,4,6,32.26046489047341
+1.3333333333333333,14,16,24.86782364763247
+1.5,16,18,27.60606113635546
+
+Allocation for 72 cells,n_at_age_0.50_h,n_at_age_1.333_h,n_at_age_1.50_h,PPS_per_cell_at_60,band_min_lower,band_min_upper,allocation_constraint
+Equal counts,24,24,24,5.71895017,1.54449976,1.54449977,"Three occupied visits, each with at least 16 cells"
+Single-rival optimum,32,16,24,6.51891822,1.165625,1.16562502,"Three occupied visits, each with at least 16 cells"
+Band optimum,30,25,17,5.99705815,1.59488424,1.59488425,"Three occupied visits, each with at least 16 cells"
+Single-rival optimum on 73-time grid,34,0,38,7.44544407,0,0,Two occupied visits on the unrestricted grid
+
+The single-rival score is Psi(60 deg/h)/72. Band bounds enclose min Psi(h)/72 over 30 to 180 deg/h inclusive.
+Rows 9–11 use strict numerical bounds. Row 12 has exact minimum zero at 180 deg/h. All scores use source point estimates.
+
+Lower-endpoint weight sensitivity,age_1_min,age_2_min,n_1,n_2,score_at_60,outside_support_cap,weight_scenario
+Single-rival optimum on 73-time grid,40,95,28,44,0.6721361756,0.6715676133,Fig2f information!F4:F76; deterministic lower endpoints
+The cap in G18 is displayed to 10 decimal places. See Note 12.2 and verify_allocation.py for its enclosing interval.

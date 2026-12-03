@@ -1,0 +1,10 @@
+\subsection{Transfer of fixed RPE1 reference slopes across acquisitions}
+The public \path{train.zip} archive in the same Zenodo release provides 5,188 additional mitosis-to-mitosis untreated RPE1 trajectories stratified across eight filename prefixes (\texttt{0403}--\texttt{0611}, 311--1,768 tracks per prefix; CRC and SHA-256 verified with zero overlap against \texttt{0303}) \citep{leger2025rpe1,leger2026source}. Holding the reference slopes transferred from half~A of \texttt{0303} fixed at $-19.48$ and $-18.07\degrees\,\mathrm{h}^{-1}$ for windows starting at frames~0 and~6 (whereas acquisition-specific frame-6 slopes ranged from $-19.21$ to $-14.74\degrees\,\mathrm{h}^{-1}$), we evaluated 5,000 matched-draw replays ($n=100$ per visit) per acquisition and origin.
+
+Equal spacing never excluded either $\pm 60\degrees\,\mathrm{h}^{-1}$ rival (0.00\%). Under the shifted schedule, retention with $+60\degrees\,\mathrm{h}^{-1}$ exclusion spanned 0.00--30.6\% from frame~0 and 5.56--80.3\% from frame~6, while dual-rival exclusion spanned 0.00--30.3\% and 0.08--51.9\% (Supplementary Fig.~\ref{fig:rpe1-transfer}). Cross-strata performance tracked empirical alignment to the transferred slope: at frame~6, the three acquisitions whose native slopes lay within $1.14\degrees\,\mathrm{h}^{-1}$ of the transferred reference retained it in 59.4--80.3\% of replays, compared with 8.08--31.9\% across the five acquisitions differing by $2.40$--$3.33\degrees\,\mathrm{h}^{-1}$, demonstrating why controls should be matched within the same experimental series.
+
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{supp-02-rpe1-transfer.pdf}
+\caption{Transfer of fixed reference slopes across the eight training acquisitions of RPE1 trajectories (5,000 replays per row; middle visit at 2\,h\,35\,min; track counts in parentheses). Symbols show retention of the fixed reference (diamonds), retention with $+60\degrees\,\mathrm{h}^{-1}$ exclusion (filled circles) and retention with dual $\pm 60\degrees\,\mathrm{h}^{-1}$ exclusion (open circles) for 6\,h windows starting at frame~0 (left) and frame~6 (30\,min; right).}
+\label{fig:rpe1-transfer}
+\end{figure}

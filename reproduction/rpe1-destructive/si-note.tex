@@ -1,0 +1,115 @@
+\subsection{Emulating a destructive experiment}
+Conventional resampling studies on live-imaging trajectories draw tracks with replacement independently at each visit (examined across window origins and strata in Section~\ref{sec:replacement}). When 100 tracks are sampled with replacement from a 179-track split half, each visit contains on average 76.8 distinct tracks and any pair of visits shares 32.9 tracks, whereas a destructive assay of $n$ cells per visit profiles $3n$ distinct cells once each. Part~A enforces strict without-replacement destructive sampling across all nine acquisitions, evaluates each replay against a separate set of densely imaged reference tracks, locks in planning schedules and angular tolerances out of sample from a 20\% pilot prior to evaluation, and models finite release-window synchronization jitter.
+
+\subsection{Data, conventions and cohort partitions}
+We analysed the 358 untreated tracks of the test cohort (acquisition \texttt{0303}) and the 5,188 untreated tracks of the training cohort spanning eight acquisitions (\texttt{0403}, \texttt{0503}, \texttt{0603}, \texttt{0607}, \texttt{0608}, \texttt{0609}, \texttt{0610} and \texttt{0611}) \citep{leger2025rpe1}. Every track spans a complete mitosis-to-mitosis cycle imaged every 5\,min with per-track min--max normalized and log-transformed FUCCI intensities in native order $(x,y)$. Six-hour observation windows (73 frames) start 30\,min (frame~6, primary) or 0\,min (frame~0) post-mitosis. Candidate three-visit schedules place visits at window-relative times $(0,3,6)$\,h (equal), $(0,31/12,6)$\,h (shifted 25\,min earlier, yielding a $25\degrees$ offset at the $60\degrees\,\mathrm{h}^{-1}$ alias), $(0,1.5,6)$\,h and $(0,4.5,6)$\,h (early and late unweighted quarter-turn optima at $60\degrees\,\mathrm{h}^{-1}$), and the out-of-sample pilot-planned PPS schedule. Competing rivals lie at $\pm 60\degrees\,\mathrm{h}^{-1}$ from the slope of the held-out reference tracks. Tracks are partitioned deterministically by sorting SHA-256 digests of \texttt{pps-v9:} concatenated with the track identifier: 50\% dense reference $G$ and 50\% destructive pool $D$ for sampling-protocol comparisons, and 20\% pilot $P$, 30\% reference $G$ and 50\% destructive pool $D$ for held-out planning, where the reference slope is the unweighted least-squares slope across the 73 dense axes of $G$.
+
+\subsection{Without-replacement destructive sampling}
+Each destructive replay samples $3n$ distinct tracks from $D$ without replacement ($n$ per visit), sharing drawn cells across schedules at matched visit indices. Nominal 95\% confidence sets project per-visit sandwich Wald moment-ellipse arcs (Bonferroni level $0.05/3$ per visit) over $\phi$ onto $[-90,90]\degrees\,\mathrm{h}^{-1}$, recording reference retention and exclusion of $+60\degrees\,\mathrm{h}^{-1}$ or both $\pm 60\degrees\,\mathrm{h}^{-1}$ rivals across 5,000 replays per condition. Point estimates maximize phase-profiled least squares on a $0.125\degrees\,\mathrm{h}^{-1}$ grid (agreeing with APLS within $1\degrees\,\mathrm{h}^{-1}$ across all 1,000 checked replays). Supplementary Table~\ref{tab:rpe1-dest-destructive} compares without-replacement destructive sampling against with-replacement bootstrap resampling across identical populations.
+
+\begin{table}[H]
+\centering\small
+\caption{Without-replacement destructive versus with-replacement replays of the shifted schedule on identical populations (window starting 30\,min post-mitosis; percentages across 5,000 replays; reference slopes in $\degrees\,\mathrm{h}^{-1}$). Across all 52 matched settings, median absolute discrepancy was 0.90 percentage points (maximum 9.50).}
+\label{tab:rpe1-dest-destructive}
+\input{rpe1-destructive/tables/destructive}
+\end{table}
+
+\subsection{Synchronization release jitter}
+To model mitotic shake-off or chemical release protocols harvested on wall-clock time, each track received an independent uniform release offset across $\{0,1,\dots,W\}$ frames ($W=w/5$\,min for release windows $w\in\{0,30,60,120\}$\,min), so a cell sampled at wall-clock time $\tau$ has post-mitotic age $\tau$ plus its offset. The reference cohort $G$ weights all offsets equally, whereas destructive replays draw an independent offset per sampled cell across the 5,182 pooled training tracks long enough to accommodate $w=120$\,min ($P$: 1,036; $G$: 1,555; $D$: 2,591; $n=100$ per visit), recomputing pilot weights, minimum rival separation and planned middle visits on the jittered pilot (Supplementary Table~\ref{tab:rpe1-dest-sync}).
+
+\begin{table}[H]
+\centering\small
+\caption{Effect of synchronization release jitter in destructive replays of the pooled cohort ($n=100$ per visit, 5,000 replays). Curvature denotes the maximum absolute residual of dense reference axes from linearity (degrees); Gap visit~3 denotes eigengap-to-trace anisotropy at the final visit.}
+\label{tab:rpe1-dest-sync}
+\resizebox{\linewidth}{!}{\input{rpe1-destructive/tables/sync}}
+\end{table}
+
+\subsection{Held-out pilot planning and predictive calibration}
+All planning parameters were estimated exclusively from the 20\% pilot $P$: frame-wise complex moments, per-cell sandwich moment covariances, and 200-resample whole-track slope standard errors scaled to $|G|$. Parametric Gaussian-pilot predictions simulated 4,000 snapshot moment draws per candidate middle visit (30\,min to 5.5\,h), selecting the middle visit maximizing predicted joint truth retention and dual-rival exclusion (breaking ties by larger minimum $\Psi$; 200 resampled pilots for 5--95\% predictive intervals; Supplementary Table~\ref{tab:rpe1-dest-prospective}). Paired comparisons across the nine acquisitions were evaluated by exact two-sided sign tests (Supplementary Table~\ref{tab:rpe1-dest-contrasts}). Alongside parametric Gaussian predictions, a nonparametric pilot-bootstrap predictor resampled $n$ pilot cells per visit directly to capture heavy-tailed fluorescence fluctuations; regression calibration across all acquisitions, non-equispaced schedules and window origins is summarized in Supplementary Table~\ref{tab:rpe1-dest-calibration}. Its pilot-bootstrap intervals reflect sampling error only and under-cover when acquisitions differ in path curvature; intervals conformalized across acquisitions restore nominal coverage (Supplementary Section~\ref{sec:conformal}).
+
+\begin{table}[H]
+\centering\small
+\caption{Out-of-sample pilot planning across nine independent RPE1 acquisitions ($n=50$ cells per visit, 5,000 destructive replays per row). Planned middle visits, pilot angular tolerances $\eta_P$ (degrees) and schedule overlap thresholds $\Lambda/4$ (degrees) were locked from the 20\% pilot prior to evaluation; bracketed ranges give 5--95\% pilot-bootstrap predictive intervals.}
+\label{tab:rpe1-dest-prospective}
+\resizebox{\linewidth}{!}{\input{rpe1-destructive/tables/prospective}}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Paired contrasts between the out-of-sample pilot-planned PPS schedule and fixed schedules on matched draws across the nine acquisitions (retaining truth while excluding both rivals; exact two-sided sign test).}
+\label{tab:rpe1-dest-contrasts}
+\input{rpe1-destructive/tables/contrasts}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Least-squares calibration of pilot predictions against observed destructive replay frequencies across acquisitions, non-equispaced schedules and both window origins (95\% acquisition-bootstrap slope intervals; MAE in percentage points).}
+\label{tab:rpe1-dest-calibration}
+\resizebox{\linewidth}{!}{\input{rpe1-destructive/tables/calibration}}
+\end{table}
+
+\subsection{Tolerance-calibrated confidence sets}
+At each visit of each replay, nonparametric bootstrap arcs were centred on the sample axis with half-width equal to half the $(1-\alpha_k)$-quantile ($\alpha_k=1-0.95^{1/3}$) of absolute doubled-angle deviations across 399 within-visit resamples. Asymptotic Wald and bootstrap arcs were evaluated both on observed fluorescence clouds and on curvature-free diagnostic clouds rotated onto the reference slope, with and without additive expansion by the pilot-declared angular tolerance $\eta_P$ (Supplementary Table~\ref{tab:rpe1-dest-calibrated}).
+
+\begin{table}[H]
+\centering\small
+\caption{Empirical retention of the reference slope and joint exclusion of both $\pm 60\degrees\,\mathrm{h}^{-1}$ rivals (retention / dual exclusion, \%) for nominal 95\% confidence sets (window starting 30\,min post-mitosis), comparing unexpanded and pilot-tolerance-widened Wald and bootstrap arcs on observed and curvature-aligned clouds.}
+\label{tab:rpe1-dest-calibrated}
+\resizebox{\linewidth}{!}{\input{rpe1-destructive/tables/calibrated-sets}}
+\end{table}
+
+\subsection{Summary of empirical findings}
+Eliminating inter-visit cell reuse shifted outcome frequencies by a median of at most 1.3 percentage points across cohorts. Comparing replayed snapshots with the held-out dense-track reference showed that curvature of the empirical axes, which departed from linearity by up to $\pm 10\degrees$ in five acquisitions (\texttt{0607}--\texttt{0611}; main-text Fig.~5f), accounts for most of the under-coverage of unexpanded sets: aligning every cloud to the reference slope raised median Wald retention from 72.2\% to 99.2\% for the shifted schedule (Supplementary Table~\ref{tab:rpe1-dest-calibrated}). Curvature does not explain the failure of the shifted schedule, which persisted on the aligned clouds (median dual exclusion 2.1\% with Wald arcs in these calibrated-set replays). That failure is a finite-sample resolution limit set by the schedule's $25\degrees$ alias displacement (Section~\ref{sec:resolution}). Held-out pilot scans placed the middle visit at alias displacements of $45$--$90\degrees$ (median $85\degrees$), mostly near a quarter turn, where the displacement is $90\degrees$ and the overlap threshold reaches $22.5\degrees$ (Supplementary Fig.~\ref{fig:rpe1-dest-planning}a--c), achieving 78.2\% median dual-rival exclusion versus 0.4\% for the shifted schedule ($P=0.004$) and matching unweighted quarter-turn optima (55.5\% and 80.6\%). Across schedules and origins, a positive pilot tolerance margin ($\Lambda/4-\eta_P>0$) was associated with success (median 50.1\% versus 3.6\% dual exclusion; difference 46.5 percentage points, 95\% CI 31.1--60.2; Supplementary Fig.~\ref{fig:rpe1-dest-tolerance}a--c), but the margin is an infinite-cell, worst-case quantity and does not by itself determine the success frequency. Synchronization release windows up to 120\,min damped post-mitotic curvature from $5.8\degrees$ to $4.3\degrees$ while preserving middle-visit separation, raising pilot-planned dual exclusion from 48.9\% to 94.5\% with nonparametric pilot-bootstrap predictions accurate within 2.4--2.7 percentage points (Supplementary Fig.~\ref{fig:rpe1-dest-sync}a--c). Finally, expanding Wald or bootstrap arcs by the pilot-declared tolerance restored 99.6--100\% median coverage across the nine acquisitions and both schedules while retaining 81.3\% and 94.0\% dual exclusion under the pilot-planned schedule.
+
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{rpe1-destructive/figures/supp-rpe1-planning.pdf}
+\caption{Out-of-sample pilot selection of the middle visit. \textbf{a},\,\textbf{b}, Pilot-predicted probability of retaining the reference rate and excluding both $\pm 60\degrees\,\mathrm{h}^{-1}$ rivals across candidate middle visits ($n=50$ per visit) for windows starting 30\,min (\textbf{a}) and 0\,min (\textbf{b}) post-mitosis across the nine acquisitions (circles mark selected middle visits; vertical dashed lines mark equal, shifted and quarter-turn visits). \textbf{c}, Theoretical overlap threshold $\Lambda(h)/4$ at $h=60\degrees\,\mathrm{h}^{-1}$ versus middle-visit time (dashed line, $6.25\degrees$).}
+\label{fig:rpe1-dest-planning}
+\end{figure}
+
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{rpe1-destructive/figures/supp-rpe1-tolerance.pdf}
+\caption{Pilot tolerance margin ($\Lambda/4-\eta_P$) versus observed destructive performance across the nine acquisitions for truth retention (\textbf{a}), $+60\degrees\,\mathrm{h}^{-1}$ exclusion (\textbf{b}) and dual-rival exclusion (\textbf{c}) under the shifted (triangles) and pilot-planned (circles) schedules (filled, 30\,min origin; open, 0\,min origin).}
+\label{fig:rpe1-dest-tolerance}
+\end{figure}
+
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{rpe1-destructive/figures/supp-rpe1-sync.pdf}
+\caption{Synchronization release jitter in destructive replays. \textbf{a}, Eigengap-to-trace anisotropy at the three visits of the shifted schedule versus synchronization window width (solid, 30\,min origin; dashed, 0\,min origin). \textbf{b}, Pilot minimum separation $\Psi$ across the $\pm 60\degrees\,\mathrm{h}^{-1}$ rivals for shifted (triangles) and planned (circles) schedules. \textbf{c}, Predicted versus observed dual-rival exclusion comparing the Gaussian pilot model (circles/triangles) and nonparametric pilot-bootstrap replay (crosses).}
+\label{fig:rpe1-dest-sync}
+\end{figure}
+
+\subsection{A finite-sample resolution condition for three-visit schedules}
+\label{sec:resolution}
+The family-overlap threshold $\Lambda(h)/4$ of Supplementary Note~1 characterizes the infinite-cell limit under worst-case admissible curvature. To account for finite-budget performance across both curved and curvature-free clouds, the following proposition characterizes when projected per-visit acceptance arcs retain the reference rate while excluding both aliases at their realized sample widths.
+
+\begin{proposition}[Three-visit resolution condition]
+\label{prop:resolution}
+Let visits $t_1<t_2<t_3$ have per-visit acceptance arcs with centres $c_k$ and half-widths $w_k\in[0,\pi/2]$ (sampling half-width plus any declared tolerance), and let a rate $u$ belong to the projected set when some phase $\phi$ satisfies $d_\pi(c_k-\phi-ut_k)\le w_k$ for $k=1,2,3$. Let the rival gap $h$ alias the end visits, $h(t_3-t_1)\in\pi\Zz$, and write $\delta=d_\pi(h(t_2-t_1))$ for the alias displacement of the middle visit. Suppose the reference rate $v$ is retained, and write $y_k$ for the signed residuals of the centres about the reference line at a retaining phase, so that $|y_k|\le w_k$. Let $J=[L,U]$, with $L=\max(y_1-w_1,y_3-w_3)\le0\le U=\min(y_1+w_1,y_3+w_3)$, be the real-line intersection of the two end-visit arcs. Then excluding both rivals $v\pm h$ while retaining $v$ requires
+\begin{equation}
+ y_2+w_2<L+\delta\quad\text{and}\quad y_2-w_2>U-\delta,\qquad\text{hence}\qquad w_2+\tfrac12(U-L)<\delta .
+ \label{eq:resolution-condition}
+\end{equation}
+In particular, no outcome can retain the reference and exclude both rivals once $w_2\ge\delta$. If, in addition, $\max(w_1,w_3)<\pi/4$ and $2\max(w_1,w_3)+2w_2+\delta<\pi$, the two inequalities on $y_2$ are also sufficient.
+\end{proposition}
+
+\begin{proof}
+Because $h(t_3-t_1)\in\pi\Zz$, both rivals keep the end-visit offsets of the reference and shift the middle offset by $\pm\delta$ (modulo $\pi$). The real-line intervals $[y_k-w_k,y_k+w_k]$ all contain $0$, and their real-line intersections are contained in the corresponding intersections on the axial circle. If the rival with offset $+\delta$ is excluded on the circle, the real-line interval $[y_2-\delta-w_2,\,y_2-\delta+w_2]$ therefore misses $J$; since retention of the reference gives $y_2-w_2\le0\le U$, this requires $y_2+w_2<L+\delta$. Likewise, excluding the rival with offset $-\delta$ requires $y_2-w_2>U-\delta$. Both together give $U-\delta+w_2<L+\delta-w_2$, the last inequality in equation~\eqref{eq:resolution-condition}; no length condition is needed. Under the length conditions every arc involved lies within an open half-turn, the real-line and circular intersections coincide, and each rival is excluded exactly when its inequality holds, so every $y_2$ in the non-empty interval $(U-\delta+w_2,\,L+\delta-w_2)\cap[L-w_2,\,U+w_2]$ produces the outcome.
+\end{proof}
+
+Two limits connect Proposition~\ref{prop:resolution} to the rest of the paper. With equal spacing, $\delta=0$ and the condition can never hold, as for any exact alias. As the number of cells grows, the sampling half-widths vanish and $w_k\to\eta$, and the centres become the population residuals, which can deviate from the reference line by up to $\eta$. For the worst admissible residuals, $y_1=y_3=-\eta$ and $y_2=+\eta$, the two inequalities on $y_2$ require $4\eta<\delta$, whereas the combined inequality alone would require only $2\eta<\delta$. For three visits whose end visits are aliased, $\Lambda(h)=\delta$, so the exact conditions reproduce the overlap threshold $\eta<\Lambda(h)/4$ of Supplementary Note~1. At practical budgets the sampling half-width of the middle visit enters directly, and it is largest where the cloud is least elongated.
+
+We evaluated equation~\eqref{eq:resolution-condition} across every held-out destructive replay (the draws of Supplementary Table~\ref{tab:rpe1-dest-prospective}; Wald arcs; 5,000 draws per setting at 50 and, where available, 100 cells per visit; both window origins; seven schedules; observed and curvature-aligned clouds; no, historical or dense-pilot tolerance). Across 876 distinct settings and 4.38 million replay evaluations, no replay retained the reference and excluded both rivals without satisfying the combined inequality (Supplementary Fig.~\ref{fig:resolution}a). At 50 cells per visit from 30\,min after mitosis, the median Wald half-width of the shifted schedule's middle visit was $27.5\degrees$ (range $19.7$--$35.9\degrees$ across acquisitions; above $\delta=25\degrees$ in six of nine; Supplementary Fig.~\ref{fig:resolution}b). This visit falls close to the least elongated clouds of the window (median eigengap-to-trace ratio 0.58 across acquisitions, against a window minimum of 0.575 five minutes later, 0.77 at 1.5\,h and 0.74 at 4.5\,h after the window start). Even on curvature-free aligned clouds without tolerance, the condition held in a median of 12.6\% of these replays (range 2.6--46.8\%) and dual exclusion occurred in 1.7\% (0.2--14.9\%). With the historical tolerance added to every arc, the condition held in at most 0.2\% of replays, and dual exclusion never occurred (Supplementary Table~\ref{tab:resolution}). The quarter turns, with $\delta=90\degrees$ and middle-visit half-widths of $21.1$--$24.7\degrees$, met the condition in 90.0--92.5\% of replays whatever the curvature or tolerance; almost all remaining replays had a full-circle middle-visit arc (all but 30 of 11,170 at 50 cells per visit without tolerance). Without a tolerance, their success on observed clouds was limited by coverage. At 100 cells per visit (three acquisitions) the shifted schedule's middle-visit half-width fell to a median of $25.3\degrees$ and the condition held in a median of 25.0\% of aligned replays, yet its median dual exclusion was still only 0.16\% on observed and 3.9\% on aligned clouds; it reached 31.4\% only in the with-replacement replays of the \texttt{0303} split halves (examined in Part~B below).
+
+\begin{table}[H]
+\centering\scriptsize\setlength{\tabcolsep}{3.5pt}
+\caption{Resolution condition for the shifted schedule $(0,2\,\mathrm h\,35\,\mathrm{min},6\,\mathrm h)$ at 50 cells per visit, window starting 30\,min after mitosis (5,000 held-out destructive replays per acquisition). $\tilde c_2$ is the median sampling half-width of the middle-visit Wald arc; $w_2<\delta$ is the percentage of replays in which the middle-visit arc alone is narrower than the $25\degrees$ alias displacement; Cond.\ is the percentage meeting equation~\eqref{eq:resolution-condition}; Success is the percentage keeping the reference and excluding both $\pm60\degrees\,\mathrm h^{-1}$ rivals. Bottom rows: medians over acquisitions for the two quarter turns ($\delta=90\degrees$).}
+\label{tab:resolution}
+\input{pilot-light/tables/resolution-condition}
+\end{table}
+
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{pilot-light/figures/supp-resolution-condition.pdf}
+\caption{Finite-sample resolution condition for three-visit schedules. \textbf{a}, Percentage of destructive replays meeting equation~\eqref{eq:resolution-condition} against the percentage keeping the reference and excluding both rivals, for 876 settings (nine acquisitions; 50 and 100 cells per visit; both window origins; observed and curvature-aligned clouds; no, historical or dense-pilot tolerance; 5,000 replays each). Every point lies on or below the diagonal because the condition is necessary. \textbf{b}, Median sampling half-width of the middle-visit Wald arc at 50 cells per visit (window starting 30\,min after mitosis) for the shifted schedule and the two quarter turns, against their alias displacements $\delta$ (dashed).}
+\label{fig:resolution}
+\end{figure}

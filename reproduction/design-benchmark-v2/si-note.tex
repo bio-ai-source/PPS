@@ -1,0 +1,89 @@
+\subsection{Multi-criterion benchmark of schedule-design and cell-allocation rules}
+\label{sec:fair-benchmark}
+
+\paragraph{Experimental setting.} Four equally spaced visits at \((0,1/3,2/3,1)\) undersample the domain \(\Omega=[-2\pi,2\pi]\) (\(W=2\pi\)) of main-text Fig.~4 because the interval \(1/3\) exceeds \(\pi/(2W)=1/4\). Fixing endpoint visits at \(0\) and \(1\) and restricting the two interior visits to a 24-tick lattice with minimum gap \(2/24\) yields 190 candidate placements. All design rules plan at initial anisotropy \(\epsilon=0.18\) and relaxation rate \(\lambda=0.9\) without access to simulated outcomes, and are evaluated across true relaxation rates \(\lambda\in\{0.35,0.9,1.6\}\) and total budgets \(4n\) with \(n\in\{400,1600,6400\}\).
+
+\paragraph{Weight-free baselines.} Comparators independent of relaxation weights comprise: (i) four equispaced visits; (ii) five or six equispaced visits sharing the same total budget \(4n\) (assigning remainder cells to the earliest visits), whose intervals \(1/4\) and \(1/5\) reach or fall below \(\pi/(2W)\); (iii) the classical unweighted spectral window \citep{deeming1975,vanderplas2018}, minimizing \(\max_{\pi/2\le h\le4\pi}|\sum_k e^{2\ii ht_k}|/K\), which admits two time-reversed optima \((4,16)\) (short gap first) and \((8,20)\); (iv) the PowerCHORD criterion \citep{silverthorne2025}, maximizing worst-case cosinor \(F\)-test power \(\max\min_f\lambda_{\min}(M_f)\) across doubled axial frequencies \(f=h/\pi\in[0.5,4]\) (tied optima \((4,9)\) and \((15,20)\)); and (v) geometric spacing \citep{saunders2006}, \(t_k=(x^k-1)/(x^3-1)\) with \(x=1.993\) minimizing root-mean-square window sidelobes over \(\nu\in[0.5,4]\), snapped to lattice ticks \((3,10)\). For complex two-quadrature observations \(Z_k=c+\beta e^{2\pi\ii ft_k}+\varepsilon_k\), centred Fisher information equals \(K\{1-|A(f)|^2\}\), so the complex analogue of PowerCHORD coincides monotonically with the unweighted spectral window (Spearman rank correlation \(>0.999\) across all 190 placements), whereas real-valued cosinor regression differs because a single real quadrature depends on acrophase.
+
+\paragraph{Information-weighted and PPS-risk criteria.} Information-aware comparators comprise local Fisher information \(I_e\), global separation \(\kappa\), the information-weighted window and targeted PPS (\(\max\min_{\pi/2\le h\le4\pi}\Psi(h)\)). PPS-risk criteria predict inferential loss directly using \(\Phi(-\sqrt{\Psi(h)}/2)\) inside the valley-filled Ziv--Zakai integrals \citep{zivzakai1969}: with \(T=2W\), \(f(h)=(T-h)\Phi(-\sqrt{\Psi(h)}/2)\) and \(V(h)=\max_{u\ge h}f(u)\),
+\begin{equation}
+ \widehat P\bigl\{|\widehat\omega-\omega|\ge\Delta\bigr\}=\frac{2}{T}V(2\Delta),\qquad
+ \widehat{\mathrm{MSE}}=\frac{1}{T}\int_0^T hV(h)\,dh,
+ \label{eq:zz-proxies}
+\end{equation}
+evaluated at \(\Delta=\pi/2\). An exact alias at \(h_j\) contributes \((2W-h_j)/(2W)\) to \(\widehat P\), recovering the 25.0\% floor of four equispaced visits. By contrast, the classical method of interval errors \citep{richmond2006}, summing over interior local minima \(h_j\) of \(\Psi\) on \((0,2W]\), exhibits two optimization pathologies: its large-error sum predicts zero errors for schedules whose separation rises slowly without an interior local minimum (such as the global-\(\kappa\) design \((2,4)\), which incurs 2.94\% large errors at \(\lambda=0.9\), \(n=1{,}600\)), while its MSE sum assigns zero weight \((2W-h_j)/W=0\) to boundary near-aliases at \(h_j=2W\) (selecting \((6,17)\) with \(\Psi(4\pi)=3.90\), predicted MSE 0.0690 versus simulated MSE 1.12). Valley-filled Ziv--Zakai integration eliminates both defects. Robust PPS-risk variants minimize the maximum regret ratio across \(\lambda\in\{0.35,0.40,\dots,1.60\}\) (stabilized as \((P+10^{-3})/(P_{\min}+10^{-3})\) for large errors). Because \(\Psi(h)\) depends on \(n_k\) via \(q_k\), PPS-risk also jointly optimizes uneven cell allocations across visits subject to \(n_k\ge 0.1n\) using a 286-point simplex grid per placement followed by Nelder--Mead refinement.
+
+\paragraph{Estimator-independent Bayes bounds and confirmatory simulation protocol.} Replacing \(\Phi(-\sqrt\Psi/2)\) by \(\{1-d(h)\}/2\) in equation~\eqref{eq:zz-proxies} yields universal Ziv--Zakai lower bounds valid across all estimators (Theorem~2 and Proposition~1). Across all 171 distinct schedule-by-regime pairs, the MSE bound lay strictly below simulated MSE in all 171 cases, and the large-error bound held up to Monte Carlo sampling variability in all 171 cases. Proxy diagnostics used the primary Bartlett simulation stream (seed \texttt{706139}), whereas all benchmark comparisons in main-text Fig.~4 and below use an independent confirmatory stream of 5,000 experiments per condition (seed \texttt{(706139,\,3)}), fitted by the shared phase-profiled working likelihood across 1,025 grid rates with quadratic refinement.
+
+\paragraph{Four-visit benchmark and cell allocation.} Four equispaced visits incur a 25.0\% large-error floor regardless of cell budget, whereas redistributing the same $4n$ cells across six equispaced visits reduced large errors at $\lambda=0.9$ and $n=1{,}600$ to 0.02\% (MSE 0.0997). Among equal-allocation four-visit baselines, PowerCHORD and the short-gap-first spectral window performed competitively when the short interval preceded desynchronization, whereas reversing the spectral window placed the short gap late and inflated large errors to 5.38\% at $\lambda=0.9$ and 27.66\% at $\lambda=1.6$ (Supplementary Fig.~\ref{fig:fair-benchmark}a,b and Supplementary Table~\ref{tab:fair-confirm-1600}). Across all nine relaxation-by-budget regimes, relaxation-robust PPS-risk (MSE) reduced large errors significantly relative to the short-gap-first window in five paired contrasts (with four confidence intervals spanning zero) and lowered MSE in six contrasts (one tie, two losses). Jointly optimizing per-visit cell allocations subject to $n_k\ge 0.1n$ (at least 2.5\% of the $4n$ budget per visit) further lowered MSE at $\lambda=0.9$ to 1.03, 0.0701 and 0.0134 across $n=400$, $1{,}600$ and $6{,}400$, compared with 2.36, 0.116 and 0.0196 under the short-gap-first window; at $\lambda=1.6$ and $n=1{,}600$, large-error PPS allocation cut large errors from 7.12\% to 0.20\% (paired difference $-6.92$ percentage points, 95\% CI $-7.60$ to $-6.20$), versus 3.32\% under MSE-targeted allocation (Supplementary Fig.~\ref{fig:fair-allocation}a,b).
+
+\paragraph{RPE1-calibrated three-visit benchmark and proxy calibration.} Using the empirical untreated RPE1 anisotropy curve (0.59--0.90 over 0.5--6.5\,h post-mitosis, supplying 126-fold higher angular information per cell than the baseline benchmark) on a 5\,min grid over \(\Omega=[-90,90]\degrees\,\mathrm{h}^{-1}\), PPS rules placed the middle visit at 45--50\,min inside the \(<1\,\mathrm{h}\) unambiguous region, yielding 0.00\% large errors (\(\ge 30\degrees\,\mathrm{h}^{-1}\)) and MSE \(1.07\,(\text{deg}\,\mathrm{h}^{-1})^2\) at \(n=50\), compared with 4.16\% and 233 for the unweighted window at 2\,h\,35\,min, 67.14\% and 6,022 for equal spacing, and 0.08\% and 1.87 for geometric spacing at 40\,min, while PowerCHORD vanished identically across all interior visits (Supplementary Fig.~\ref{fig:fair-rpe1}a--c and Supplementary Table~\ref{tab:fair-rpe1}). Finally, comparing planning proxies directly against simulated outcomes across all 171 primary benchmark pairs confirmed that Ziv--Zakai predictions ranked simulated large-error rates and MSE with Spearman correlations of 0.977 and 0.989, outperforming interval-error proxies (0.470 and 0.909), which failed on boundary near-aliases (Supplementary Fig.~\ref{fig:fair-proxy}a--c).
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{design-benchmark-v2/results/fig-benchmark-v2.pdf}
+\caption{Confirmatory comparison of schedule-design and cell-allocation rules in the four-visit benchmark (5,000 independent experiments per point, \(\omega\sim\mathrm{Uniform}[-2\pi,2\pi]\)). \textbf{a}, Percentage of rate errors \(\ge\pi/2\) with 95\% Wilson intervals. \textbf{b}, Mean squared rate error with 95\% Monte Carlo intervals. Columns denote true relaxation rates \(\lambda\in\{0.35,0.9,1.6\}\); all rules planned at \(\lambda=0.9\). Six equispaced visits share the same total budget \(4n\). Grey shading marks the region below the smallest estimator-independent Ziv--Zakai Bayes bound across all 190 equal-allocation lattice schedules; dotted line, 25.0\% floor of four equispaced visits.}
+\label{fig:fair-benchmark}
+\end{figure}
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Confirmatory four-visit benchmark at 1,600 cells per visit (6,400 total cells; 5,000 independent experiments per setting). All rules were selected at planning relaxation rate $\lambda=0.9$. Large errors denote rate errors $\ge\pi/2$ (\%); interior visits are given in ticks of $1/24$, with bracketed percentages indicating optimized PPS cell shares.}
+\label{tab:fair-confirm-1600}
+\begin{tabular}{llrrrrrr}\toprule
+& & \multicolumn{3}{c}{Large errors (\%)} & \multicolumn{3}{c}{MSE}\\\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Rule & Schedule & 0.35 & 0.90 & 1.60 & 0.35 & 0.90 & 1.60\\\midrule
+Equal, 4 visits & 8,16 & 26.24 & 25.46 & 30.02 & 23.3 & 22.4 & 23.7\\
+Equal, 6 visits & 6 equal & 0.00 & 0.02 & 3.46 & 0.0226 & 0.0997 & 0.599\\
+Unweighted window, earlier & 4,16 & 0.00 & 0.38 & 7.12 & 0.0196 & 0.116 & 0.745\\
+Unweighted window, reflected & 8,20 & 0.00 & 5.38 & 27.66 & 0.0179 & 4.61 & 20.6\\
+PowerCHORD, earlier & 4,9 & 0.00 & 0.08 & 2.10 & 0.0273 & 0.104 & 0.392\\
+Geometric (Saunders) & 3,10 & 0.00 & 0.14 & 3.34 & 0.0252 & 0.105 & 0.483\\
+Targeted PPS & 8,12 & 0.00 & 0.34 & 10.02 & 0.0240 & 0.318 & 7.21\\
+PPS-risk, MSE (interval errors) & 6,17 & 0.06 & 1.02 & 8.42 & 0.113 & 1.43 & 6.07\\
+PPS-risk, large errors & 5,10 & 0.00 & 0.02 & 1.84 & 0.0266 & 0.0906 & 0.546\\
+Robust PPS-risk, large errors & 5,8 & 0.00 & 0.02 & 1.60 & 0.0289 & 0.103 & 0.452\\
+PPS-risk, large errors + allocation & 5,10 [23/23/51/2\%] & 0.00 & 0.00 & 0.20 & 0.0483 & 0.0829 & 0.195\\
+PPS-risk, MSE (Ziv--Zakai) & 5,15 & 0.00 & 0.08 & 4.74 & 0.0210 & 0.107 & 0.991\\
+Robust PPS-risk, MSE (Ziv--Zakai) & 4,12 & 0.00 & 0.06 & 3.62 & 0.0236 & 0.0919 & 0.488\\
+PPS-risk, MSE (Ziv--Zakai) + allocation & 5,15 [21/19/57/2\%] & 0.00 & 0.04 & 3.32 & 0.0262 & 0.0701 & 0.930\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{design-benchmark-v2/results/fig-allocation.pdf}
+\caption{Uneven per-visit cell allocation optimized by PPS-risk. \textbf{a}, Fractions of total budget \(4n\) assigned across the four visits at planning relaxation rate \(\lambda=0.9\) (interior visit ticks of \(1/24\) shown above bars; minimum per-visit share \(0.1n\)). \textbf{b}, Ratio of confirmatory MSE with optimized allocation to MSE under equal allocation for the same objective, showing substantial gains at \(\lambda\ge 0.9\) and expected trade-offs when true relaxation is slower (\(\lambda=0.35\)).}
+\label{fig:fair-allocation}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{design-benchmark-v2/results/fig-config-b.pdf}
+\caption{RPE1-calibrated three-visit design benchmark. \textbf{a}, Empirical eigengap-to-trace anisotropy of untreated RPE1 FUCCI trajectories across the 6\,h window starting 30\,min post-mitosis, showing middle visits selected at \(n=50\) cells per visit; shading marks unambiguous first intervals (\(<1\,\mathrm{h}\)) over \([-90,90]\degrees\,\mathrm{h}^{-1}\). \textbf{b},\,\textbf{c}, Large-error frequency (\(\ge 30\degrees\,\mathrm{h}^{-1}\); \textbf{b}) and MSE (\textbf{c}) across 5,000 confirmatory experiments per budget; grey shading indicates the Ziv--Zakai Bayes floor across all 71 interior times.}
+\label{fig:fair-rpe1}
+\end{figure}
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{RPE1-calibrated three-visit design benchmark (visits at 0, \(t\) and 6\,h; empirical untreated RPE1 anisotropy; \(\Omega=[-90,90]\degrees\,\mathrm{h}^{-1}\); 5,000 confirmatory experiments per cell budget). Large errors denote rate errors \(\ge 30\degrees\,\mathrm{h}^{-1}\) (\%); MSE is in \((\text{deg}\,\mathrm{h}^{-1})^2\).}
+\label{tab:fair-rpe1}
+\begin{tabular}{llrrrrrr}\toprule
+& & \multicolumn{3}{c}{Large errors (\%)} & \multicolumn{3}{c}{MSE}\\\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Rule & Middle visit \(t\) & 25 & 50 & 100 & 25 & 50 & 100\\\midrule
+Equal spacing & 3\,h & 67.20 & 67.14 & 66.72 & 6,104 & 6,022 & 5,995\\
+Shifted (= unweighted window) & 2\,h 35\,min & 14.32 & 4.16 & 0.44 & 1,032 & 233 & 28.0\\
+Unweighted window, reflected & 3\,h 25\,min & 12.22 & 3.36 & 0.28 & 755 & 181 & 13.8\\
+PowerCHORD (identically zero) & 5\,min & 48.52 & 39.62 & 31.00 & 1,837 & 1,069 & 607\\
+Geometric (Saunders) & 40\,min & 1.54 & 0.08 & 0.00 & 25.5 & 1.87 & 0.500\\
+Targeted PPS & 50\,min & 0.26 & 0.00 & 0.00 & 5.92 & 1.07 & 0.501\\
+PPS-risk, large errors & 45\,min & 0.42 & 0.00 & 0.00 & 8.84 & 1.07 & 0.501\\
+PPS-risk, MSE (interval errors) & 55, 55, 60\,min & 0.32 & 0.02 & 0.44 & 49.1 & 7.46 & 142\\
+PPS-risk, MSE (Ziv--Zakai) & 50, 50, 45\,min & 0.26 & 0.00 & 0.00 & 5.92 & 1.07 & 0.501\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{design-benchmark-v2/results/fig-proxy-calibration.pdf}
+\caption{Calibration of analytical risk proxies against simulated outcomes across 171 distinct schedule-by-regime pairs on the primary simulation stream. \textbf{a}, Valley-filled Ziv--Zakai large-error prediction. \textbf{b}, Interval-error MSE prediction, where points far above the diagonal reflect schedules with unpenalized near-aliases at the domain boundary \(h=2W\). \textbf{c}, Valley-filled Ziv--Zakai MSE prediction. Dashed lines denote identity; zero values are floored at panel minima for logarithmic display.}
+\label{fig:fair-proxy}
+\end{figure}

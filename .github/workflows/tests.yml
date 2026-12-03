@@ -1,0 +1,20 @@
+name: Test planning toolkit
+on: [push, pull_request]
+jobs:
+  toolkit:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.13"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install ".[test]"
+      - if: matrix.python == '3.10'
+        run: python -m pip install numpy==1.24.4 scipy==1.10.1
+      - run: python -m pytest -q
+      - run: python -I -m ppsdesign --version
+      - run: python examples/quickstart.py

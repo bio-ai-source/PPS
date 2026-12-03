@@ -1,0 +1,14 @@
+{
+  "note": "Manual corrections for clear-cut errors found while verifying parsed schedules against the GEO records (verify.csv). Series whose true schedule could not be stated unambiguously are left as parsed and reported as limitations.",
+  "GSE222762": {
+    "action": "exclude",
+    "reason": "manual correction: 30/60/90 min label cell states defined by secretion onset in a live assay, not collection times"
+  },
+  "GSE268494": {
+    "action": "include",
+    "times": [66, 100, 130],
+    "unit": "d",
+    "axis": "P",
+    "reason": "manual correction: postnatal days P66, P100 and P130 in sample titles (title P-codes are not parsed automatically because P1, P2 often denote patients or passages)"
+  }
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use ppsdesign, please cite this software version and the associated manuscript."
+type: software
+title: "ppsdesign: collection timing and cell budgets for destructive snapshots"
+authors:
+  - name: "ppsdesign contributors"
+version: "1.1.0"
+license: MIT
+abstract: "Phase-profiled separation for planning destructive snapshot experiments on a rotating population, with the reproduction materials for Collection timing for resolving rotation rates from destructive single-cell snapshots."

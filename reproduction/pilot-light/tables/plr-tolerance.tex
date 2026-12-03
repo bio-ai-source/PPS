@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrrrrrr}\toprule
+ & \multicolumn{6}{c}{Window from 30\,min after mitosis} & \multicolumn{4}{c}{From mitosis}\\
+\cmidrule(lr){2-7}\cmidrule(lr){8-11}
+ & \multicolumn{2}{c}{Wald arcs} & \multicolumn{2}{c}{Profile likelihood} & \multicolumn{2}{c}{Cells for 80\%} & \multicolumn{2}{c}{Wald arcs} & \multicolumn{2}{c}{Profile likelihood}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Schedule & Both excl. & Kept (min) & Both excl. & Kept (min) & Wald & PL & Both excl. & Kept (min) & Both excl. & Kept (min)\\\midrule
+Equal (0, 3, 6\,h) & 0.0 [0--0] & 97.9 & 0.0 [0--0] & 60.6 & $>50$ & $>50$ & 0.0 [0--0] & 99.8 & 0.0 [0--0] & 29.4\\
+Shifted (0, 2\,h\,35\,min, 6\,h) & 0.0 [0--0] & 99.8 & 7.0 [2--31] & 33.8 & $>50$ & $>50$ & 0.0 [0--0] & 99.9 & 0.1 [0--2] & 22.2\\
+Quarter turn, early & 86.8 [52--100] & 99.1 & 77.3 [48--100] & 58.2 & 44 & $>50$ & 25.7 [10--93] & 100.0 & 70.2 [31--100] & 31.1\\
+Quarter turn, late & 86.4 [63--100] & 99.1 & 64.0 [48--100] & 48.1 & 39 & $>50$ & 41.9 [9--99] & 100.0 & 57.1 [33--100] & 35.5\\
+Dense-pilot plan & 81.3 [70--100] & 99.1 & 77.3 [31--99] & 49.9 & 49 & $>50$ & 25.4 [0--99] & 100.0 & 54.8 [19--100] & 32.6\\
+History plan & 81.8 [60--100] & 99.1 & 61.4 [39--100] & 50.6 & 48 & $>50$ & 14.1 [0--93] & 99.9 & 64.3 [32--100] & 31.9\\
+History plan, tol.-aware & 86.7 [71--100] & 99.1 & 63.3 [47--100] & 47.7 & 41 & $>50$ & 25.7 [10--93] & 100.0 & 70.2 [31--100] & 31.1\\
+\bottomrule\end{tabular}

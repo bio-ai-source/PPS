@@ -1,0 +1,43 @@
+panel,procedure,kl_needed_nats,kl_per_cell_nats,cells_per_visit
+b,Universal lower bound (Theorem 2),1.65,0.0001,16500.0
+b,Universal lower bound (Theorem 2),1.65,0.0003180625692794119,5187.658528125975
+b,Universal lower bound (Theorem 2),1.65,0.001011637979766207,1631.0182426932215
+b,Universal lower bound (Theorem 2),1.65,0.0032176417502507355,512.7979209840322
+b,Universal lower bound (Theorem 2),1.65,0.010234114021054537,161.2254853332171
+b,Universal lower bound (Theorem 2),1.65,0.0325508859983506,50.68986448121897
+b,Universal lower bound (Theorem 2),1.65,0.10353218432956626,15.937073197911852
+b,Universal lower bound (Theorem 2),1.65,0.3292971255097151,5.010672344758505
+b,Universal lower bound (Theorem 2),1.65,1.0473708979594507,1.5753731588443278
+b,Universal lower bound (Theorem 2),1.65,3.331294787934677,0.49530290923997167
+b,Closest-law Neyman–Pearson oracle for a specified rival,3.11,0.0001,31099.999999999996
+b,Closest-law Neyman–Pearson oracle for a specified rival,3.11,0.0003180625692794119,9777.950316649565
+b,Closest-law Neyman–Pearson oracle for a specified rival,3.11,0.001011637979766207,3074.222263500557
+b,Closest-law Neyman–Pearson oracle for a specified rival,3.11,0.0032176417502507355,966.5463844002063
+b,Closest-law Neyman–Pearson oracle for a specified rival,3.11,0.010234114021054537,303.8856117492759
+b,Closest-law Neyman–Pearson oracle for a specified rival,3.11,0.0325508859983506,95.5427142646006
+b,Closest-law Neyman–Pearson oracle for a specified rival,3.11,0.10353218432956626,30.03896827000355
+b,Closest-law Neyman–Pearson oracle for a specified rival,3.11,0.3292971255097151,9.444358177090272
+b,Closest-law Neyman–Pearson oracle for a specified rival,3.11,1.0473708979594507,2.969339711518703
+b,Closest-law Neyman–Pearson oracle for a specified rival,3.11,3.331294787934677,0.9335709380220072
+b,Calibrated profile-likelihood set (joint endpoint),5.08,0.0001,50800.0
+b,Calibrated profile-likelihood set (joint endpoint),5.08,0.0003180625692794119,15971.700195684822
+b,Calibrated profile-likelihood set (joint endpoint),5.08,0.001011637979766207,5021.559195685798
+b,Calibrated profile-likelihood set (joint endpoint),5.08,0.0032176417502507355,1578.796023393263
+b,Calibrated profile-likelihood set (joint endpoint),5.08,0.010234114021054537,496.3790699956018
+b,Calibrated profile-likelihood set (joint endpoint),5.08,0.0325508859983506,156.0633403421772
+b,Calibrated profile-likelihood set (joint endpoint),5.08,0.10353218432956626,49.06686778508619
+b,Calibrated profile-likelihood set (joint endpoint),5.08,0.3292971255097151,15.426797279620125
+b,Calibrated profile-likelihood set (joint endpoint),5.08,1.0473708979594507,4.8502397860176885
+b,Calibrated profile-likelihood set (joint endpoint),5.08,3.331294787934677,1.5249325932963977
+b,Projection set (joint endpoint),9.68,0.0001,96799.99999999999
+b,Projection set (joint endpoint),9.68,0.0003180625692794119,30434.26336500572
+b,Projection set (joint endpoint),9.68,0.001011637979766207,9568.640357133567
+b,Projection set (joint endpoint),9.68,0.0032176417502507355,3008.4144697729894
+b,Projection set (joint endpoint),9.68,0.010234114021054537,945.8561806215404
+b,Projection set (joint endpoint),9.68,0.0325508859983506,297.380538289818
+b,Projection set (joint endpoint),9.68,0.10353218432956626,93.4974960944162
+b,Projection set (joint endpoint),9.68,0.3292971255097151,29.395944422583227
+b,Projection set (joint endpoint),9.68,1.0473708979594507,9.24218919855339
+b,Projection set (joint endpoint),9.68,3.331294787934677,2.9057770675411674
+b,"example RPE1 (0, 1.5, 6) h, rival 60 deg/h",,2.0811230124140208,
+b,"Four-visit targeted PPS example, minimum on remote band (0, 8/24, 12/24, 1)",,0.009585854032786818,

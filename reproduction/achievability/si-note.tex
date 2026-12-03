@@ -1,0 +1,60 @@
+\subsection{Achievable rival exclusion and calibrated profile-likelihood sets}
+\label{sec:achievability}
+
+Although the analytical ceiling $\alpha+d(h)$ of Theorem~2 holds for every valid confidence set, total-variation bounding introduces slack. Here we characterize the exact maximum exclusion probability attainable by any valid procedure against a specified rival under unknown starting phase, and construct a global confidence set that approaches this limit while maintaining exact coverage across $\Omega$.
+
+\paragraph{Likelihood and rotation-group invariance.}
+Consider independent centred Gaussian snapshots with known ordered eigenvalues $a_k\pm r_k$ at collection times $t_1,\dots,t_K$, $n_k$ cells at visit $k$, and principal axis angle $\phi+\omega t_k$. Write $Z_k=(2n_k)^{-1}\sum_{i=1}^{n_k}(Y_{ki1}+\ii Y_{ki2})^2$, $c_k=n_kr_k/(a_k^2-r_k^2)$ and $X(u)=\sum_{k=1}^K c_kZ_ke^{-2\ii ut_k}$. Using $S_k^{-1}=(a_kI-r_kQ_{\theta_k})/(a_k^2-r_k^2)$, $\det S_k=a_k^2-r_k^2$ and $y^\top Q_\theta y=\Re\{e^{-2\ii\theta}(y_1+\ii y_2)^2\}$, the joint log-likelihood is
+\begin{equation}
+ \ell(\omega,\phi)=A(y)+\Re\bigl\{e^{-2\ii\phi}X(\omega)\bigr\},
+ \label{eq:ach-loglik}
+\end{equation}
+where $A(y)$ is independent of $(\omega,\phi)$. Let the compact circle group $G=\{R_\beta:\beta\in[0,\pi)\}$ act simultaneously on all observations via $y\mapsto R_\beta y$. Because $R_\beta Q_\theta R_\beta^\top=Q_{\theta+\beta}$, rotating the data under $(\omega,\phi)$ induces the distribution under $(\omega,(\phi+\beta)\bmod\pi)$, shifting $\phi$ while leaving $\omega$ invariant. Writing $Z_k=e^{2\ii(\phi+\omega t_k)}\widetilde Z_k$ in each visit's eigenbasis, the joint law of $(\widetilde Z_1,\dots,\widetilde Z_K)$ is completely pivot-free with respect to $(\omega,\phi)$.
+
+\paragraph{Exact-pivotal profile-likelihood confidence set.}
+For each candidate rate $v\in\Omega$, define the phase-profiled likelihood-ratio statistic
+\begin{equation}
+ T(v)=2\Bigl\{\sup_{|d|\le2W}|X(v+d)|-|X(v)|\Bigr\},
+ \label{eq:ach-T}
+\end{equation}
+representing twice the log profile-likelihood ratio between the best rate within $2W$ of $v$ and $v$ itself (since $\sup_{\phi\in[0,\pi)}\ell(u,\phi)=A(y)+|X(u)|$ by equation~\eqref{eq:ach-loglik}, and $[-2W,2W]$ covers $\Omega-v$ for every $v\in\Omega$).
+
+\begin{proposition}[Exact calibration]
+\label{prop:ach-calibration}
+Under $(\omega,\phi)=(v,\phi)$, $T(v)$ has the exact distribution of $T(0)$ under $(0,0)$ for every $(v,\phi)\in\Omega\times[0,\pi)$. The same invariance holds when the supremum in equation~\eqref{eq:ach-T} is replaced by a maximum over any deterministic offset grid $\{d_j\}$ plus deterministic local refinement. Consequently, if $c_\alpha$ denotes the $(1-\alpha)$-quantile of $T(0)$ under $(0,0)$, the confidence set $C=\{v\in\Omega:T(v)\le c_\alpha\}$ satisfies $\Pp_{\omega,\phi}(\omega\in C)\ge 1-\alpha$ for all $(\omega,\phi)$, with equality when the null law is continuous at $c_\alpha$, and $C$ is invariant under $G$.
+\end{proposition}
+
+\begin{proof}
+Under $(v,\phi)$, $X(v+d)=\sum_{k=1}^K c_ke^{2\ii(\phi+vt_k)}\widetilde Z_ke^{-2\ii(v+d)t_k}=e^{2\ii\phi}\sum_{k=1}^K c_k\widetilde Z_ke^{-2\ii dt_k}$, so taking moduli eliminates $e^{2\ii\phi}$. Thus the process $(|X(v+d)|)_{|d|\le 2W}$ under $(v,\phi)$ is identical in law to $(|X(d)|)_{|d|\le 2W}$ under $(0,0)$, and every measurable functional of it inherits exact pivotality. Hence $\Pp_{\omega,\phi}\{T(\omega)\le c_\alpha\}=\Pp_{0,0}\{T(0)\le c_\alpha\}\ge 1-\alpha$, and rotating all observations multiplies $X(u)$ by a unit-modulus phase that leaves $|X(u)|$ unchanged.
+\end{proof}
+
+Unlike per-visit projection sets, $C$ requires no multiplicity splitting of $\alpha$ across visits, and a single Monte Carlo sample under $(0,0)$ calibrates coverage globally. When radial parameters are unknown, substituting rotation-invariant eigenvalue plug-in weights (such as $\widehat r_k=|Z_k|$ and $\widehat a_k$ equal to the half-trace of the sample covariance) preserves exact invariance to $(\omega,\phi)$ and admits parametric bootstrap calibration at $(\widehat a_k,\widehat r_k)$.
+
+\paragraph{Maximin test against a specified rival.}
+Fix $v_0\in\Omega$ and $v_1=v_0+h\in\Omega$, and consider testing $H_0:\omega=v_0$ ($\phi\in[0,\pi)$ arbitrary) against $H_1:\omega=v_1$ ($\phi\in[0,\pi)$ arbitrary).
+
+\begin{proposition}[Maximin exclusion]
+\label{prop:ach-maximin}
+Let $S=\log I_0(|X(v_1)|)-\log I_0(|X(v_0)|)$, where $I_0$ denotes the modified Bessel function of the first kind of order zero, and let $\psi^*$ reject $H_0$ when $S$ exceeds its $(1-\alpha)$-quantile under $H_0$ (randomizing on ties if needed). The size and power $\beta^*(h)$ of $\psi^*$ are independent of $\phi$ and depend on $(v_0,v_1)$ solely through $h$. Every test $\psi$ satisfying $\sup_{\phi\in[0,\pi)}\E_{v_0,\phi}[\psi]\le\alpha$ obeys
+\begin{equation}
+ \inf_{\phi\in[0,\pi)}\E_{v_1,\phi}[\psi]\ \le\ \beta^*(h),
+ \label{eq:maximin-power}
+\end{equation}
+with $\psi^*$ attaining $\beta^*(h)$ at every $\phi$. Consequently, every valid $(1-\alpha)$ confidence set $C$ satisfies $\inf_\phi\Pp_{v_1,\phi}(v_0\notin C)\le\beta^*(h)$, every $G$-invariant confidence set satisfies $\Pp_{v_1,\phi}(v_0\notin C)\le\beta^*(h)$ at all $\phi$, and $\beta^*(h)$ never exceeds the closest-law Neyman--Pearson power or $\alpha+d(h)$.
+\end{proposition}
+
+\begin{proof}
+Averaging any level-$\alpha$ test $\psi$ over the compact group $G$ via $\bar\psi(y)=\pi^{-1}\int_0^\pi\psi(R_\beta y)\,d\beta$ yields a $G$-invariant level-$\alpha$ test whose constant power equals $\pi^{-1}\int_0^\pi\E_{v_1,\phi+\beta}[\psi]\,d\beta\ge\inf_\phi\E_{v_1,\phi}[\psi]$ by the Hunt--Stein theorem \citep[Chapter~8]{lehmann2005}. For any invariant test $\chi$, Tonelli's theorem gives $\E_{\omega,\phi}[\chi]=\int\chi\,\bar p_\omega$ under the phase-averaged density $\bar p_\omega(y)=\pi^{-1}\int_0^\pi p_{\omega,\beta}(y)\,d\beta$. By the Neyman--Pearson lemma and Wijsman's maximal-invariant representation \citep{wijsman1967}, the most powerful invariant test rejects for large $\bar p_{v_1}/\bar p_{v_0}$. Integrating equation~\eqref{eq:ach-loglik} via $\pi^{-1}\int_0^\pi\exp\Re\{e^{-2\ii\beta}X\}\,d\beta=I_0(|X|)$ gives $\bar p_{v_1}/\bar p_{v_0}=I_0(|X(v_1)|)/I_0(|X(v_0)|)$, proving equation~\eqref{eq:maximin-power}. Applying this bound to the level-$\alpha$ indicator test $\mathbf 1\{v_0\notin C\}$ and comparing $\psi^*$ against the simple Neyman--Pearson test at the KL-minimizing phase \citep{lecam1990,tsybakov2009} completes the proof.
+\end{proof}
+
+Proposition~\ref{prop:ach-maximin} decomposes the sample-size gap into three distinct components: total-variation bounding slack between $\alpha+d(h)$ and the closest-law Neyman--Pearson test, unknown-phase cost between the closest-law test and $\beta^*(h)$, and simultaneous whole-domain coverage cost between $\beta^*(h)$ and $C$.
+
+\paragraph{Numerical protocols and benchmark evaluation.}
+Calculations follow the three-visit configuration of main-text Fig.~3 ($\lambda=1$, $\epsilon=0.20$, $\sigma^2=0$, $\Omega=[-\pi,\pi]$, true rate $3\pi/4$ at $\phi=0.23$, rival $-\pi/4$, $\alpha=0.05$) across all 88 schedules (seed \texttt{20261125}). Scatter moments $\widetilde Z_k$ are generated from the exact $2\times 2$ Bartlett decomposition, and equation~\eqref{eq:ach-T} is maximized over 4,097 uniform offsets $d_j=-2W+jW/1024$ ($0\le j\le 4096$) refined by exact parabolic vertices at the four largest interior local maxima (agreeing with a 262,145-point grid within $10^{-4}$). Critical values $c_\alpha$ use the $\lceil 0.95(B+1)\rceil$-th order statistic of $B=200{,}000$ null draws, evaluated on 4,000 independent experiments per schedule (seed \texttt{20261201}); $\beta^*(h)$ uses 100,000 null and 50,000 alternative draws (seed \texttt{20261202}); and minimum cell counts for 80\% exclusion use bisection on coupled inverse-uniform chi-square curves with 200 bootstrap resamples (seed \texttt{20261203}), summarized in Supplementary Table~\ref{tab:achievability}.
+
+\input{achievability/si-table}
+
+\paragraph{Whole-domain confidence sets in the four-visit benchmark.}
+Applying the calibrated profile-likelihood construction to the 5,000 primary experiments of the four-visit benchmark ($\lambda=0.9$, $n=1{,}600$ cells per visit, $\omega\sim\mathrm{Uniform}[-2\pi,2\pi]$) yielded 94.7--95.0\% empirical coverage under every schedule, including equal spacing where $C$ honestly retains both aliased branches. Schedules differed sharply, however, in set localization and mean length, with targeted PPS excluding all rivals at least $\pi/2$ away in 98.9\% of experiments and achieving the shortest mean set length (1.02; Supplementary Table~\ref{tab:benchmark-sets}).
+
+\input{achievability/si-table-benchmark}

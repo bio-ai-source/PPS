@@ -1,0 +1,131 @@
+\suppnote{12}{Optimal cell allocation and curved trajectories}
+\label{note:allocation-curvature}
+\begingroup
+\newcommand{\allocationnorm}[1]{\lVert#1\rVert_2}
+\subsection{A global certificate for collection times and cell counts}\label{sec:allocation-12-1}
+Consider $K$ candidate collection times $t_k$, a total budget of $N$ cells, and non-negative per-cell axial weights $w_k\geq0$. Writing $x_k=n_k/N$ so that $q_k=Nx_kw_k$ and the continuous allocation $x$ belongs to the unit simplex $\Delta_K$, let $a_k=(\cos 2ht_k,\sin 2ht_k)$ for a specified rate difference $h$ (in radians per unit time). Under constant-rate axial rotation, the phase-profiled separation per allocated cell is
+\begin{equation}
+  G_h(x)=\frac{\Psi(h)}N
+  =\frac{1}{2}\left(\sum_k x_kw_k-\allocationnorm{\sum_k x_kw_ka_k}\right),
+  \label{eq:n12-gh}
+\end{equation}
+which takes identical values at $+h$ and $-h$. Under Gaussian snapshots with matched covariance eigenvalues, $NG_h(x)/2$ equals the closest-law KL divergence, and substituting empirical sandwich weights yields the corresponding model-discrimination design criterion \citep{atkinson1975}.
+
+\begin{proposition}[Optimal continuous allocation and dual certificate]
+\label{prop:opt-allocation}
+Let $\mathcal{D}=\{u\in\mathbb R^2:\allocationnorm u\leq 1\}$ and $c_k(u)=w_k(1-u^\top a_k)/2$. Over the unrestricted simplex $\Delta_K$,
+\begin{equation}
+   V_h=\max_{x\in\Delta_K}G_h(x)=\min_{u\in\mathcal{D}}\max_k c_k(u).
+   \label{eq:n12-minimax}
+\end{equation}
+There exists an optimal continuous allocation supported on at most three candidate times, and every feasible $u\in\mathcal{D}$ supplies the upper bound $\max_k c_k(u)$ on $G_h(x)$ for every continuous or integer allocation.
+\end{proposition}
+
+\begin{proof}
+Using the support function of the Euclidean unit disk, $G_h(x)=\min_{u\in\mathcal{D}}\sum_k x_k c_k(u)$. Because the bilinear payoff is affine in each argument on compact convex sets, Sion's minimax theorem \citep{sion1958} exchanges the extrema, and maximizing over $\Delta_K$ yields equation~\eqref{eq:n12-minimax}. At any saddle point $(x^*,u^*)$, the support of $x^*$ is contained in the active set attaining $\max_k c_k(u^*)$, and the planar vector $b=\sum_k x_k^*w_ka_k$ lies in the convex hull of the active vectors $w_ka_k$. By Carath\'eodory's theorem in $\mathbb R^2$, at most three active vectors represent $b$ as a convex combination $x'$, preserving both $\sum_k x'_kc_k(u^*)=V_h$ and the $u$-gradient $-b/2$, so $G_h(x')=V_h$. The upper bound for arbitrary feasible $u$ follows immediately from $G_h(x)\le\sum_k x_kc_k(u)\le\max_k c_k(u)$.
+\end{proof}
+
+Three support times can be strictly necessary: for unit weights at doubled phases $0,2\pi/3,4\pi/3$, equal thirds achieve the global upper bound $G_h=1/2$, whereas any two of these unit vectors span a chord bounded away from the origin and therefore yield $G_h<1/2$.
+
+\paragraph{Multiple specified rivals.} For a finite rival set $H$, maximizing $z$ over $x\in\Delta_K$ subject to the second-order cone constraints
+\begin{equation}
+2z+\allocationnorm{\sum_k x_kw_ka_k(h)}\leq\sum_k x_kw_k\qquad(h\in H)
+\label{eq:n12-socp}
+\end{equation}
+optimizes worst-case separation across $H$, accommodating per-visit lower and upper bounds as linear constraints on $x$ (the three-visit support bound of Proposition~\ref{prop:opt-allocation} applies specifically to a single $|h|$ on the unrestricted simplex).
+
+\subsection{Weight uncertainty and integer allocations in treated RPE1 cells}\label{sec:allocation-12-2}
+\paragraph{Uncertain weights.} Suppose $w_k\in[\ell_k,r_k]$ ($0\leq\ell_k\leq r_k$) over a rectangular uncertainty set. Because $G_h(x)=\min_b\sum_k x_kw_k\sin^2(b+ht_k)$ is monotone non-decreasing in each $w_k$, substituting $\ell_k$ for $w_k$ yields the exact worst-case separation over the rectangle (and a valid lower bound over any subset thereof, transferring simultaneous lower confidence coverage directly to $G_h(x)$ even after schedule selection).
+
+\paragraph{Integer certificate.} Given any feasible dual vector $u\in\mathcal{D}$ and candidate support $S$, let $U=\max_k c_k(u)$ and $U_{\rm out}=\max_{k\notin S}c_k(u)$. Because integer allocations place discrete cells, any $N$-cell design assigning at least one cell outside $S$ satisfies
+\begin{equation}
+  G_h(x)\le B_{\rm out}=\frac{(N-1)U+U_{\rm out}}{N}.
+  \label{eq:n12-int-bound}
+\end{equation}
+Whenever an integer allocation supported on $S$ exceeds $B_{\rm out}$, global integer optimality is certified by enumerating integer splits within $S$ alone.
+
+\paragraph{Application at a fixed 72-cell budget.} Across the 73 candidate post-mitotic ages from 30 to 390\,min in 5\,min steps (Source Data, sheet \texttt{Fig2f information}, rows 4--76, column~E) at $N=72$, $|h|=60^\circ\,\mathrm h^{-1}$ and $\eta=0$, Supplementary Table~\ref{tab:n12-single-rival} compares equal allocation on the treated-weight schedule $(30,80,90)$\,min against constrained and unconstrained integer optima (note that $\Psi/N$ per total cell equals one-third of $\Psi/n$ per visit when $N=3n$). Redistributing cells across $(30,80,90)$\,min subject to $n_k\ge 16$ raises targeted separation by 13.99\%, whereas optimizing across all 73 candidate ages raises it by 30.19\% (empirical replay frequencies in main-text Fig.~7 use equal per-visit allocations). Setting $t=0$ at age 30\,min with $u=(0.5384074,0.8426846)$ and $S=\{30,90\}$\,min, equation~\eqref{eq:n12-int-bound} bounds every allocation using any third age by $7.43429$, certifying $(34,38)$ across the 73 splits on $S$; on the fixed $(30,80,90)$\,min schedule, direct enumeration of all 325 integer triples with $n_k\ge 16$ certifies $(32,16,24)$. Substituting the pointwise lower confidence endpoints (column~F) as a deterministic stress profile selects 28 and 44 cells at ages 40 and 95\,min ($G_h=0.672136$), certified by $u=(0.42113019,0.90700018)$ ($B_{\rm out}<0.671568$; probabilistic guarantees across all 73 ages would require simultaneous lower bands). Outward-rounded interval checks are implemented in \path{allocation-certificates/verify_allocation.py}.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Certified integer cell allocations at a fixed budget of $N=72$ cells in palbociclib-treated RPE1 cells ($|h|=60^\circ\,\mathrm{h}^{-1}$, zero angular tolerance).}
+\label{tab:n12-single-rival}
+\begin{tabular}{@{}lllr@{}}
+\toprule
+Design & Post-mitotic ages (min) & Cells & $\Psi(60^\circ\,\mathrm h^{-1})/N$\\
+\midrule
+Treated-weight schedule, equal allocation & 30, 80, 90 & 24, 24, 24 & 5.719\\
+Same schedule, $n_k\ge 16$ per visit & 30, 80, 90 & 32, 16, 24 & 6.519\\
+Global optimum across all 73 candidate ages & 30, 90 & 34, 38 & 7.445\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Allocation over a continuous band of rival rates}\label{sec:allocation-12-3}
+On the same three collection ages $(0.50,4/3,1.50)$\,h with $N=72$ and $n_k\ge 16$, targeting a continuous rival band $d\in[30,180]\degrees\,\mathrm{h}^{-1}$ maximizes
+\begin{equation}
+  B(n)=\min_{30\leq d\leq180} \Psi(\pi d/180;n)/72,
+  \label{eq:n12-band-obj}
+\end{equation}
+where $n=(n_1,n_2,n_3)$ lists counts in order of increasing age. Among all 325 admissible integer triples, $(30,25,17)$ uniquely maximizes $B(n)$, raising worst-case band separation by 3.26\% and separation at $60\degrees\,\mathrm{h}^{-1}$ by 4.86\% relative to $(24,24,24)$ (Supplementary Table~\ref{tab:n12-band}). By contrast, the unrestricted two-visit single-rival optimum at $0.50$ and $1.50$\,h incurs an exact alias at $180\degrees\,\mathrm{h}^{-1}$ ($\Psi=0$) because its visits are 1\,h apart, demonstrating how the scientific rival set governs whether an interior visit merits cells.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Single-rival versus continuous-band integer allocations on $(30,80,90)$\,min ($N=72$, $n_k\ge 16$).}
+\label{tab:n12-band}
+\begin{tabular}{@{}lrr@{}}\toprule
+Allocation & $\Psi(\pi/3;n)/72$ & $B(n)$\\
+\midrule
+Equal counts $(24,24,24)$ & 5.719 & 1.545\\
+Single-rival optimum $(32,16,24)$ & 6.519 & 1.166\\
+Band optimum $(30,25,17)$ & 5.997 & 1.595\\
+\bottomrule\end{tabular}
+\end{table}
+
+\paragraph{Transfer across archived sub-cohorts.} Splitting the treated recordings by file prefix into \texttt{0304} (30 tracks) and \texttt{0305} (43 tracks) at $|h|=60^\circ\,\mathrm{h}^{-1}$ and $\eta=0$, optimizing on \texttt{0304} selected $(28,16,28)$ and raised separation on \texttt{0305} by 16.43\% over $(24,24,24)$, whereas optimizing on \texttt{0305} selected $(40,16,16)$ and lowered separation on \texttt{0304} by 8.56\%. Across all convex weight mixtures $w=(1-s)w_0+sw_1$ ($0\le s\le 1$) between the two sub-cohort weight vectors, $(28,16,28)$ uniquely maximized the worst-case separation ratio relative to equal allocation (endpoint gains $+7.05\%$ and $+16.43\%$; worst-case ratio enclosed in $(1.07045385,1.07045386)$ across 1,149 subintervals versus $<1.06991821$ for all other 324 triples), while $(32,16,24)$ remained optimal on the pooled weights.
+
+\paragraph{Leave-one-track-out sensitivity.} Omitting each of the 73 treated tracks in turn and refitting the three sandwich weights from the remaining 72 tracks, $(32,16,24)$ improved $|h|=60\degrees\,\mathrm{h}^{-1}$ separation over $(24,24,24)$ in all 73 omissions (median $+14.04\%$, range $7.47$--$20.85\%$) and retained at least 97.29\% of each omission's own 325-triple optimum.
+
+\paragraph{Matched destructive replays at fixed collection ages.} Across 2,000 paired 72-track permutations of the 73 treated tracks at $(30,80,90)$\,min (seed \texttt{20261201}; common dense reference $-1.423\degrees\,\mathrm h^{-1}$ and $B=199$ within-visit bootstrap resamples), joint reference retention and $\pm60\degrees\,\mathrm h^{-1}$ exclusion reached 97.6\% under $(24,24,24)$, 98.9\% under $(32,16,24)$ (40 gains versus 14 losses; $+1.30$ percentage points, paired Monte Carlo SE 0.37) and 98.4\% under $(30,25,17)$ (38 gains versus 22 losses; $+0.80$ points, SE 0.39).
+
+\paragraph{Continuous-band certificate.} Writing $t=(0,5/6,1)$\,h relative to the first visit, $a_i$ for per-cell information, $q_i=n_i a_i$ and $s(d)=\Psi(\pi d/180;n)/72$, applying the triangle inequality after rotating the resultant by $-2(\pi d/180)t_2$ yields the global Lipschitz constant
+\begin{equation}
+ L=\frac{\pi}{180\cdot72}\sum_{i=1}^3 q_i |t_i-t_2|
+ \label{eq:n12-lipschitz}
+\end{equation}
+per degree per hour (valid even at resultant zeros), so $s(d)\geq s(m)-Lr$ on $[m-r,m+r]$. Adaptive bisection over 53 subintervals certifies $1.59488424<B(30,25,17)<1.59488425$ (attained at $d=30$), whereas every other admissible triple has endpoint minimum $<1.59337164$, establishing uniqueness in outward-rounded interval arithmetic (\path{allocation-certificates/verify_rival_band.py}).
+
+\subsection{A three-visit certificate for a smoothly changing angular rate}\label{sec:allocation-12-4}
+Let $\theta(t)$ denote a continuously unwrapped population-axis trajectory on $[0,L]$ with endpoint-average rate $v=[\theta(L)-\theta(0)]/L$ (note that endpoint-average slopes weight only $0$ and $L$, whereas dense-trajectory regressions weight all frames), and write $d_\pi(a)=\min_{j\in\mathbb Z}|a-j\pi|$ in radians.
+
+\begin{proposition}[Exact curvature threshold for three-visit aliasing]
+\label{prop:curvature-alias}
+Consider three informative visits at $0,x,L$ ($0<x<L$). For endpoint-average rates $v$ and $v+h$, admit all twice continuously differentiable trajectories with arbitrary initial angle satisfying $|\theta''(t)|\leq A$ on $[0,L]$, under independent centred Gaussian snapshots with matched covariance eigenvalues at each visit. Two trajectories from the respective families induce identical joint snapshot distributions if and only if
+\begin{equation}
+       hL\in\pi\mathbb Z
+       \quad\text{and}\quad
+       d_\pi(hx)\leq A\,x(L-x).
+       \label{eq:n12-curvature}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Decomposing each trajectory into its endpoint chord plus $r(t)$ with $r(0)=r(L)=0$, comparison against $\pm A t(L-t)/2$ yields $|r(t)|\leq A t(L-t)/2$. Matching Gaussian snapshot laws at $0,x,L$ requires axial agreement modulo $\pi$ at all three times, forcing $hL\in\pi\mathbb Z$ at the endpoints while bounding the relative interior residual within $[-A x(L-x),A x(L-x)]$. Conversely, whenever equation~\eqref{eq:n12-curvature} holds, choosing $j\in\mathbb Z$ with $|j\pi-hx|=d_\pi(hx)$ and setting $c=(j\pi-hx)/[x(L-x)]$ assigns opposite residuals $\pm c\,t(L-t)/2$ satisfying $|\theta''(t)|=|c|\le A$ whose axes coincide modulo $\pi$ at $0,x,L$.
+\end{proof}
+
+For any endpoint alias ($hL\in\pi\mathbb Z$), exact aliasing is impossible whenever $A<A_{\mathrm{crit}}=d_\pi(hx)/[x(L-x)]$. On a $L=6$\,h window against $|h|=60^\circ\,\mathrm{h}^{-1}$, $A_{\mathrm{crit}}$ increases monotonically as $|h|/(L-x)$ on $(0,1.5]$\,h, peaks at $13.33\degrees\,\mathrm{h}^{-2}$ at the two quarter turns ($1.5$ and $4.5$\,h), drops to $2.83\degrees\,\mathrm{h}^{-2}$ on the 25-min shifted schedule and vanishes at $3$\,h (Supplementary Table~\ref{tab:n12-acrit}); finite-sample power further depends on per-visit angular information across the three times.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Critical angular acceleration $A_{\mathrm{crit}}$ preventing exact three-visit trajectory aliasing over $L=6$\,h at $|h|=60^\circ\,\mathrm{h}^{-1}$.}
+\label{tab:n12-acrit}
+\begin{tabular}{@{}lr@{}}\toprule
+Middle visit after window start & $A_{\mathrm{crit}}$ ($\degrees\,\mathrm{h}^{-2}$)\\
+\midrule
+45 min & 11.43\\
+1 h 30 min or 4 h 30 min & 13.33\\
+2 h 35 min & 2.83\\
+3 h & 0.00\\
+\bottomrule\end{tabular}
+\end{table}
+\endgroup

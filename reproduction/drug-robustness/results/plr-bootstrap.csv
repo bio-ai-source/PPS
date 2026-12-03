@@ -1,0 +1,61 @@
+design,frames,n,method,reference_rate,kept,both_excluded,median_critical_value
+Equal,0 36 72,6,bootstrap-calibrated PLR,0.26300000000000023,0.992,0.0,269.3065046201963
+Shifted,0 31 72,6,bootstrap-calibrated PLR,0.26300000000000023,0.9885,0.0,245.11140557487028
+"Quarter turn, early",0 18 72,6,bootstrap-calibrated PLR,0.26300000000000023,0.9895,0.0235,275.33475459689106
+"Quarter turn, late",0 54 72,6,bootstrap-calibrated PLR,0.26300000000000023,0.9885,0.0075,246.25825330188127
+Unweighted window,0 9 27,6,bootstrap-calibrated PLR,-4.109999999999999,0.9955,0.034,298.45620384403446
+"PPS, untreated weights",0 10 41,6,bootstrap-calibrated PLR,-3.922999999999999,0.996,0.012,294.9775609998137
+"PPS, treated weights",0 10 12,6,bootstrap-calibrated PLR,-1.4229999999999994,0.999,0.052,221.6435562348379
+"PPS, treated weights, rivals from 10 deg/h",0 12 19,6,bootstrap-calibrated PLR,-2.0429999999999997,0.998,0.058,290.83935520931936
+"Unweighted window, tied twin",0 18 27,6,bootstrap-calibrated PLR,-4.109999999999999,0.9955,0.02,316.74987568253175
+"Unweighted window, mirrored",45 63 72,6,bootstrap-calibrated PLR,5.046000000000001,0.9965,0.0005,372.07106410768495
+Equal,0 36 72,8,bootstrap-calibrated PLR,0.26300000000000023,0.95,0.0,67.69308833605379
+Shifted,0 31 72,8,bootstrap-calibrated PLR,0.26300000000000023,0.929,0.005,61.98819186382306
+"Quarter turn, early",0 18 72,8,bootstrap-calibrated PLR,0.26300000000000023,0.947,0.126,71.70932517857557
+"Quarter turn, late",0 54 72,8,bootstrap-calibrated PLR,0.26300000000000023,0.9345,0.047,62.45980227436913
+Unweighted window,0 9 27,8,bootstrap-calibrated PLR,-4.109999999999999,0.9805,0.1975,64.54443928724588
+"PPS, untreated weights",0 10 41,8,bootstrap-calibrated PLR,-3.922999999999999,0.98,0.0795,63.65251168597635
+"PPS, treated weights",0 10 12,8,bootstrap-calibrated PLR,-1.4229999999999994,0.9915,0.268,43.17806177926912
+"PPS, treated weights, rivals from 10 deg/h",0 12 19,8,bootstrap-calibrated PLR,-2.0429999999999997,0.99,0.2985,59.53877146239137
+"Unweighted window, tied twin",0 18 27,8,bootstrap-calibrated PLR,-4.109999999999999,0.964,0.1235,76.74969739302973
+"Unweighted window, mirrored",45 63 72,8,bootstrap-calibrated PLR,5.046000000000001,0.9625,0.0065,57.34920530059865
+Equal,0 36 72,12,bootstrap-calibrated PLR,0.26300000000000023,0.892,0.0,37.72042836662911
+Shifted,0 31 72,12,bootstrap-calibrated PLR,0.26300000000000023,0.845,0.0155,33.70446955507436
+"Quarter turn, early",0 18 72,12,bootstrap-calibrated PLR,0.26300000000000023,0.893,0.219,40.01338409636166
+"Quarter turn, late",0 54 72,12,bootstrap-calibrated PLR,0.26300000000000023,0.875,0.09,35.093234957395744
+Unweighted window,0 9 27,12,bootstrap-calibrated PLR,-4.109999999999999,0.961,0.4635,30.493799733355104
+"PPS, untreated weights",0 10 41,12,bootstrap-calibrated PLR,-3.922999999999999,0.9695,0.2395,30.550868120846815
+"PPS, treated weights",0 10 12,12,bootstrap-calibrated PLR,-1.4229999999999994,0.9795,0.6625,15.924488909273748
+"PPS, treated weights, rivals from 10 deg/h",0 12 19,12,bootstrap-calibrated PLR,-2.0429999999999997,0.98,0.65,24.13730809496671
+"Unweighted window, tied twin",0 18 27,12,bootstrap-calibrated PLR,-4.109999999999999,0.943,0.281,41.65917033944909
+"Unweighted window, mirrored",45 63 72,12,bootstrap-calibrated PLR,5.046000000000001,0.9215,0.006,32.71261590552963
+Equal,0 36 72,16,bootstrap-calibrated PLR,0.26300000000000023,0.8735,0.0,31.736649055902348
+Shifted,0 31 72,16,bootstrap-calibrated PLR,0.26300000000000023,0.8155,0.0245,27.1821072372757
+"Quarter turn, early",0 18 72,16,bootstrap-calibrated PLR,0.26300000000000023,0.8875,0.338,34.767544859214375
+"Quarter turn, late",0 54 72,16,bootstrap-calibrated PLR,0.26300000000000023,0.858,0.161,29.830235066810342
+Unweighted window,0 9 27,16,bootstrap-calibrated PLR,-4.109999999999999,0.971,0.6605,22.959594061624657
+"PPS, untreated weights",0 10 41,16,bootstrap-calibrated PLR,-3.922999999999999,0.9685,0.422,23.528788737796503
+"PPS, treated weights",0 10 12,16,bootstrap-calibrated PLR,-1.4229999999999994,0.9815,0.869,10.338483999670018
+"PPS, treated weights, rivals from 10 deg/h",0 12 19,16,bootstrap-calibrated PLR,-2.0429999999999997,0.9815,0.8615,15.728823509813182
+"Unweighted window, tied twin",0 18 27,16,bootstrap-calibrated PLR,-4.109999999999999,0.948,0.413,33.27163179248386
+"Unweighted window, mirrored",45 63 72,16,bootstrap-calibrated PLR,5.046000000000001,0.8985,0.0095,28.87596200254388
+Equal,0 36 72,20,bootstrap-calibrated PLR,0.26300000000000023,0.8845,0.0,30.54273460262715
+Shifted,0 31 72,20,bootstrap-calibrated PLR,0.26300000000000023,0.825,0.0295,26.102952234883247
+"Quarter turn, early",0 18 72,20,bootstrap-calibrated PLR,0.26300000000000023,0.9045,0.3845,34.34889572255311
+"Quarter turn, late",0 54 72,20,bootstrap-calibrated PLR,0.26300000000000023,0.862,0.161,27.977943015972016
+Unweighted window,0 9 27,20,bootstrap-calibrated PLR,-4.109999999999999,0.9695,0.7365,19.96804242461087
+"PPS, untreated weights",0 10 41,20,bootstrap-calibrated PLR,-3.922999999999999,0.969,0.5985,19.637818645024197
+"PPS, treated weights",0 10 12,20,bootstrap-calibrated PLR,-1.4229999999999994,0.9795,0.947,8.257305601356421
+"PPS, treated weights, rivals from 10 deg/h",0 12 19,20,bootstrap-calibrated PLR,-2.0429999999999997,0.9785,0.9465,11.784816578318456
+"Unweighted window, tied twin",0 18 27,20,bootstrap-calibrated PLR,-4.109999999999999,0.961,0.492,33.11071853688526
+"Unweighted window, mirrored",45 63 72,20,bootstrap-calibrated PLR,5.046000000000001,0.8915,0.0055,26.581311871217647
+Equal,0 36 72,24,bootstrap-calibrated PLR,0.26300000000000023,0.9075,0.0,30.73431686889866
+Shifted,0 31 72,24,bootstrap-calibrated PLR,0.26300000000000023,0.827,0.046,25.344217410700935
+"Quarter turn, early",0 18 72,24,bootstrap-calibrated PLR,0.26300000000000023,0.939,0.4945,35.3842922104152
+"Quarter turn, late",0 54 72,24,bootstrap-calibrated PLR,0.26300000000000023,0.891,0.2055,27.53307134251382
+Unweighted window,0 9 27,24,bootstrap-calibrated PLR,-4.109999999999999,0.9765,0.8355,18.596331229758903
+"PPS, untreated weights",0 10 41,24,bootstrap-calibrated PLR,-3.922999999999999,0.9635,0.769,17.283515887659178
+"PPS, treated weights",0 10 12,24,bootstrap-calibrated PLR,-1.4229999999999994,0.983,0.9795,7.144759386551016
+"PPS, treated weights, rivals from 10 deg/h",0 12 19,24,bootstrap-calibrated PLR,-2.0429999999999997,0.9835,0.9795,9.983819642171937
+"Unweighted window, tied twin",0 18 27,24,bootstrap-calibrated PLR,-4.109999999999999,0.969,0.5935,31.447934182429265
+"Unweighted window, mirrored",45 63 72,24,bootstrap-calibrated PLR,5.046000000000001,0.8985,0.002,25.51877557733027

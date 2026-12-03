@@ -1,0 +1,219 @@
+acquisition,origin,middle_frame,method,designs,cells_80,min_kept
+0303,0,18,PLR,"quarter-early | history plan, tolerance-aware",inf,0.876
+0303,0,18,Wald,"quarter-early | history plan, tolerance-aware",45.72462403357028,1.0
+0303,0,31,PLR,shifted,inf,0.562
+0303,0,31,Wald,shifted,inf,1.0
+0303,0,36,PLR,equal,inf,0.7365
+0303,0,36,Wald,equal,inf,1.0
+0303,0,48,PLR,dense-pilot plan,inf,0.4065
+0303,0,48,Wald,dense-pilot plan,inf,1.0
+0303,0,53,PLR,history plan,inf,0.3595
+0303,0,53,Wald,history plan,inf,1.0
+0303,0,54,PLR,quarter-late,inf,0.372
+0303,0,54,Wald,quarter-late,inf,1.0
+0303,6,18,PLR,quarter-early,31.94121942038815,0.97
+0303,6,18,Wald,quarter-early,19.607107550434765,1.0
+0303,6,31,PLR,shifted,inf,0.879
+0303,6,31,Wald,shifted,inf,0.998
+0303,6,36,PLR,equal,inf,0.985
+0303,6,36,Wald,equal,inf,0.996
+0303,6,53,PLR,dense-pilot plan,inf,0.956
+0303,6,53,Wald,dense-pilot plan,inf,0.998
+0303,6,54,PLR,quarter-late,inf,0.965
+0303,6,54,Wald,quarter-late,38.856999873595505,0.998
+0303,6,55,PLR,"history plan, tolerance-aware",inf,0.966
+0303,6,55,Wald,"history plan, tolerance-aware",inf,0.999
+0303,6,58,PLR,history plan,inf,0.964
+0303,6,58,Wald,history plan,inf,0.999
+0403,0,18,PLR,"quarter-early | history plan | history plan, tolerance-aware",10.0,0.939
+0403,0,18,Wald,"quarter-early | history plan | history plan, tolerance-aware",42.32136958711585,1.0
+0403,0,31,PLR,shifted,inf,0.738
+0403,0,31,Wald,shifted,inf,1.0
+0403,0,36,PLR,equal,inf,0.8395
+0403,0,36,Wald,equal,inf,1.0
+0403,0,54,PLR,quarter-late | dense-pilot plan,10.0,0.93
+0403,0,54,Wald,quarter-late | dense-pilot plan,34.22213846242257,1.0
+0403,6,18,PLR,quarter-early,32.70415072708055,0.805
+0403,6,18,Wald,quarter-early,12.858093533310328,0.993
+0403,6,23,PLR,dense-pilot plan,29.82673154036587,0.838
+0403,6,23,Wald,dense-pilot plan,19.55225507654152,0.998
+0403,6,31,PLR,shifted,inf,0.821
+0403,6,31,Wald,shifted,inf,0.998
+0403,6,36,PLR,equal,inf,0.89
+0403,6,36,Wald,equal,inf,0.999
+0403,6,54,PLR,quarter-late,10.0,0.88
+0403,6,54,Wald,quarter-late,18.191717614783684,0.993
+0403,6,55,PLR,"history plan, tolerance-aware",10.0,0.876
+0403,6,55,Wald,"history plan, tolerance-aware",18.46060439430238,0.993
+0403,6,58,PLR,history plan,14.086708077393046,0.869
+0403,6,58,Wald,history plan,19.562273371022208,0.993
+0503,0,18,PLR,"quarter-early | dense-pilot plan | history plan, tolerance-aware",12.9479120360422,0.92
+0503,0,18,Wald,"quarter-early | dense-pilot plan | history plan, tolerance-aware",inf,1.0
+0503,0,21,PLR,history plan,21.76833358656714,0.906
+0503,0,21,Wald,history plan,inf,1.0
+0503,0,31,PLR,shifted,inf,0.869
+0503,0,31,Wald,shifted,inf,1.0
+0503,0,36,PLR,equal,inf,0.961
+0503,0,36,Wald,equal,inf,1.0
+0503,0,54,PLR,quarter-late,17.497966892137793,0.944
+0503,0,54,Wald,quarter-late,inf,1.0
+0503,6,18,PLR,quarter-early,inf,0.784
+0503,6,18,Wald,quarter-early,31.805295549277037,0.971
+0503,6,31,PLR,shifted,inf,0.751
+0503,6,31,Wald,shifted,inf,0.991
+0503,6,36,PLR,equal,inf,0.818
+0503,6,36,Wald,equal,inf,0.996
+0503,6,54,PLR,quarter-late,26.498162998877653,0.813
+0503,6,54,Wald,quarter-late,49.55173185733694,0.969
+0503,6,55,PLR,"dense-pilot plan | history plan, tolerance-aware",26.67351867654012,0.8045
+0503,6,55,Wald,"dense-pilot plan | history plan, tolerance-aware",49.33907087683945,0.969
+0503,6,58,PLR,history plan,28.647512649047563,0.7935
+0503,6,58,Wald,history plan,inf,0.969
+0603,0,18,PLR,"quarter-early | history plan, tolerance-aware",14.106223652785378,0.884
+0603,0,18,Wald,"quarter-early | history plan, tolerance-aware",inf,0.999
+0603,0,19,PLR,history plan,14.487642562232873,0.886
+0603,0,19,Wald,history plan,inf,0.999
+0603,0,31,PLR,shifted,inf,0.574
+0603,0,31,Wald,shifted,inf,0.999
+0603,0,36,PLR,equal,inf,0.74
+0603,0,36,Wald,equal,inf,0.999
+0603,0,53,PLR,dense-pilot plan,inf,0.376
+0603,0,53,Wald,dense-pilot plan,inf,0.999
+0603,0,54,PLR,quarter-late,inf,0.389
+0603,0,54,Wald,quarter-late,inf,0.999
+0603,6,18,PLR,quarter-early | dense-pilot plan,inf,0.815
+0603,6,18,Wald,quarter-early | dense-pilot plan,23.61754653323933,0.992
+0603,6,31,PLR,shifted,inf,0.776
+0603,6,31,Wald,shifted,inf,0.995
+0603,6,36,PLR,equal,inf,0.91
+0603,6,36,Wald,equal,inf,0.995
+0603,6,54,PLR,quarter-late,inf,0.876
+0603,6,54,Wald,quarter-late,37.694586379518185,0.987
+0603,6,56,PLR,"history plan, tolerance-aware",inf,0.865
+0603,6,56,Wald,"history plan, tolerance-aware",39.616134795896336,0.987
+0603,6,59,PLR,history plan,inf,0.832
+0603,6,59,Wald,history plan,inf,0.987
+0607,0,18,PLR,"quarter-early | history plan, tolerance-aware",41.334383432879,0.649
+0607,0,18,Wald,"quarter-early | history plan, tolerance-aware",inf,0.999
+0607,0,20,PLR,history plan,inf,0.666
+0607,0,20,Wald,history plan,inf,0.999
+0607,0,31,PLR,shifted,inf,0.609
+0607,0,31,Wald,shifted,inf,0.999
+0607,0,36,PLR,equal,inf,0.626
+0607,0,36,Wald,equal,inf,0.999
+0607,0,54,PLR,quarter-late,inf,0.574
+0607,0,54,Wald,quarter-late,inf,0.999
+0607,0,59,PLR,dense-pilot plan,inf,0.561
+0607,0,59,Wald,dense-pilot plan,inf,0.999
+0607,6,18,PLR,quarter-early,11.868159564582603,0.978
+0607,6,18,Wald,quarter-early,inf,1.0
+0607,6,31,PLR,shifted,inf,0.599
+0607,6,31,Wald,shifted,inf,0.999
+0607,6,36,PLR,equal,inf,0.953
+0607,6,36,Wald,equal,inf,0.9955
+0607,6,54,PLR,quarter-late,13.471515883549749,0.958
+0607,6,54,Wald,quarter-late,46.934053100028976,0.999
+0607,6,55,PLR,"history plan, tolerance-aware",12.994165413018155,0.961
+0607,6,55,Wald,"history plan, tolerance-aware",44.766333874384074,0.998
+0607,6,58,PLR,history plan,12.920517031594963,0.968
+0607,6,58,Wald,history plan,43.772033945704955,0.999
+0607,6,63,PLR,dense-pilot plan,14.559886944066925,0.966
+0607,6,63,Wald,dense-pilot plan,inf,0.999
+0608,0,18,PLR,"quarter-early | history plan, tolerance-aware",inf,0.564
+0608,0,18,Wald,"quarter-early | history plan, tolerance-aware",inf,1.0
+0608,0,20,PLR,history plan,inf,0.552
+0608,0,20,Wald,history plan,inf,1.0
+0608,0,31,PLR,shifted,inf,0.568
+0608,0,31,Wald,shifted,inf,0.998
+0608,0,36,PLR,equal,inf,0.726
+0608,0,36,Wald,equal,inf,0.998
+0608,0,54,PLR,quarter-late,inf,0.682
+0608,0,54,Wald,quarter-late,inf,1.0
+0608,0,55,PLR,dense-pilot plan,inf,0.669
+0608,0,55,Wald,dense-pilot plan,inf,1.0
+0608,6,18,PLR,quarter-early,inf,0.582
+0608,6,18,Wald,quarter-early,43.68199931122052,0.996
+0608,6,31,PLR,shifted,inf,0.293
+0608,6,31,Wald,shifted,inf,0.995
+0608,6,36,PLR,equal,inf,0.6055
+0608,6,36,Wald,equal,inf,0.9785
+0608,6,54,PLR,quarter-late,inf,0.4815
+0608,6,54,Wald,quarter-late,33.38313134524227,0.997
+0608,6,55,PLR,"history plan, tolerance-aware",inf,0.477
+0608,6,55,Wald,"history plan, tolerance-aware",33.742959693414626,0.997
+0608,6,57,PLR,dense-pilot plan,inf,0.4985
+0608,6,57,Wald,dense-pilot plan,37.522850898247746,0.997
+0608,6,58,PLR,history plan,inf,0.506
+0608,6,58,Wald,history plan,43.568686227577295,0.997
+0609,0,18,PLR,"quarter-early | history plan, tolerance-aware",inf,0.592
+0609,0,18,Wald,"quarter-early | history plan, tolerance-aware",inf,1.0
+0609,0,20,PLR,history plan,inf,0.583
+0609,0,20,Wald,history plan,inf,0.999
+0609,0,31,PLR,shifted,inf,0.654
+0609,0,31,Wald,shifted,inf,1.0
+0609,0,36,PLR,equal,inf,0.74
+0609,0,36,Wald,equal,inf,1.0
+0609,0,52,PLR,dense-pilot plan,inf,0.5845
+0609,0,52,Wald,dense-pilot plan,inf,1.0
+0609,0,54,PLR,quarter-late,inf,0.5925
+0609,0,54,Wald,quarter-late,inf,1.0
+0609,6,18,PLR,quarter-early,inf,0.688
+0609,6,18,Wald,quarter-early,inf,0.996
+0609,6,31,PLR,shifted,inf,0.623
+0609,6,31,Wald,shifted,inf,0.997
+0609,6,36,PLR,equal,inf,0.832
+0609,6,36,Wald,equal,inf,0.997
+0609,6,54,PLR,quarter-late,inf,0.609
+0609,6,54,Wald,quarter-late,40.40166336059836,0.994
+0609,6,55,PLR,"history plan, tolerance-aware",inf,0.599
+0609,6,55,Wald,"history plan, tolerance-aware",40.6290731696624,0.994
+0609,6,58,PLR,history plan,inf,0.5875
+0609,6,58,Wald,history plan,47.69583526853456,0.996
+0609,6,63,PLR,dense-pilot plan,inf,0.531
+0609,6,63,Wald,dense-pilot plan,inf,0.996
+0610,0,18,PLR,"quarter-early | history plan, tolerance-aware",39.18643867030946,0.792
+0610,0,18,Wald,"quarter-early | history plan, tolerance-aware",inf,1.0
+0610,0,23,PLR,history plan,inf,0.775
+0610,0,23,Wald,history plan,inf,1.0
+0610,0,31,PLR,shifted,inf,0.821
+0610,0,31,Wald,shifted,inf,1.0
+0610,0,36,PLR,equal,inf,0.929
+0610,0,36,Wald,equal,inf,1.0
+0610,0,54,PLR,quarter-late | dense-pilot plan,32.535717276904705,0.866
+0610,0,54,Wald,quarter-late | dense-pilot plan,inf,1.0
+0610,6,18,PLR,"quarter-early | history plan, tolerance-aware",inf,0.6975
+0610,6,18,Wald,"quarter-early | history plan, tolerance-aware",inf,0.992
+0610,6,19,PLR,dense-pilot plan,inf,0.7325
+0610,6,19,Wald,dense-pilot plan,inf,0.993
+0610,6,31,PLR,shifted,inf,0.699
+0610,6,31,Wald,shifted,inf,0.996
+0610,6,36,PLR,equal,inf,0.8625
+0610,6,36,Wald,equal,inf,0.9935
+0610,6,54,PLR,quarter-late,inf,0.6765
+0610,6,54,Wald,quarter-late,inf,0.983
+0610,6,58,PLR,history plan,inf,0.651
+0610,6,58,Wald,history plan,inf,0.987
+0611,0,18,PLR,"quarter-early | history plan, tolerance-aware",inf,0.3115
+0611,0,18,Wald,"quarter-early | history plan, tolerance-aware",inf,0.998
+0611,0,20,PLR,history plan,inf,0.319
+0611,0,20,Wald,history plan,inf,0.997
+0611,0,31,PLR,shifted,inf,0.222
+0611,0,31,Wald,shifted,inf,0.996
+0611,0,36,PLR,equal,inf,0.2945
+0611,0,36,Wald,equal,inf,0.996
+0611,0,54,PLR,quarter-late,inf,0.355
+0611,0,54,Wald,quarter-late,inf,0.997
+0611,0,56,PLR,dense-pilot plan,inf,0.3265
+0611,0,56,Wald,dense-pilot plan,inf,0.997
+0611,6,18,PLR,quarter-early,10.0,0.979
+0611,6,18,Wald,quarter-early,inf,1.0
+0611,6,31,PLR,shifted,inf,0.366
+0611,6,31,Wald,shifted,inf,0.998
+0611,6,36,PLR,equal,inf,0.7435
+0611,6,36,Wald,equal,inf,0.9885
+0611,6,54,PLR,quarter-late,10.546149794009644,0.948
+0611,6,54,Wald,quarter-late,26.89199083548763,0.999
+0611,6,55,PLR,"dense-pilot plan | history plan, tolerance-aware",10.581258067893689,0.944
+0611,6,55,Wald,"dense-pilot plan | history plan, tolerance-aware",26.23020239057424,0.999
+0611,6,58,PLR,history plan,10.070764879393575,0.947
+0611,6,58,Wald,history plan,24.901830751736647,0.999

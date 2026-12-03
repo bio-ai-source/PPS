@@ -1,0 +1,30 @@
+\paragraph{Divergence retention below the overlap threshold.}
+Let \(A,B>0\) denote the total angular information accumulated at two distinct circular offsets separated by axial distance \(d\in(0,\pi/2]\). When all informative visits lie at these two offsets, write \(s=[d-4\eta]_+\). The tolerance-reduced divergence satisfies
+\begin{equation}
+ 2D_\eta(h)=F(A,B,s),\qquad
+ F(A,B,s)=\frac{2AB\sin^2 s}{A+B+\sqrt{(A+B)^2-4AB\sin^2s}}.
+ \label{eq:robust-two-groups}
+\end{equation}
+Indeed, if \(u,v\ge 0\) denote the residual axial distances at the two offsets after clipping by \(2\eta\) at a given relative phase, the triangle inequality gives \(u+v\ge s\), so \(A\sin^2 u+B\sin^2 v\ge \min_{0\le u\le s}\{A\sin^2 u+B\sin^2(s-u)\}\). Every split with \(s>0\) is realized by placing the phase centre along the shorter arc at distance \(2\eta+u\) from the first offset (and at the midpoint when \(s=0\)); minimizing in \(u\) via double-angle cosines yields equation~\eqref{eq:robust-two-groups}.
+
+Regardless of how angular information is split between \(A\) and \(B\), the retained divergence fraction obeys
+\begin{equation}
+ \frac{\sin^2(s/2)}{\sin^2(d/2)}
+ \ \le\ \frac{D_\eta(h)}{D_0(h)}
+ \ \le\ \frac{\sin^2s}{\sin^2d}.
+ \label{eq:robust-fraction}
+\end{equation}
+Setting \(m=4AB/(A+B)^2\in(0,1]\), rationalization expresses \(D_\eta/D_0\) as \((\sin^2s/\sin^2d)(1+\sqrt{1-m\sin^2d})/(1+\sqrt{1-m\sin^2s})\), which decreases monotonically in \(m\) because \(\partial_m\log(1+\sqrt{1-mx})=-((1-mx)^{-1/2}-1)/(2m)\le 0\); evaluating the endpoints \(m=1\) and \(m\downarrow 0\) yields equation~\eqref{eq:robust-fraction}. For the 25-min shifted three-visit schedule at \(h=60\degrees\,\mathrm{h}^{-1}\), \(d=25\degrees\); at \(\eta=5\degrees\), \(D_\eta/D_0\) falls between 4.06\% and 4.25\% (0.0406--0.0425), meaning that 23.5--24.6-fold more cells per visit are needed to recover the zero-tolerance divergence.
+
+\paragraph{Quadratic scaling near the overlap threshold.}
+For an arbitrary finite set of informative offsets with \(\Lambda(h)>0\), let \(\mathcal A\) denote the set of shortest covering arcs and set \(\eta_*=\Lambda(h)/4\). For each arc \(a\in\mathcal A\), let \(A_a,B_a\) denote the summed angular information at its two endpoints. For \(\eta<\eta_*\) sufficiently close to \(\eta_*\),
+\begin{equation}
+\begin{aligned}
+ 2D_\eta(h)
+ &=\min_{a\in\mathcal A}F\bigl(A_a,B_a,4(\eta_*-\eta)\bigr) \\
+ &=16(\eta_*-\eta)^2\min_{a\in\mathcal A}\frac{A_aB_a}{A_a+B_a}
+     +O\bigl((\eta_*-\eta)^4\bigr).
+\end{aligned}
+\label{eq:robust-contact}
+\end{equation}
+At \(\eta=\eta_*\), the minimizing phase centres coincide with the midpoints of arcs \(a\in\mathcal A\), and for \(\eta\) close to \(\eta_*\) all strictly interior offsets lie within \(2\eta\) of the midpoint, contributing zero residual. Perturbing the phase by \(x\) around an arc midpoint leaves endpoint residuals \([2(\eta_*-\eta)+x]_+\) and \([2(\eta_*-\eta)-x]_+\) summing to \(4(\eta_*-\eta)\) on \(|x|\le 2(\eta_*-\eta)\), where equation~\eqref{eq:robust-two-groups} and \(F(A,B,s)=ABs^2/(A+B)+O(s^4)\) yield equation~\eqref{eq:robust-contact}. Adding cells strictly inside the covering arc therefore leaves the leading quadratic coefficient unchanged whenever the shortest arc is unique. Combining the affinity bound \(\TV\le\sqrt{1-\exp[-D_\eta(h)/2]}\) with equation~\eqref{eq:robust-contact} shows that sustaining any fixed exclusion target \(p>\alpha\) across the tolerance neighbourhood requires total cell budget scaling as \((\eta_*-\eta)^{-2}\) as \(\eta\uparrow\eta_*\).

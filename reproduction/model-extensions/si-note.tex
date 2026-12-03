@@ -1,0 +1,252 @@
+\subsection{A rotating population mean}
+\label{sec:rotating-mean}
+In synchronized or rhythmic cohorts, the population mean vector can rotate alongside the covariance axis. Consider independent cells at visit $k$ ($k=1,\dots,K$) distributed as
+\begin{equation}
+ Y\sim\gauss(m_k,S_k),\qquad m_k=c+\mu_k\,u(\psi+\omega t_k),\qquad S_k=a_kI+r_kQ_{\phi+\omega t_k},
+ \label{eq:rotating-mean-model}
+\end{equation}
+where $u(x)=(\cos x,\sin x)^\top$, $c\in\R^2$ is the centre of rotation, $\mu_k\ge0$ is the radial distance of the mean from $c$, $0\le r_k<a_k$, and both initial mean angle $\psi\in[0,2\pi)$ and initial axis angle $\phi\in[0,\pi)$ are unknown. For the planar Ornstein--Uhlenbeck process initialized with displaced mean $m_0$, $c=0$, $\mu_k=|m_0|e^{-\lambda t_k}$ and $\psi=\arg m_0$, whereas covariance anisotropy decays twice as fast ($r_k=\epsilon e^{-2\lambda t_k}$). A directed mean vector has period $2\pi$, whereas an undirected covariance axis has period $\pi$.
+
+For non-negative visit weights $w_k$ ($w_+=\sum_{k=1}^K w_k$), define the directional separation functional
+\begin{equation}
+ \Psi_{\mathrm{dir}}(h;w)=\min_{b\in[0,2\pi)}\sum_{k=1}^K w_k\sin^2\frac{b+ht_k}{2}
+ =\frac{w_+-\left|\sum_{k=1}^K w_ke^{\ii ht_k}\right|}{2}
+ =\frac{2\sum_{1\le k<\ell\le K}w_kw_\ell\sin^2(hg_{k\ell}/2)}{w_++\left|\sum_{k=1}^K w_ke^{\ii ht_k}\right|},
+ \label{eq:psi-dir}
+\end{equation}
+with value zero for $w_+=0$. This is the directional counterpart of Theorem~1. Write $\Psi_{\mathrm{ax}}(h)$ for the axial separation of Theorem~1 with $q_k=4n_kr_k^2/(a_k^2-r_k^2)$ and $g_{k\ell}=t_k-t_\ell$. Define isotropic mean weights $p_k=4n_k\mu_k^2/a_k$ together with anisotropic bounds $p^{\mathrm{lo}}_k=4n_k\mu_k^2/(a_k+r_k)$ and $p^{\mathrm{hi}}_k=4n_k\mu_k^2/(a_k-r_k)$.
+
+\begin{proposition}[Separation with a rotating mean]
+\label{prop:mean-separation}
+Hold $c$, $\mu_k$, $a_k$ and $r_k$ fixed across two candidate rates separated by $h$. Let $\Psi_{\mathrm{ind}}(h)$ denote twice the minimum KL divergence over both relative phases when $\psi$ and $\phi$ vary independently, and $\Psi_{\mathrm{tie}}(h)$ the corresponding minimum when $\psi-\phi$ is known.
+\begin{enumerate}
+\item[(i)] $\Psi_{\mathrm{ax}}(h)+\Psi_{\mathrm{dir}}(h;p^{\mathrm{lo}})\le\Psi_{\mathrm{ind}}(h)\le\Psi_{\mathrm{ax}}(h)+\Psi_{\mathrm{dir}}(h;p^{\mathrm{hi}})$, with equality to $\Psi_{\mathrm{ax}}(h)+\Psi_{\mathrm{dir}}(h;p)$ when all $r_k=0$.
+\item[(ii)] $\min_b\sum_k[q_k\sin^2(b+ht_k)+p^{\mathrm{lo}}_k\sin^2\{(b+ht_k)/2\}]\le\Psi_{\mathrm{tie}}(h)\le\min_b\sum_k[q_k\sin^2(b+ht_k)+p^{\mathrm{hi}}_k\sin^2\{(b+ht_k)/2\}]$, and $\Psi_{\mathrm{tie}}(h)\ge\Psi_{\mathrm{ind}}(h)$.
+\item[(iii)] $\Psi_{\mathrm{ind}}(h)=0$ if and only if $hg_{k\ell}\in\pi\Zz$ whenever $q_kq_\ell>0$ and $hg_{k\ell}\in2\pi\Zz$ whenever $\mu_k\mu_\ell>0$. A half-turn alias of the axis is resolved whenever one pair of visits with nonzero means has $hg_{k\ell}\notin2\pi\Zz$.
+\item[(iv)] The directional functional for isotropic mean weights satisfies $\Psi_{\mathrm{dir}}(h;p)=h^2\sum_k(p_k/4)(t_k-\bar t_p)^2+O(h^4)$. For tied initial phases let $\delta=\psi-\phi$ and define the mean angular information $g_k=n_k\mu_k^2\{\sin^2\delta/(a_k+r_k)+\cos^2\delta/(a_k-r_k)\}$. With $w_k=q_k+g_k$ and $g_+=\sum_k g_k$, the exact profiled Fisher information is
+\begin{equation}
+ I_{\mathrm{tie}}=\sum_k w_k(t_k-\bar t_w)^2=I_e+\sum_k g_k(t_k-\bar t_g)^2+\frac{q_+g_+}{q_++g_+}(\bar t_q-\bar t_g)^2 .
+ \label{eq:info-tie}
+\end{equation}
+Here $\bar t_s=\sum_k s_kt_k/\sum_k s_k$ for weights $s$ of positive total weight. Terms involving an absent channel have value zero.
+\item[(v)] Theorem~2 holds with $\Psi(h)$ replaced by $\Psi_{\mathrm{ax}}(h)+\Psi_{\mathrm{dir}}(h;p^{\mathrm{hi}})$ under independent phases, and by the upper bound in (ii) when $\psi-\phi$ is known.
+\end{enumerate}
+\end{proposition}
+
+\paragraph{Proof.} Gaussian KL divergence decomposes into covariance and mean terms:
+\begin{equation}
+ \KL\bigl\{\gauss(m,S)\Vert\gauss(m',S')\bigr\}=\frac{1}{2}\bigl\{\tr(S'^{-1}S)-2+\log(\det S'/\det S)\bigr\}+\frac{1}{2}(m'-m)^\top S'^{-1}(m'-m).
+ \label{eq:gauss-kl-decomp}
+\end{equation}
+Across $n_k$ cells, the covariance term equals $(q_k/2)\sin^2\delta^{\mathrm{ax}}_k$ as in Theorem~1. For mean directions differing by $\delta_k$ with midpoint $\bar\alpha_k$, $m'-m=2\mu_k\sin(\delta_k/2)\,u(\bar\alpha_k+\pi/2)$, so $S'^{-1}=(a_kI-r_kQ_{\theta'_k})/(a_k^2-r_k^2)$ gives
+\begin{equation}
+ (m'-m)^\top S'^{-1}(m'-m)=4\mu_k^2\sin^2\frac{\delta_k}{2}\;\frac{a_k+r_k\cos(2\bar\alpha_k-2\theta'_k)}{a_k^2-r_k^2}
+ \in\left[\frac{4\mu_k^2\sin^2(\delta_k/2)}{a_k+r_k},\frac{4\mu_k^2\sin^2(\delta_k/2)}{a_k-r_k}\right].
+ \label{eq:mean-quad-sandwich}
+\end{equation}
+Multiplying by $n_k$ bounds twice the mean divergence between $p^{\mathrm{lo}}_k\sin^2(\delta_k/2)$ and $p^{\mathrm{hi}}_k\sin^2(\delta_k/2)$. Minimizing over independent relative phases $b_{\mathrm{ax}},b_{\mathrm{dir}}$ proves (i), and restricting to a common phase shift proves (ii). Equation~\eqref{eq:psi-dir} and (iii) follow from the cosine identity. In (iv), the Gaussian mean contributes $n_k(\partial_\psi m_k)^\top S_k^{-1}(\partial_\psi m_k)=g_k$ to angular information, and the covariance contributes $q_k$. Profiling the common phase by a Schur complement gives equation~\eqref{eq:info-tie}. For (v), the Gaussian Bhattacharyya distance uses $\bar S=(S+S')/2$ whose eigenvalues are at least $a_k-r_k$, bounding the mean affinity contribution by $p^{\mathrm{hi}}_k\sin^2(\delta_k/2)/8$ and the covariance contribution by $q_k\sin^2\delta^{\mathrm{ax}}_k/8$, after which Theorem~2 applies directly (verified numerically across 1,216 random designs in \path{model-extensions/mean_theory.py}). $\square$
+
+In the four-visit equal-spacing benchmark, the axis aliases at $h=3\pi$, whereas a rotating mean first aliases at $h=6\pi$ outside $\Omega=[-2\pi,2\pi]$ (contributing 118\,nats at $h=3\pi$ when $|m_0|=0.227$ matches local axial information at $n=1{,}600$).
+
+\subsection{Identifiability under an unknown centre of rotation}
+\label{sec:unknown-centre}
+Unlike the centred covariance axis, directional mean inference requires a centre of rotation $c$, which on curved reporter loops is a modelling choice.
+
+\begin{proposition}[Mean-based identifiability with an unknown centre]
+\label{prop:unknown-centre}
+Consider noiseless visit means $m_k=c+\mu_k u(\psi+\omega t_k)$ at $K$ distinct times with $c\in\R^2$ unknown.
+\begin{enumerate}
+\item[(i)] For $K=2$, any $m_1\neq m_2$ and any $\delta\in(0,2\pi)$, placing $c$ on the perpendicular bisector of $m_1m_2$ subtends directed angle $\delta$ with equal radii $|m_1-c|=|m_2-c|$, rendering every rate with $\omega g_{12}\notin2\pi\Zz$ observationally compatible.
+\item[(ii)] For $K\ge 3$ with a common unknown radius $\mu>0$, three distinct non-collinear points uniquely determine the circumcentre $c$ and radius $\mu$, identifying $\omega$ up to full-turn aliases $\{h:hg_{k\ell}\in2\pi\Zz\;\forall k,\ell\}$.
+\item[(iii)] For unconstrained radii at three visits, a compatible solution with positive radii and nonsingular Jacobian in $(c,\psi,\mu_1,\mu_2,\mu_3)$ extends to an open interval of compatible rates. With at least four visits, the rate set on a compact interval is finite if the determinant below is not identically zero for some choice of four visits.
+\end{enumerate}
+\end{proposition}
+
+\paragraph{Proof.} Statement (i) follows from the inscribed-angle construction $c=(m_1+m_2)/2+\nu(|m_2-m_1|/2)\cot(\delta/2)$ along unit normal $\nu\perp(m_2-m_1)$; (ii) follows from uniqueness of the circumcircle. For (iii), the three-visit result follows from the implicit function theorem. For four selected visits, set $v_k=(-\sin(ut_k),\cos(ut_k))^\top$, $J=R_{\pi/2}$. Form the matrix $A(u)$ with rows $(v_k^\top,-v_k^\top m_k,v_k^\top Jm_k)$. At any compatible rate, $A(u)$ annihilates the nonzero vector $((R_{-\psi}c)^\top,\cos\psi,\sin\psi)^\top$. The determinant is real analytic and has finitely many zeros on a compact interval unless identically zero. $\square$
+
+\subsection{Batch offsets, isotropic scaling and channel-gain drift}
+\label{sec:batch-invariance}
+Because destructive snapshots process each collection independently, sample-level shifts and scaling can vary across visits.
+
+\begin{proposition}[Invariances of the covariance axis]
+\label{prop:batch-invariance}
+Suppose observations at visit $k$ undergo affine distortion $Y\mapsto s_kY+\beta_k$ with unknown scale $s_k>0$ and batch shift $\beta_k\in\R^2$.
+\begin{enumerate}
+\item[(i)] The sample-centred covariance scales to $s_k^2S_k$, leaving its axis angle, anisotropy $\rho_k=r_k/a_k$, Fisher weight $q_k$, correlation pivot, variance-order gate and trace-normalized APLS estimator strictly invariant.
+\item[(ii)] Under unrestricted $\beta_k\in\R^2$, collection means carry zero Fisher information about $\omega$.
+\item[(iii)] Differential channel gains $D_k=g\,\operatorname{diag}(e^{\varepsilon/2},e^{-\varepsilon/2})$ perturb the traceless second moment to $a_k\sinh\varepsilon+r_k\{\cosh\varepsilon\cos2\theta_k+\ii\sin2\theta_k\}$, shifting the covariance axis by at most
+\begin{equation}
+ \Delta\theta_{\max}=\frac{1}{2}\arcsin\frac{a_k|\sinh\varepsilon|+r_k(\cosh\varepsilon-1)}{r_k}\ \approx\ \frac{a_k|\varepsilon|}{2r_k}
+ \label{eq:gain-drift-bound}
+\end{equation}
+whenever the numerator is below $r_k$.
+\end{enumerate}
+\end{proposition}
+
+\paragraph{Proof.} Internal centring eliminates $\beta_k$ and scale ratios cancel $s_k^2$, proving (i), while free $\beta_k$ saturate the mean equations for every rate, proving (ii). Writing the complex traceless part of $D_kS_kD_k/g^2$ yields a real perturbation of magnitude at most $a_k|\sinh\varepsilon|+r_k(\cosh\varepsilon-1)$ added to $r_ke^{2\ii\theta_k}$, bounding the doubled-angle perturbation via the arcsine in equation~\eqref{eq:gain-drift-bound}. $\square$
+
+At RPE1 anisotropy ($r/a=0.50$), a 10\% inter-channel gain imbalance ($\varepsilon=\ln 1.10\approx 0.095$) shifts the axis by at most $5.48\degrees$ ($5.75\degrees$ at $\varepsilon=0.10$), whereas at weak anisotropy ($r/a=0.18$) it shifts the axis by up to $16.8\degrees$ (Supplementary Table~\ref{tab:gain}). Shared cross-visit intensity standards or pilot-declared tolerances safeguard against differential gain drift.
+
+\begin{table}[H]
+\centering
+\caption{Maximum covariance-axis perturbation caused by differential inter-channel gain $e^{\varepsilon}$ at a single visit across all orientations (degrees). Isotropic scaling of both channels leaves the axis invariant.}
+\label{tab:gain}
+\begin{tabular}{lrrrr}
+\toprule
+$r/a$ & $\varepsilon=0.02$ (2.0\%) & $\varepsilon=0.05$ (5.1\%) & $\varepsilon=0.10$ (10.5\%) & $\varepsilon=0.20$ (22.1\%)\\
+\midrule
+0.18 & 3.19 & 8.06 & 16.81 & 90.00\\
+0.30 & 1.91 & 4.79 & 9.70 & 20.58\\
+0.50 & 1.15 & 2.87 & 5.75 & 11.64\\
+0.70 & 0.82 & 2.05 & 4.10 & 8.21\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Simulations and RPE1 replays with rotating means and batch effects}
+\label{sec:mean-simulation}
+We evaluated mean-only, axis-only and joint profile-likelihood estimators on the four-visit benchmark ($\Omega=[-2\pi,2\pi]$, $\epsilon=0.18$, $\lambda=0.9$, $n=1{,}600$, 5,000 experiments per condition, seed \texttt{914061}) with initial mean norm $|m_0|=0.227$ matching axial local information under targeted PPS (additional runs for $n=400$ and $|m_0|=0.718$ appear in \path{model-extensions/results/mean-simulation-performance.csv}). Without batch offsets, combining mean and covariance eliminated equal-spacing aliasing completely (0.00\% large errors versus 25.90\% for axis alone), whereas per-visit additive offsets of $0.5|m_0|$ inflated large errors to 28.10--49.48\% for mean estimators and 11.06--18.06\% for joint estimators while leaving covariance-axis inference strictly unchanged at 0.32\% under targeted PPS (Supplementary Table~\ref{tab:mean-sim-matched-1600}).
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Four-visit benchmark with a rotating mean ($|m_0|=0.227$, $n=1{,}600$ cells per visit, 5,000 matched-draw experiments per cell). Entries report rate errors $\ge\pi/2$ (\%) with MSE in parentheses.}
+\label{tab:mean-sim-matched-1600}
+\begin{tabular}{lrrrrr}
+\toprule
+Estimator & Clean & Offsets $0.25|m_0|$ & Offsets $0.50|m_0|$ & Offsets $|m_0|$ & Centre off by $|m_0|$\\
+\midrule
+\multicolumn{6}{l}{\emph{Equal spacing $(0,\tfrac13,\tfrac23,1)$}}\\
+\quad Covariance axis only & 25.90 (22.9) & 25.90 (22.9) & 25.90 (22.9) & 25.90 (22.9) & 25.90 (22.9)\\
+\quad Mean, given centre & 0.00 (0.057) & 2.36 (0.588) & 28.10 (8.77) & 59.26 (22.0) & 68.84 (12.6)\\
+\quad Mean, centre estimated & 2.68 (0.271) & 15.90 (2.22) & 45.08 (12.6) & 68.56 (29.1) & 2.68 (0.271)\\
+\quad Joint, given centre & 0.00 (0.031) & 0.12 (0.174) & 13.42 (6.77) & 48.36 (21.3) & 55.82 (11.4)\\
+\quad Joint, centre estimated & 0.00 (0.043) & 0.68 (0.399) & 17.66 (8.96) & 53.86 (27.6) & 0.00 (0.043)\\
+\addlinespace
+\multicolumn{6}{l}{\emph{Targeted PPS $(0,\tfrac13,\tfrac12,1)$}}\\
+\quad Covariance axis only & 0.32 (0.306) & 0.32 (0.306) & 0.32 (0.306) & 0.32 (0.306) & 0.32 (0.306)\\
+\quad Mean, given centre & 0.00 (0.065) & 3.14 (0.910) & 29.60 (9.08) & 59.52 (21.8) & 68.72 (12.9)\\
+\quad Mean, centre estimated & 2.40 (0.249) & 15.22 (2.87) & 44.70 (14.3) & 68.42 (28.8) & 2.40 (0.249)\\
+\quad Joint, given centre & 0.00 (0.034) & 0.10 (0.215) & 11.06 (5.65) & 44.80 (20.0) & 52.40 (13.1)\\
+\quad Joint, centre estimated & 0.00 (0.044) & 0.58 (0.475) & 15.22 (8.37) & 49.98 (25.8) & 0.00 (0.044)\\
+\addlinespace
+\multicolumn{6}{l}{\emph{Unweighted window, earlier $(0,\tfrac16,\tfrac23,1)$}}\\
+\quad Covariance axis only & 0.34 (0.112) & 0.34 (0.112) & 0.34 (0.112) & 0.34 (0.112) & 0.34 (0.112)\\
+\quad Mean, given centre & 0.00 (0.057) & 4.28 (1.59) & 32.56 (11.6) & 61.02 (22.8) & 69.08 (13.1)\\
+\quad Mean, centre estimated & 3.40 (0.358) & 20.10 (3.42) & 49.48 (15.5) & 70.00 (29.5) & 3.40 (0.358)\\
+\quad Joint, given centre & 0.00 (0.034) & 0.50 (0.193) & 13.16 (3.03) & 45.60 (13.8) & 55.86 (9.06)\\
+\quad Joint, centre estimated & 0.02 (0.054) & 1.60 (0.327) & 18.06 (3.94) & 49.78 (16.9) & 0.02 (0.054)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\label{sec:rpe1-mean}
+We confirmed these properties empirically on the 358 untreated RPE1 control trajectories over the 6\,h window starting 30\,min post-mitosis (5,000 without-replacement destructive replays of 300 distinct cells, 100 per visit, seed \texttt{2026113001}; rotation centre fixed to the loop centroid of the independent 5,188-track training cohort). Adding synthetic per-visit offsets of standard deviation 0.02--0.20 normalized label units left all centred covariance matrices and confidence-set decisions identical to machine precision while degrading mean-direction median error from $0.46\degrees\,\mathrm{h}^{-1}$ to $4.16\degrees\,\mathrm{h}^{-1}$ and inducing gross errors $\ge 30\degrees\,\mathrm{h}^{-1}$ (Supplementary Table~\ref{tab:rpe1-mean}). Moreover, the dense mean-direction rate varied between $-10.70$ and $-12.21\degrees\,\mathrm{h}^{-1}$ across plausible rotation-centre definitions and differed systematically from the centre-free covariance-axis rate ($-18.11\degrees\,\mathrm{h}^{-1}$; Supplementary Table~\ref{tab:rpe1-centre}). Supplementary Fig.~\ref{fig:rotating-mean}a--f summarizes the theoretical alias removal (Supplementary Fig.~\ref{fig:rotating-mean}a), four-visit batch sensitivity (Supplementary Fig.~\ref{fig:rotating-mean}b,c), RPE1 dense trajectories and offset sensitivity (Supplementary Fig.~\ref{fig:rotating-mean}d,e), and inter-channel gain bounds (Supplementary Fig.~\ref{fig:rotating-mean}f).
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Destructive replays of the untreated RPE1 control cohort under synthetic per-visit batch offsets (window from frame~6; 5,000 replays; 100 distinct cells per visit). Covariance axis reports APLS median absolute error relative to the dense axial slope ($-18.11\degrees\,\mathrm{h}^{-1}$), gross errors ($\ge 30\degrees\,\mathrm{h}^{-1}$) and count retaining truth while excluding $+60\degrees\,\mathrm{h}^{-1}$. Mean direction is evaluated relative to its dense slope ($-11.05\degrees\,\mathrm{h}^{-1}$).}
+\label{tab:rpe1-mean}
+\begin{tabular}{llrrrrrr}
+\toprule
+& & \multicolumn{3}{c}{Covariance axis} & \multicolumn{3}{c}{Mean direction}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Schedule & Offset s.d. & Median $|$error$|$ & Gross & Keep, excl.\ $+60$ & Median $|$error$|$ & RMSE & Gross\\
+\midrule
+Equal & 0.00 & 58.19 & 3,879 & 0 & 0.51 & 0.72 & 0\\
+Equal & 0.02 & 58.19 & 3,829 & 0 & 0.64 & 0.93 & 0\\
+Equal & 0.05 & 58.19 & 3,820 & 0 & 1.08 & 1.62 & 0\\
+Equal & 0.10 & 58.19 & 3,797 & 0 & 1.99 & 3.01 & 0\\
+Equal & 0.20 & 58.19 & 3,845 & 0 & 4.08 & 9.99 & 70\\
+\addlinespace
+Shifted & 0.00 & 1.81 & 622 & 2,761 & 0.46 & 0.66 & 0\\
+Shifted & 0.02 & 1.81 & 622 & 2,761 & 0.61 & 0.88 & 0\\
+Shifted & 0.05 & 1.81 & 622 & 2,761 & 1.06 & 1.60 & 0\\
+Shifted & 0.10 & 1.81 & 622 & 2,761 & 2.00 & 3.02 & 0\\
+Shifted & 0.20 & 1.81 & 622 & 2,761 & 4.16 & 16.94 & 192\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\small
+\caption{Sensitivity of the dense RPE1 mean-direction rate to the chosen centre of rotation. The covariance-axis rate is invariant to the centre.}
+\label{tab:rpe1-centre}
+\begin{tabular}{lrrr}
+\toprule
+Rotation centre & $x$ & $y$ & Rate ($\degrees\,\mathrm{h}^{-1}$)\\
+\midrule
+Training-loop centroid (primary) & 0.583 & 0.555 & $-11.05$\\
+Training-loop circle fit & 0.529 & 0.432 & $-10.70$\\
+Control-loop centroid & 0.576 & 0.556 & $-11.21$\\
+Unit-box midpoint $(0.5, 0.5)$ & 0.500 & 0.500 & $-12.21$\\
+\addlinespace
+Covariance axis (centre-invariant) & -- & -- & $-18.11$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{model-extensions/fig-rotating-mean.pdf}
+\caption{Rotating population means, batch offsets and channel-gain drift. \textbf{a}, Closest-law KL divergence under four equispaced visits ($n=1{,}600$, matched local information): the axis aliases at $h=3\pi$ whereas the mean direction and joint lower bound (Proposition~\ref{prop:mean-separation}) remain positive. \textbf{b},\,\textbf{c}, Rate errors $\ge\pi/2$ (\textbf{b}) and MSE (\textbf{c}) under targeted PPS across five estimators and five perturbation scenarios (Supplementary Table~\ref{tab:mean-sim-matched-1600}); dashed line in \textbf{b} marks equal-spacing axis-only errors. \textbf{d}, Dense covariance-axis and mean-direction trajectories in the RPE1 control cohort with linear fits. \textbf{e}, Median rate error across destructive replays ($n=100$ per visit) versus synthetic per-visit offset standard deviation; grey band spans dense mean rates across four centre definitions. \textbf{f}, Worst-case axis shift caused by differential inter-channel gain at one visit (Proposition~\ref{prop:batch-invariance}).}
+\label{fig:rotating-mean}
+\end{figure}
+
+\subsection{Planes learned from high-dimensional profiles}
+\label{sec:highdim}
+To evaluate rate inference without pre-engineered two-channel reporters, we simulated $p$-dimensional observations $Y=Ux+Vf+e$ ($p\in\{20,50,200\}$), embedding planar dynamics $x$ via a random $p\times 2$ orthonormal basis $U$, three optional static nuisance factors $f$ of variance 2 along $V\perp U$, and isotropic noise $e\sim\gauss(0,0.25I_p)$ under both decaying anisotropy ($\epsilon=0.18$, $\lambda=0.9$; four-visit benchmark) and persistent RPE1-like anisotropy ($r_k/a_k=0.50$). Planes were estimated without timestamps from per-visit centred covariances $\widehat S_k$ via: (i) pooled PCA on $\bar S$, (ii) dynamic eigenvectors of $\sum_k(\widehat S_k-\bar S)^2$, (iii) cross-fitted dynamic eigenvectors $\sum_k(\widehat S_k^{(1)}-\bar S^{(1)})(\widehat S_k^{(2)}-\bar S^{(2)})$ across half-visits, and (iv) sample-split dynamic eigenvectors learned on half the cells per visit with inference on the held-out half, oriented by the two features with largest $U$-loadings (1,000 experiments per setting, seed \texttt{551207}; Supplementary Table~\ref{tab:highdim}).
+
+When the progression plane carried leading variance, unsupervised PCA matched the oracle plane across $p=20$--$200$ (1.6--1.8\% large errors under targeted PPS versus 24.8--27.3\% under equal spacing, with 99.4--100.0\% confidence-set coverage), preserving schedule rankings and MSE within minimal overhead (Supplementary Fig.~\ref{fig:highdim}a,b). Conversely, higher-variance static nuisance factors captured the unguided PCA plane, while selecting dynamic directions on the inference cells induced selection bias and under-coverage that sample splitting resolved in the high-anisotropy regime (90.6--94.0\% coverage; Supplementary Fig.~\ref{fig:highdim}c--e), and PCA remained accurate down to 50 cells per visit in the absence of dominant static nuisance (Supplementary Fig.~\ref{fig:highdim}f).
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.2pt}
+\caption{Rate inference on planes learned from high-dimensional cells (1,000 experiments per row; targeted PPS schedule unless noted). Entries report rate errors $\ge\pi/2$ (\%) / nominal 95\% projection-set coverage (\%). Equal gives equal-spacing large errors on the PCA plane; Angle gives the median largest principal angle ($\degrees$) to the true plane.}
+\label{tab:highdim}
+\begin{tabular}{llrrccccccrr}
+\toprule
+Setting & Nuis. & $p$ & Equal & Oracle & PCA & Dynamic & Cross-fit & Split sample & Oracle, half & \multicolumn{2}{c}{Angle}\\
+\cmidrule(lr){11-12}
+& & & &  &  &  &  &  &  & PCA & Split\\
+\midrule
+4-visit, 1,600 & no & 20 & 25.2 & 1.7/99.5 & 1.8/99.4 & 4.3/96.3 & 18.8/68.2 & 48.0/52.4 & 9.8/99.7 & 1.9 & 38.2\\
+4-visit, 1,600 & no & 50 & 24.8 & 1.6/99.8 & 1.6/99.7 & 4.6/90.7 & 28.1/43.4 & 53.9/45.4 & 10.3/99.9 & 3.0 & 46.3\\
+4-visit, 1,600 & no & 200 & 27.3 & 1.8/99.9 & 1.7/99.8 & 5.3/76.3 & 26.5/19.6 & 60.7/46.5 & 12.0/99.8 & 5.9 & 57.0\\
+\addlinespace
+4-visit, 400 & no & 20 & 36.6 & 24.7/99.9 & 24.8/99.9 & 29.3/95.8 & 59.0/35.6 & 67.9/48.0 & 43.7/100.0 & 3.8 & 58.6\\
+4-visit, 400 & no & 50 & 37.8 & 25.0/100.0 & 24.8/100.0 & 30.5/92.5 & 55.8/25.0 & 72.5/51.0 & 40.2/99.9 & 6.0 & 61.5\\
+4-visit, 400 & no & 200 & 38.8 & 26.5/99.9 & 27.4/99.9 & 31.7/76.7 & 58.4/9.1 & 72.2/58.8 & 42.5/100.0 & 11.8 & 68.7\\
+\addlinespace
+RPE1-like, 200 & no & 20 & 24.1 & 0.0/99.9 & 0.0/99.9 & 0.0/97.9 & 0.9/96.9 & 1.2/98.2 & 0.2/100.0 & 5.8 & 23.0\\
+RPE1-like, 200 & no & 50 & 27.1 & 0.0/99.8 & 0.0/99.9 & 0.0/94.5 & 1.7/88.0 & 1.7/96.7 & 0.1/99.5 & 9.3 & 34.1\\
+RPE1-like, 200 & no & 200 & 23.9 & 0.0/99.8 & 0.0/99.9 & 0.4/80.7 & 6.7/54.1 & 7.2/92.5 & 0.0/100.0 & 18.3 & 51.0\\
+\addlinespace
+RPE1-like, 50 & no & 20 & 26.3 & 0.7/100.0 & 1.0/99.9 & 1.9/98.5 & 10.7/89.7 & 34.1/95.9 & 8.7/99.9 & 11.9 & 51.8\\
+RPE1-like, 50 & no & 50 & 27.8 & 1.6/99.9 & 2.0/99.9 & 4.2/89.7 & 15.9/69.4 & 43.9/95.7 & 9.5/99.6 & 19.0 & 60.8\\
+RPE1-like, 50 & no & 200 & 25.7 & 1.2/100.0 & 3.8/99.9 & 11.2/64.0 & 42.6/17.0 & 63.7/98.9 & 9.1/99.9 & 35.5 & 77.8\\
+\addlinespace
+4-visit, 1,600 & yes & 20 & 77.3 & 1.8/99.3 & 77.4/100.0 & 70.7/22.2 & 62.5/24.3 & 73.7/31.7 & 9.4/99.8 & 89.5 & 72.1\\
+4-visit, 1,600 & yes & 50 & 76.9 & 1.9/99.8 & 79.5/100.0 & 75.8/34.3 & 63.3/18.8 & 73.4/33.8 & 10.5/99.8 & 89.5 & 77.7\\
+4-visit, 1,600 & yes & 200 & 76.7 & 1.3/99.9 & 77.5/100.0 & 80.5/72.7 & 69.4/6.2 & 76.4/33.7 & 9.2/99.9 & 89.5 & 83.7\\
+\addlinespace
+RPE1-like, 200 & yes & 20 & 73.3 & 0.0/99.9 & 75.4/100.0 & 18.4/83.6 & 9.9/86.9 & 30.3/94.0 & 0.0/99.7 & 88.7 & 51.9\\
+RPE1-like, 200 & yes & 50 & 76.5 & 0.0/99.9 & 76.1/100.0 & 29.2/77.5 & 13.2/80.5 & 35.8/94.0 & 0.1/99.8 & 88.7 & 62.9\\
+RPE1-like, 200 & yes & 200 & 76.9 & 0.0/99.9 & 77.8/100.0 & 65.8/59.6 & 30.2/37.4 & 59.0/90.6 & 0.1/99.7 & 88.8 & 78.7\\
+\addlinespace
+RPE1-like, 50 & yes & 20 & 74.0 & 0.9/99.9 & 76.6/100.0 & 66.4/96.3 & 51.3/90.9 & 72.7/99.1 & 8.9/99.9 & 87.5 & 77.6\\
+RPE1-like, 50 & yes & 50 & 75.2 & 0.7/100.0 & 77.1/100.0 & 72.9/94.7 & 63.1/75.2 & 75.0/99.3 & 8.3/99.8 & 87.6 & 80.7\\
+RPE1-like, 50 & yes & 200 & 74.9 & 1.4/99.7 & 76.5/100.0 & 73.7/88.4 & 71.4/22.3 & 75.2/98.6 & 10.6/99.9 & 87.7 & 84.9\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{model-extensions/fig-highdim.pdf}
+\caption{Rotation-rate inference on two-dimensional planes learned from high-dimensional profiles (1,000 experiments per point; Supplementary Table~\ref{tab:highdim}). \textbf{a}, Rate errors $\ge\pi/2$ by schedule on the oracle and PCA planes (four-visit benchmark, $n=1{,}600$, $p=20$ open and $p=200$ filled); dotted line marks the 25.0\% equal-spacing floor. \textbf{b}, Ratio of PCA-plane MSE to oracle-plane MSE under targeted PPS. \textbf{c}--\textbf{e}, Effect of three higher-variance static nuisance factors (RPE1-like regime, $n=200$): median largest principal angle to the true plane (\textbf{c}), nominal 95\% projection-set coverage (\textbf{d}) and large-error rate (\textbf{e}). \textbf{f}, Large-error rate at $n=50$ cells per visit without static nuisance.}
+\label{fig:highdim}
+\end{figure}

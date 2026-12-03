@@ -1,0 +1,125 @@
+quantity,value
+PLR_hist_n50_origin0_min_kept,22.2
+PLR_hist_n50_origin6_min_kept,33.75
+PLR_invalid_frac94,9.401709401709402
+PLR_invalid_kept_median,51.800000000000004
+PLR_invalid_kept_min,13.850000000000001
+PLR_margin_spearman,0.6891740187039599
+PLR_valid_frac94,34.85714285714286
+PLR_valid_kept_median,88.1
+PLR_valid_kept_min,37.6
+PLR_valid_median_critical,6.821210263296962e-13
+Wald_hist_n50_origin0_min_kept,99.8
+Wald_hist_n50_origin6_min_kept,97.85000000000001
+Wald_invalid_frac94,88.03418803418803
+Wald_invalid_kept_median,99.9
+Wald_invalid_kept_min,82.75
+Wald_valid_frac94,100.0
+Wald_valid_kept_median,100.0
+Wald_valid_kept_min,99.35000000000001
+both_0_dense-pilot plan_PLR,54.800000000000004
+both_0_dense-pilot plan_Wald,25.35
+both_0_dense-pilot plan_pivot-arcs,60.4
+both_0_dense-pilot plan_pivot-sum,55.00000000000001
+"both_0_history plan, tolerance-aware_PLR",70.19999999999999
+"both_0_history plan, tolerance-aware_Wald",25.650000000000002
+"both_0_history plan, tolerance-aware_pivot-arcs",95.5
+"both_0_history plan, tolerance-aware_pivot-sum",87.75
+both_0_quarter-early_PLR,70.19999999999999
+both_0_quarter-early_Wald,25.650000000000002
+both_0_quarter-early_pivot-arcs,95.5
+both_0_quarter-early_pivot-sum,87.75
+both_0_quarter-late_PLR,57.15
+both_0_quarter-late_Wald,41.85
+both_0_quarter-late_pivot-arcs,78.05
+both_0_quarter-late_pivot-sum,74.85000000000001
+both_6_dense-pilot plan_PLR,77.3
+both_6_dense-pilot plan_Wald,81.3
+both_6_dense-pilot plan_pivot-arcs,92.45
+both_6_dense-pilot plan_pivot-sum,92.35
+"both_6_history plan, tolerance-aware_PLR",63.349999999999994
+"both_6_history plan, tolerance-aware_Wald",86.65
+"both_6_history plan, tolerance-aware_pivot-arcs",93.65
+"both_6_history plan, tolerance-aware_pivot-sum",93.75
+both_6_quarter-early_PLR,77.3
+both_6_quarter-early_Wald,86.75
+both_6_quarter-early_pivot-arcs,94.15
+both_6_quarter-early_pivot-sum,94.89999999999999
+both_6_quarter-late_PLR,64.0
+both_6_quarter-late_Wald,86.4
+both_6_quarter-late_pivot-arcs,94.69999999999999
+both_6_quarter-late_pivot-sum,94.39999999999999
+declared_settings,292.0
+gain_0_dense-pilot plan_median,17.200000000000003
+gain_0_dense-pilot plan_positive,8.0
+"gain_0_history plan, tolerance-aware_median",43.7
+"gain_0_history plan, tolerance-aware_positive",9.0
+gain_0_quarter-early_median,43.7
+gain_0_quarter-early_positive,9.0
+gain_0_quarter-late_median,22.850000000000005
+gain_0_quarter-late_positive,8.0
+gain_6_dense-pilot plan_median,3.0500000000000083
+gain_6_dense-pilot plan_positive,7.0
+"gain_6_history plan, tolerance-aware_median",0.04999999999999449
+"gain_6_history plan, tolerance-aware_positive",5.0
+gain_6_quarter-early_median,4.499999999999993
+gain_6_quarter-early_positive,5.0
+gain_6_quarter-late_median,0.04999999999999449
+gain_6_quarter-late_positive,5.0
+negative_margin_dense_pilot,69.0
+negative_margin_historical,48.0
+negative_margin_settings,117.0
+pivot-arcs_hist_n50_origin0_min_kept,90.35
+pivot-arcs_hist_n50_origin6_min_kept,79.7
+pivot-arcs_invalid_frac94,59.82905982905983
+pivot-arcs_invalid_kept_median,95.3
+pivot-arcs_invalid_kept_min,15.85
+pivot-arcs_valid_frac94,98.85714285714286
+pivot-arcs_valid_kept_median,99.95
+pivot-arcs_valid_kept_min,92.45
+pivot-sum-chi2_invalid_frac94,45.2991452991453
+pivot-sum-chi2_invalid_kept_median,93.5
+pivot-sum-chi2_invalid_kept_min,17.150000000000002
+pivot-sum-chi2_valid_frac94,97.71428571428571
+pivot-sum-chi2_valid_kept_median,99.65
+pivot-sum-chi2_valid_kept_min,91.2
+pivot-sum_hist_n50_origin0_min_kept,91.8
+pivot-sum_hist_n50_origin6_min_kept,80.7
+pivot-sum_invalid_frac94,62.39316239316239
+pivot-sum_invalid_kept_median,96.15
+pivot-sum_invalid_kept_min,16.45
+pivot-sum_valid_frac94,99.42857142857143
+pivot-sum_valid_kept_median,99.95
+pivot-sum_valid_kept_min,92.35
+pivot_arcs_median_critical,3.7859788916545134
+pivot_sum_median_critical,7.1585423024434505
+quarter_cond_median,91.84
+quarter_w2_median,22.658055858683518
+resolution_replay_evaluations,4380000.0
+resolution_settings,876.0
+resolution_violations,0.0
+settings_dense_pilot,146.0
+settings_historical,146.0
+shifted_cond_aligned_none_max,46.800000000000004
+shifted_cond_aligned_none_median,12.58
+shifted_cond_aligned_none_min,2.6
+shifted_cond_observed_dense_pilot_max,11.12
+shifted_cond_observed_historical_max,0.2
+shifted_cond_observed_none_max,55.279999999999994
+shifted_cond_observed_none_median,18.98
+shifted_cond_observed_none_min,8.780000000000001
+shifted_n100_cond_aligned_median,25.040000000000003
+shifted_n100_w2_median,25.321613407397063
+shifted_succ_aligned_none_max,14.92
+shifted_succ_aligned_none_median,1.7000000000000002
+shifted_succ_aligned_none_min,0.16
+shifted_succ_observed_dense_pilot_max,1.06
+shifted_succ_observed_historical_max,0.0
+shifted_succ_observed_none_max,17.14
+shifted_succ_observed_none_median,0.36
+shifted_succ_observed_none_min,0.0
+shifted_w2_above_delta_acq,6.0
+shifted_w2_max,35.8746408955979
+shifted_w2_median,27.492361181912123
+shifted_w2_min,19.734494883580943
+studentized_median_critical,13.912867119256973

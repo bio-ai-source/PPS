@@ -1,0 +1,152 @@
+phase,accession,final_status,final_source,final_times_h,final_class,times_judgment,class_judgment,assay,exclusion_judgment,note
+validation,GSE110037,included,char:time,24;48;96;336,geometric,correct,correct,single-cell time course,,
+validation,GSE114446,included,char:time in days,0;24;48;72;96;120,equal,correct,correct,single-cell time course,,single-cell and bulk arms share days 0-5
+validation,GSE125536,included,characteristic-list,0;24;48;72,equal,correct,correct,single-cell time course,,multiplexed 0-72 h listed in one field
+validation,GSE128553,included,char:developmental stage,276;300;324;348,equal,correct,correct,single-cell time course,,
+validation,GSE128985,included,char:age,396;444;636;1140,geometric,correct,correct,time course in bulk or other non-single-cell assay,,mouse E16.5-P28 on one axis
+validation,GSE148090,included,char:sample day,0;24;48;72,equal,correct,correct,single-cell time course,,
+validation,GSE148391,included,char:time post fertilization in hrs,0;1;2;2.5;3;3.5;4;4.5;5;5.5;6;6.5;7;7.5;8,lattice,correct,correct,time course in bulk or other non-single-cell assay,,
+validation,GSE149178,included,field:Sample_title,72;120;168;240;288;336;456;504,irregular,correct,correct,time course in bulk or other non-single-cell assay,,
+validation,GSE152851,included,char:developmental time,0;1;2;3;4;5;6;7;8;9;10;11;12;14;16;18;20;22;24;28,lattice,correct,correct,assay unclear,,
+validation,GSE162632,included,field:Sample_title,2;6;12;18;24;30;36;48,irregular,correct,correct,single-cell time course,,time course in 74 of 292 samples
+validation,GSE179835,included,field:Sample_title,12;24;48;72,geometric,correct,correct,time course in bulk or other non-single-cell assay,,single-cell arm has only days 1 and 5
+validation,GSE180697,included,char:timepoint,0;12;24;48;72;120;168,lattice,correct,correct,single-cell time course,,
+validation,GSE188936,included,char:days of differentiation,0;72;144;192;240;312;432;576;720;864,irregular,correct,correct,single-cell time course,,
+validation,GSE197458,included,field:Sample_title,24;72;120;192;264,irregular,correct,correct,time course in bulk or other non-single-cell assay,,
+validation,GSE200324,included,char:time,2;4;6,equal,minor,correct,single-cell time course,,"basal (0 h) sample not parsed; 0,2,4,6 h is also equally spaced"
+validation,GSE201698,included,char:day,0;72;168;240;336;504,irregular,correct,correct,single-cell time course,,
+validation,GSE206056,included,char:timepoint,0;312;504,irregular,correct,correct,single-cell time course,,
+validation,GSE207412,included,field:Sample_title,72;168;336;672;1176;1848;2688,irregular,minor,correct,single-cell time course,,pooled label '2w4w' read as 2 weeks
+validation,GSE207985,included,design-text,144;240;408;576;744;912;1080;1248,irregular,correct,correct,single-cell time course,,from design text
+validation,GSE211140,included,field:Sample_title,24;48;72;96;120;168;216;720;1200,lattice,correct,correct,single-cell time course,,union of mouse and human arms
+validation,GSE212224,included,field:Sample_title,24;72;168,geometric,correct,correct,single-cell time course,,
+validation,GSE240056,included,field:Sample_title,672;840;1008;1176;1260;1344;1512;1848;2016,lattice,correct,correct,single-cell time course,,
+validation,GSE247600,included,char:differentiation day,504;720;1080;1560,irregular,correct,correct,single-cell time course,,
+validation,GSE249630,included,char:days post_adoptive_transfer,0;24;48;72;96;120;144;168;216;240;288;312;360;384;480;696;1080,lattice,correct,correct,single-cell time course,,
+validation,GSE255108,included,field:Sample_title,0;1;3;6;12;24,geometric,correct,correct,assay unclear,,
+validation,GSE294534,included,field:Sample_title,0;4;12,geometric,correct,correct,single-cell time course,,
+validation,GSE302686,included,field:Sample_title,8;10;12,equal,correct,correct,single-cell time course,,
+validation,GSE302850,included,char:time,0;336;840;1344;1848,irregular,correct,correct,single-cell time course,,
+validation,GSE68770,included,field:Sample_title,24;48;72;96;120;144;168;192;216;240,equal,minor,correct,time course in bulk or other non-single-cell assay,,baseline day 0 not parsed; class unchanged
+validation,GSE90053,included,char:time course,0;24;48;72;96;120;144;168;192;216;240;264;288;336;384;432;480;504;528;552;576;624;672;720;768;816;864;912;960;1008,lattice,correct,correct,time course in bulk or other non-single-cell assay,,
+validation,GSE175634,included,characteristic-list,0;24;72;120;168;264;360,irregular,correct,correct,single-cell time course,,validation draw (excluded at review); recovered by the final rule for unit-bearing field names with multiplexed number lists
+development,GSE103221,included,char:time point,0;24;72;120;144;168;192;216;288;384;432;528;624;768;864;960,lattice,correct,correct,single-cell time course,,union of two reprogramming systems; times annotated in 2% of samples
+development,GSE104156,included,char:mouse stage,324;444;708,geometric,correct,correct,single-cell time course,,"E13.5, E18.5, P10 on the mouse embryonic-day axis"
+development,GSE106340,included,char:time point,0;48;96;144;192;216;240;264;288;384,lattice,correct,correct,single-cell time course,,
+development,GSE111717,included,char:time of collection,0;1;2.5;4;6;8;12,irregular,correct,correct,time course in bulk or other non-single-cell assay,,
+development,GSE118773,included,char:infection time points,6;12;24,geometric,correct,correct,single-cell time course,,
+development,GSE120386,included,char:time,0;2;24;48,irregular,correct,correct,time course in bulk or other non-single-cell assay,,time course in bulk RNA-seq and ChIP arms
+development,GSE130019,included,field:Sample_title,168;216;240;264;336;408;528,lattice,correct,correct,single-cell time course,,
+development,GSE132143,included,field:Sample_title,120;168;192;336;720;1440;4320,irregular,correct,correct,single-cell time course,,union of experiments
+development,GSE132144,included,field:Sample_title,168;336;720,geometric,correct,correct,single-cell time course,,
+development,GSE137398,included,char:time point,12;24;48;96;168;336,geometric,correct,correct,single-cell time course,,
+development,GSE138002,included,field:Sample_title,576;720;1008;1416,irregular,minor,correct,single-cell time course,,organoid days parsed; fetal gestational weeks not
+development,GSE145497,included,char:embryo age,72;96;120,equal,correct,correct,single-cell time course,,"embryo age 3-5 dpf = 0, 24, 48 h after amputation"
+development,GSE145727,included,field:Sample_title,0;24;35;48;72;96,irregular,correct,debatable,single-cell time course,,two daily arms plus one 35-h sample make the union irregular
+development,GSE149583,included,field:Sample_title,0;8;24;48;72,irregular,correct,correct,single-cell time course,,
+development,GSE157068,included,field:Sample_title,24;48;96;168;336,geometric,correct,correct,single-cell time course,,fixed: a mouse-age covariate was chosen first
+development,GSE162931,included,char:time point,0;48;120;504,geometric,correct,correct,single-cell time course,,
+development,GSE185136,included,field:Sample_title,0;72;144,equal,correct,correct,single-cell time course,,
+development,GSE196652,included,char:osteogenesis day,0;72;144;216,equal,correct,correct,single-cell time course,,
+development,GSE205783,included,field:Sample_title,48;72;84;96;108;120;132;144;168,lattice,correct,correct,time course in bulk or other non-single-cell assay,,Capture-HiC and ChIP time course
+development,GSE213069,included,field:Sample_title,48;72;96;120,equal,correct,correct,single-cell time course,,
+development,GSE213365,included,char:incubation time,0;6;24;72,geometric,correct,correct,single-cell time course,,
+development,GSE220277,included,field:Sample_title,0;24;48;72;96;120,equal,correct,correct,single-cell time course,,
+development,GSE229202,included,field:Sample_title,48;168;504,geometric,correct,correct,single-cell time course,,
+development,GSE241543,included,design-text,1080;1320;1680,geometric,correct,correct,single-cell time course,,from design text
+development,GSE242033,included,char:time,0;48;72;96,lattice,correct,correct,time course in bulk or other non-single-cell assay,,
+development,GSE243254,included,char:time,3;24;72,geometric,correct,correct,time course in bulk or other non-single-cell assay,,
+development,GSE251652,included,char:treatment,0;2;8;24,geometric,correct,correct,single-cell time course,,
+development,GSE277518,included,field:Sample_title,36;42;48;56;60,irregular,correct,correct,single-cell time course,,
+development,GSE280883,included,field:Sample_title,48;72;240;480,irregular,correct,correct,single-cell time course,,
+development,GSE287852,included,design-text,48;96;144,equal,correct,correct,single-cell time course,,from design text
+development,GSE81585,included,char:stage,0;24;48;72;96;120;144;168;192;216;336;720;2160,lattice,correct,correct,time course in bulk or other non-single-cell assay,,time course in bulk arm
+development,GSE100120,included,field:Sample_title,0;24;48;72;96,equal,correct,correct,single-cell time course,,
+development,GSE115943,included,field:Sample_title,0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;198;204;210;216;228;240;252;264;276;288;300;312;324;336;348;360;372;384;396;408;420;432,lattice,correct,correct,single-cell time course,,half and quarter days
+development,GSE120269,included,field:Sample_title,3;6;12,geometric,correct,correct,single-cell time course,,
+development,GSE121600,included,char:differentiation day,48;72;96;168;288;336;408;528;624;672;744;1128;1488,lattice,correct,correct,single-cell time course,,
+development,GSE146685,included,field:Sample_title,0;24;48;96;168;240;336,lattice,correct,correct,single-cell time course,,
+development,GSE167011,included,char:differentiation day,0;24;48;72;96;120;144;168;192;216;240;264;288;312;336;360,equal,correct,correct,single-cell time course,,
+development,GSE174309,included,field:Sample_title,24;48;72;144,lattice,correct,correct,time course in bulk or other non-single-cell assay,,
+development,GSE182331,included,char:time in light,12;24;48,geometric,correct,correct,single-cell time course,,
+development,GSE184854,included,design-text,72;168;504,geometric,correct,correct,single-cell time course,,from design text
+development,GSE185710,included,char:day,0;48;96;168;216;264;336,irregular,correct,correct,time course in bulk or other non-single-cell assay,,
+development,GSE193277,included,field:Sample_source_name_ch1,0;4;12,geometric,correct,correct,single-cell time course,,
+development,GSE220554,included,field:Sample_title,0;48;96;168;192;288,irregular,correct,correct,time course in bulk or other non-single-cell assay,,fixed: replicate suffixes 'D2.1' had been read as decimal days
+development,GSE241287,included,char:time point,0;12;24;36;48,equal,correct,correct,single-cell time course,,
+development,GSE242423,included,field:Sample_title,0;48;96;144;192;240;288;336,equal,correct,correct,single-cell time course,,
+development,GSE254121,included,design-text,2;4;8;12;18;24;72,irregular,correct,correct,single-cell time course,,from design text
+development,GSE255880,included,field:Sample_title,0;48;96;192,lattice,correct,correct,single-cell time course,,
+development,GSE267256,included,field:Sample_title,24;48;72;96;120;144,equal,correct,correct,time course in bulk or other non-single-cell assay,,
+development,GSE270807,included,char:time,72;168;264,equal,correct,correct,single-cell time course,,
+development,GSE273089,included,design-text,0;192;384;576;768,equal,correct,correct,single-cell time course,,from design text
+development,GSE274766,included,characteristic-list,0;120;216;336,irregular,correct,correct,single-cell time course,,fixed: had been called geometric
+development,GSE277829,included,field:Sample_title,72;96;144;192;360,irregular,correct,correct,time course in bulk or other non-single-cell assay,,
+development,GSE296547,included,design-text,0;144;360;720,geometric,correct,correct,single-cell time course,,hypoxia arm; normoxia return arm not added
+development,GSE305370,included,char:time point,48;72;96;168;240,lattice,correct,correct,single-cell time course,,
+development,GSE68769,included,field:Sample_title,24;48;72;96;120;144;168;192;216;240,equal,minor,correct,time course in bulk or other non-single-cell assay,,baseline day 0 not parsed; class unchanged
+development,GSE191188,included,characteristic-list,0;72;144;240,geometric,correct,correct,single-cell time course,,"fixed: list '0, 3, 6, 10 days' in one field had been missed"
+development,GSE165063,included,char:age,288;360;540;588;636,irregular,correct,correct,single-cell time course,,fixed: 'post natal day' had been read as clock days
+development,GSE178686,included,field:Sample_source_name_ch1,156;180;198,irregular,correct,correct,single-cell time course,,fixed: in vivo stages and in vitro hours are now separate axes
+development,GSE296691,included,field:Sample_title,744;1104;1320;1800,irregular,correct,correct,single-cell time course,,fixed: 'div' (days in vitro) unit added
+development,GSE81275,included,field:Sample_title,6;12;18;24;30;36;48,lattice,correct,correct,single-cell time course,,fixed: '+6hrDox' camel-case units
+development,GSE200198,included,field:Sample_source_name_ch1,18;24;25;48;72;96;120;192;384,irregular,correct,correct,single-cell time course,,fixed: had been called a lattice
+development,GSE212230,included,char:name,0.5;1;2;4;8,geometric,correct,correct,single-cell time course,,
+development,GSE218628,included,char:time point,24;72;120,equal,correct,correct,single-cell time course,,"single-cell arm days 1, 3, 5"
+development,GSE268494,included,manual correction,2052;2868;3588,irregular,correct,correct,single-cell time course,,"manual correction: title P-codes P66, P100, P130"
+validation,GSE101076,excluded,,,,,,,correct,no parseable times: no time course
+validation,GSE102066,excluded,,,,,,,missed,no sample metadata: no sample records available
+validation,GSE113074,excluded,,,,,,,missed,"no parseable times: Nieuwkoop-Faber stages, not clock times"
+validation,GSE141714,excluded,,,,,,,correct,fewer than 3 distinct times: one time
+validation,GSE145845,excluded,,,,,,,correct,SuperSeries of included sub-series: SuperSeries
+validation,GSE149180,excluded,,,,,,,correct,SuperSeries of included sub-series: SuperSeries
+validation,GSE163856,excluded,,,,,,,missed,"no parseable times: 'T15', 'T120' labels without units"
+validation,GSE183277,excluded,,,,,,,correct,no parseable times: atlas
+validation,GSE185137,excluded,,,,,,,correct,SuperSeries of included sub-series: SuperSeries
+validation,GSE196657,excluded,,,,,,,correct,no parseable times: one time
+validation,GSE199711,excluded,,,,,,,correct,no parseable times: atlas
+validation,GSE204769,excluded,,,,,,,correct,fewer than 3 distinct times: fewer than three times
+validation,GSE213296,excluded,,,,,,,missed,fewer than 3 distinct times: only day 0 annotated
+validation,GSE223128,excluded,,,,,,,missed,no parseable times: time course without stated times
+validation,GSE230085,excluded,,,,,,,missed,fewer than 3 distinct times: compound treatment-plus-recovery times
+validation,GSE248549,excluded,,,,,,,missed,no parseable times: pooled reverse time course
+validation,GSE267785,excluded,,,,,,,correct,no parseable times: two postnatal days
+validation,GSE306714,excluded,,,,,,,correct,no parseable times: no time course
+validation,GSE69926,excluded,,,,,,,correct,fewer than 3 distinct times: two times
+development,GSE129122,excluded,,,,,,,correct,fewer than 3 distinct times: two times
+development,GSE142168,excluded,,,,,,,correct,fewer than 3 distinct times: two times after treatment
+development,GSE145137,excluded,,,,,,,correct,no parseable times: no time course
+development,GSE150311,excluded,,,,,,,correct,fewer than 3 distinct times: pooled D0-D7
+development,GSE156755,excluded,,,,,,,correct,no parseable times: no times in metadata
+development,GSE183274,excluded,,,,,,,correct,no parseable times: atlas
+development,GSE213810,excluded,,,,,,,correct,fewer than 3 distinct times: two times
+development,GSE220242,excluded,,,,,,,correct,no parseable times: no time course
+development,GSE226076,excluded,,,,,,,correct,samples labelled bulk RNA-seq: bulk
+development,GSE236801,excluded,,,,,,,correct,fewer than 3 distinct times: one time
+development,GSE247930,excluded,,,,,,,correct,"single-cell term refers to an embryo stage: embryo-stage wording, bulk"
+development,GSE247934,excluded,,,,,,,correct,"single-cell term refers to an embryo stage: embryo-stage wording, bulk"
+development,GSE253173,excluded,,,,,,,correct,"no parseable times: clinical cycles, no clock times"
+development,GSE261428,excluded,,,,,,,correct,fewer than 3 distinct times: two times
+development,GSE263761,excluded,,,,,,,correct,fewer than 3 distinct times: two times after treatment
+development,GSE274608,excluded,,,,,,,correct,no parseable times: no times in metadata
+development,GSE288624,excluded,,,,,,,correct,fewer than 3 distinct times: two times
+development,GSE289042,excluded,,,,,,,correct,samples labelled bulk RNA-seq: bulk
+development,GSE122332,excluded,,,,,,,correct,SuperSeries of included sub-series: SuperSeries
+development,GSE124308,excluded,,,,,,,correct,no parseable times: ambiguous numeric suffixes; bulk
+development,GSE145638,excluded,,,,,,,correct,no parseable times: no times
+development,GSE147405,excluded,,,,,,,correct,no parseable times: pooled time courses
+development,GSE149175,excluded,,,,,,,correct,no parseable times: no time course
+development,GSE161421,excluded,,,,,,,missed,fewer than 3 distinct times: stages 6-23 weeks not annotated per sample
+development,GSE168412,excluded,,,,,,,correct,no parseable times: two times
+development,GSE183276,excluded,,,,,,,correct,no parseable times: atlas
+development,GSE198714,excluded,,,,,,,correct,no parseable times: no time course
+development,GSE247933,excluded,,,,,,,correct,"single-cell term refers to an embryo stage: embryo-stage wording, bulk"
+development,GSE295942,excluded,,,,,,,correct,no parseable times: no time course
+development,GSE297097,excluded,,,,,,,correct,SuperSeries of included sub-series: SuperSeries
+development,GSE298892,excluded,,,,,,,correct,no parseable times: one time
+development,GSE301271,excluded,,,,,,,correct,fewer than 3 distinct times: one time
+development,GSE205738,excluded,,,,,,,correct,SuperSeries of included sub-series: SuperSeries (fixed: title union had mixed injury days with animal age)
+development,GSE276176,excluded,,,,,,,correct,samples labelled bulk RNA-seq: bulk
+development,GSE255865,excluded,,,,,,,correct,fewer than 3 distinct times: fixed: ranges '63-66 hours' are no longer times
+development,GSE148093,excluded,,,,,,,correct,SuperSeries of included sub-series: SuperSeries
+development,GSE222762,excluded,,,,,,,correct,manual correction: manual correction: secretion-onset labels

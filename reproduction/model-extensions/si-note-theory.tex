@@ -1,0 +1,84 @@
+\subsection{A rotating population mean}
+\label{sec:rotating-mean}
+In synchronized or rhythmic cohorts, the population mean vector can rotate alongside the covariance axis. Consider independent cells at visit $k$ ($k=1,\dots,K$) distributed as
+\begin{equation}
+ Y\sim\gauss(m_k,S_k),\qquad m_k=c+\mu_k\,u(\psi+\omega t_k),\qquad S_k=a_kI+r_kQ_{\phi+\omega t_k},
+ \label{eq:rotating-mean-model}
+\end{equation}
+where $u(x)=(\cos x,\sin x)^\top$, $c\in\R^2$ is the centre of rotation, $\mu_k\ge0$ is the radial distance of the mean from $c$, $0\le r_k<a_k$, and both initial mean angle $\psi\in[0,2\pi)$ and initial axis angle $\phi\in[0,\pi)$ are unknown. For the planar Ornstein--Uhlenbeck process initialized with displaced mean $m_0$, $c=0$, $\mu_k=|m_0|e^{-\lambda t_k}$ and $\psi=\arg m_0$, whereas covariance anisotropy decays twice as fast ($r_k=\epsilon e^{-2\lambda t_k}$). A directed vector has period $2\pi$, whereas an undirected axis has period $\pi$.
+
+For non-negative visit weights $w_k$ ($w_+=\sum_{k=1}^K w_k$), define the directional separation functional
+\begin{equation}
+ \Psi_{\mathrm{dir}}(h;w)=\min_{b\in[0,2\pi)}\sum_{k=1}^K w_k\sin^2\frac{b+ht_k}{2}
+ =\frac{w_+-\left|\sum_{k=1}^K w_ke^{\ii ht_k}\right|}{2}
+ =\frac{2\sum_{1\le k<\ell\le K}w_kw_\ell\sin^2(hg_{k\ell}/2)}{w_++\left|\sum_{k=1}^K w_ke^{\ii ht_k}\right|},
+ \label{eq:psi-dir}
+\end{equation}
+with value zero for $w_+=0$. This is the directional counterpart of Theorem~1. Write $\Psi_{\mathrm{ax}}(h)$ for the axial separation of Theorem~1 with $q_k=4n_kr_k^2/(a_k^2-r_k^2)$ and $g_{k\ell}=t_k-t_\ell$. Define isotropic mean weights $p_k=4n_k\mu_k^2/a_k$ together with anisotropic bounds $p^{\mathrm{lo}}_k=4n_k\mu_k^2/(a_k+r_k)$ and $p^{\mathrm{hi}}_k=4n_k\mu_k^2/(a_k-r_k)$.
+
+\begin{proposition}[Separation with a rotating mean]
+\label{prop:mean-separation}
+Hold $c$, $\mu_k$, $a_k$ and $r_k$ fixed across two candidate rates separated by $h$. Let $\Psi_{\mathrm{ind}}(h)$ denote twice the minimum KL divergence over both relative phases when $\psi$ and $\phi$ vary independently, and $\Psi_{\mathrm{tie}}(h)$ the corresponding minimum when $\psi-\phi$ is known.
+\begin{enumerate}
+\item[(i)] $\Psi_{\mathrm{ax}}(h)+\Psi_{\mathrm{dir}}(h;p^{\mathrm{lo}})\le\Psi_{\mathrm{ind}}(h)\le\Psi_{\mathrm{ax}}(h)+\Psi_{\mathrm{dir}}(h;p^{\mathrm{hi}})$, with equality to $\Psi_{\mathrm{ax}}(h)+\Psi_{\mathrm{dir}}(h;p)$ when all $r_k=0$.
+\item[(ii)] $\min_b\sum_k[q_k\sin^2(b+ht_k)+p^{\mathrm{lo}}_k\sin^2\{(b+ht_k)/2\}]\le\Psi_{\mathrm{tie}}(h)\le\min_b\sum_k[q_k\sin^2(b+ht_k)+p^{\mathrm{hi}}_k\sin^2\{(b+ht_k)/2\}]$, and $\Psi_{\mathrm{tie}}(h)\ge\Psi_{\mathrm{ind}}(h)$.
+\item[(iii)] $\Psi_{\mathrm{ind}}(h)=0$ if and only if $hg_{k\ell}\in\pi\Zz$ whenever $q_kq_\ell>0$ and $hg_{k\ell}\in2\pi\Zz$ whenever $\mu_k\mu_\ell>0$. A half-turn alias of the axis is resolved whenever one pair of visits with nonzero means has $hg_{k\ell}\notin2\pi\Zz$.
+\item[(iv)] The directional functional for isotropic mean weights satisfies $\Psi_{\mathrm{dir}}(h;p)=h^2\sum_k(p_k/4)(t_k-\bar t_p)^2+O(h^4)$. For tied initial phases let $\delta=\psi-\phi$ and define the mean angular information $g_k=n_k\mu_k^2\{\sin^2\delta/(a_k+r_k)+\cos^2\delta/(a_k-r_k)\}$. With $w_k=q_k+g_k$ and $g_+=\sum_k g_k$, the exact profiled Fisher information is
+\begin{equation}
+ I_{\mathrm{tie}}=\sum_k w_k(t_k-\bar t_w)^2=I_e+\sum_k g_k(t_k-\bar t_g)^2+\frac{q_+g_+}{q_++g_+}(\bar t_q-\bar t_g)^2 .
+ \label{eq:info-tie}
+\end{equation}
+Here $\bar t_s=\sum_k s_kt_k/\sum_k s_k$ for weights $s$ of positive total weight. Terms involving an absent channel have value zero.
+\item[(v)] Theorem~2 holds with $\Psi(h)$ replaced by $\Psi_{\mathrm{ax}}(h)+\Psi_{\mathrm{dir}}(h;p^{\mathrm{hi}})$ under independent phases, and by the upper bound in (ii) when $\psi-\phi$ is known.
+\end{enumerate}
+\end{proposition}
+
+\paragraph{Proof.} Gaussian KL divergence decomposes into covariance and mean terms:
+\begin{equation}
+ \KL\bigl\{\gauss(m,S)\Vert\gauss(m',S')\bigr\}=\frac{1}{2}\bigl\{\tr(S'^{-1}S)-2+\log(\det S'/\det S)\bigr\}+\frac{1}{2}(m'-m)^\top S'^{-1}(m'-m).
+ \label{eq:gauss-kl-decomp}
+\end{equation}
+Across $n_k$ cells, the covariance term equals $(q_k/2)\sin^2\delta^{\mathrm{ax}}_k$ as in Theorem~1. For mean directions differing by $\delta_k$ with midpoint $\bar\alpha_k$, $m'-m=2\mu_k\sin(\delta_k/2)\,u(\bar\alpha_k+\pi/2)$, so $S'^{-1}=(a_kI-r_kQ_{\theta'_k})/(a_k^2-r_k^2)$ gives
+\begin{equation}
+ (m'-m)^\top S'^{-1}(m'-m)=4\mu_k^2\sin^2\frac{\delta_k}{2}\;\frac{a_k+r_k\cos(2\bar\alpha_k-2\theta'_k)}{a_k^2-r_k^2}
+ \in\left[\frac{4\mu_k^2\sin^2(\delta_k/2)}{a_k+r_k},\frac{4\mu_k^2\sin^2(\delta_k/2)}{a_k-r_k}\right].
+ \label{eq:mean-quad-sandwich}
+\end{equation}
+Multiplying by $n_k$ bounds twice the mean divergence between $p^{\mathrm{lo}}_k\sin^2(\delta_k/2)$ and $p^{\mathrm{hi}}_k\sin^2(\delta_k/2)$. Minimizing over independent relative phases $b_{\mathrm{ax}},b_{\mathrm{dir}}$ proves (i), and restricting to a common phase shift proves (ii). Equation~\eqref{eq:psi-dir} and (iii) follow from the cosine identity. In (iv), the Gaussian mean contributes $n_k(\partial_\psi m_k)^\top S_k^{-1}(\partial_\psi m_k)=g_k$ to angular information, and the covariance contributes $q_k$. Profiling the common phase by a Schur complement gives equation~\eqref{eq:info-tie}. For (v), the Gaussian Bhattacharyya distance uses $\bar S=(S+S')/2$ whose eigenvalues are at least $a_k-r_k$, bounding the mean affinity contribution by $p^{\mathrm{hi}}_k\sin^2(\delta_k/2)/8$ and the covariance contribution by $q_k\sin^2\delta^{\mathrm{ax}}_k/8$, after which Theorem~2 applies directly (\path{model-extensions/mean_theory.py}; 1,216 comparisons). $\square$
+
+\subsection{Identifiability under an unknown centre of rotation}
+\label{sec:unknown-centre}
+Unlike the centred covariance axis, directional mean inference requires a centre of rotation $c$, which on curved reporter loops is a modelling choice.
+
+\begin{proposition}[Mean-based identifiability with an unknown centre]
+\label{prop:unknown-centre}
+Consider noiseless visit means $m_k=c+\mu_k u(\psi+\omega t_k)$ at $K$ distinct times with $c\in\R^2$ unknown.
+\begin{enumerate}
+\item[(i)] For $K=2$, any $m_1\neq m_2$ and any $\delta\in(0,2\pi)$, placing $c$ on the perpendicular bisector of $m_1m_2$ subtends directed angle $\delta$ with equal radii $|m_1-c|=|m_2-c|$, rendering every rate with $\omega g_{12}\notin2\pi\Zz$ observationally compatible.
+\item[(ii)] For $K\ge 3$ with a common unknown radius $\mu>0$, three distinct non-collinear points uniquely determine the circumcentre $c$ and radius $\mu$, identifying $\omega$ up to full-turn aliases $\{h:hg_{k\ell}\in2\pi\Zz\;\forall k,\ell\}$.
+\item[(iii)] For unconstrained radii at three visits, a compatible solution with positive radii and nonsingular Jacobian in $(c,\psi,\mu_1,\mu_2,\mu_3)$ extends to an open interval of compatible rates. With at least four visits, the rate set on a compact interval is finite if the determinant below is not identically zero for some choice of four visits.
+\end{enumerate}
+\end{proposition}
+
+\paragraph{Proof.} Statement (i) follows from the inscribed-angle construction $c=(m_1+m_2)/2+\nu(|m_2-m_1|/2)\cot(\delta/2)$ along unit normal $\nu\perp(m_2-m_1)$; (ii) follows from uniqueness of the circumcircle. For (iii), the three-visit result follows from the implicit function theorem. For four selected visits, set $v_k=(-\sin(ut_k),\cos(ut_k))^\top$, $J=R_{\pi/2}$. Form the matrix $A(u)$ with rows $(v_k^\top,-v_k^\top m_k,v_k^\top Jm_k)$. At any compatible rate, $A(u)$ annihilates the nonzero vector $((R_{-\psi}c)^\top,\cos\psi,\sin\psi)^\top$. The determinant is real analytic and has finitely many zeros on a compact interval unless identically zero. $\square$
+
+\subsection{Batch offsets, isotropic scaling and channel-gain drift}
+\label{sec:batch-invariance}
+Because destructive snapshots process each collection independently, sample-level shifts and scaling can vary across visits.
+
+\begin{proposition}[Invariances of the covariance axis]
+\label{prop:batch-invariance}
+Suppose observations at visit $k$ undergo affine distortion $Y\mapsto s_kY+\beta_k$ with unknown scale $s_k>0$ and batch shift $\beta_k\in\R^2$.
+\begin{enumerate}
+\item[(i)] The sample-centred covariance scales to $s_k^2S_k$, leaving its axis angle, anisotropy $\rho_k=r_k/a_k$, Fisher weight $q_k$, correlation pivot, variance-order gate and trace-normalized APLS estimator strictly invariant.
+\item[(ii)] Under unrestricted $\beta_k\in\R^2$, collection means carry zero Fisher information about $\omega$.
+\item[(iii)] Differential channel gains $D_k=g\,\operatorname{diag}(e^{\varepsilon/2},e^{-\varepsilon/2})$ perturb the traceless second moment to $a_k\sinh\varepsilon+r_k\{\cosh\varepsilon\cos2\theta_k+\ii\sin2\theta_k\}$, shifting the covariance axis by at most
+\begin{equation}
+ \Delta\theta_{\max}=\frac{1}{2}\arcsin\frac{a_k|\sinh\varepsilon|+r_k(\cosh\varepsilon-1)}{r_k}\ \approx\ \frac{a_k|\varepsilon|}{2r_k}
+ \label{eq:gain-drift-bound}
+\end{equation}
+whenever the numerator is below $r_k$.
+\end{enumerate}
+\end{proposition}
+
+\paragraph{Proof.} Internal centring eliminates $\beta_k$ and scale ratios cancel $s_k^2$, proving (i), while free $\beta_k$ saturate the mean equations for every rate, proving (ii). Writing the complex traceless part of $D_kS_kD_k/g^2$ yields a real perturbation of magnitude at most $a_k|\sinh\varepsilon|+r_k(\cosh\varepsilon-1)$ added to $r_ke^{2\ii\theta_k}$, bounding the doubled-angle perturbation via equation~\eqref{eq:gain-drift-bound}. $\square$

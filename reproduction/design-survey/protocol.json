@@ -1,0 +1,36 @@
+{
+  "purpose": "Frequency of equally spaced and common-lattice collection schedules in single-cell time-course series deposited in GEO.",
+  "database": "NCBI GEO DataSets (E-utilities db=gds), entry type GSE",
+  "query": "(\"single cell\"[All Fields] OR \"single-cell\"[All Fields] OR \"scRNA-seq\"[All Fields] OR \"single nucleus\"[All Fields] OR \"single-nucleus\"[All Fields] OR \"snRNA-seq\"[All Fields]) AND (\"time course\"[All Fields] OR \"time-course\"[All Fields] OR \"time series\"[All Fields]) AND \"gse\"[Filter] AND \"expression profiling by high throughput sequencing\"[DataSet Type] AND (\"2016/01/01\"[PDAT] : \"2025/12/31\"[PDAT])",
+  "sampling": "All series returned by the query are analysed (a census); a seeded random sample of 300 was planned only if the hit count were much larger.",
+  "metadata": "Series and sample records from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi with targ=self or targ=gsm, form=text, view=brief; every response cached gzip-compressed in cache/.",
+  "time_parsing": "Per series, candidate time sources are each sample characteristic whose name suggests time (time, timepoint, day, hour, stage, age, hpf, dpf, hpi, dpi, week, collection, harvest, duration, post, developmental, differentiation) and, as fall-backs, sample titles and source names. A value needs an explicit unit (min, h, hpf, hpi, d, dpf, dpi, week, month, year), an embryonic or postnatal day (E12.5, P7), or a unit implied by the characteristic name (for example 'time (h)'). Donor ages in months or years are covariates, not collection times. The chosen source is the one with at least three distinct times whose name is most specific (time > hour-type > day > week > stage > age > other), then the highest coverage of samples; titles are used only if no characteristic qualifies.",
+  "inclusion": "At least three distinct collection times on a single axis (clock time, embryonic day or postnatal day; mixing embryonic and postnatal days is an exclusion).",
+  "classification": {
+    "unit": "hours (days x 24, weeks x 168)",
+    "equally spaced": "largest consecutive gap at most 1.05 times the smallest",
+    "common lattice": "not equally spaced; every difference is an integer multiple of the smallest gap (1-min resolution) and at least one gap value repeats",
+    "geometric": "consecutive gaps each at least 1.5 times the previous one, or positive times with ratios at least 1.5 that vary by at most a factor 1.5",
+    "irregular": "all other schedules",
+    "lattice gap g": "largest g such that every pairwise difference is an integer multiple of g (1-min resolution); for axial snapshots rates differing by pi/g radians per hour (180/g degrees per hour) give identical laws at every visit"
+  },
+  "verification": "Seeded random subset (seed 20261130) of at least 30 included and 20 excluded series checked by reading the cached GEO metadata; disagreements recorded in verify.csv and systematic parser errors fixed before the final tables.",
+  "context": "Lattice gaps of 6 h or more place the first half-turn alias at 30 degrees per hour or less, within the range of cell-cycle axis rotation in RPE1 (about 15-20 degrees per hour).",
+  "hit_count": 311,
+  "fetched_on": "2026-11-29",
+  "amendments_after_development_review": {
+    "note": "Rules changed while reading the development verification sample (verify.csv, phase 'development'); the validation sample (seed 20261201) was then drawn from series not examined during development and judged on the frozen parser. Only the narrow rule for unit-bearing field names with multiplexed number lists (and the 10,000 guard) was added after validation; it changed one series (GSE175634).",
+    "rules_added": [
+      "SuperSeries whose sub-series are themselves in the population are excluded (duplicates that merge unrelated experiments)",
+      "series whose single-cell wording refers only to an embryo stage ('injected at single cell stage') are excluded",
+      "series whose sample titles or characteristics label at least 80% of samples 'bulk' are excluded",
+      "candidate sources are checked in order (time-named fields, then titles, then age fields, other fields, source names); a source with mixed axes is split by axis",
+      "mouse postnatal days are placed on the embryonic-day axis with P0 = E19.5 ('post natal day', 'PND' and 'P7' forms)",
+      "ranges such as '63-66 hours' are not times; replicate suffixes such as 'D2.1' are day 2; 'SampleDay3', '+6hrDox', '31 div' and E8.25 forms are read",
+      "if no sample-level source has three times, explicit lists in one characteristic value or in the series design text are used ('0, 8, 16, 24, 32 days')",
+      "common lattice requires the smallest gap to occur at least twice; geometric requires non-decreasing gaps",
+      "raw values of 10,000 or more (dates, identifiers) are not times",
+      "two manual corrections for clear-cut errors (corrections.json)"
+    ]
+  }
+}

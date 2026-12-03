@@ -1,0 +1,25 @@
+\subsection{Attainable binary error exponent for two specified rates}
+\label{supp:branch-exponent}
+Fix two candidate rates \(v_0\) and \(v_1=v_0+h\) sharing known covariance eigenvalues \(a_k\pm r_k\) (\(0\le r_k<a_k\)), and scale every per-visit count \(n_k\) by a positive integer \(m\). Let \(e_m\) denote the minimax binary decision error probability across all decision rules, maximized over both candidate rates and all starting angles \(\phi\in[0,\pi)\). Writing \(s_k=r_k^2/(a_k^2-r_k^2)\), the asymptotic error exponent is
+\begin{equation}
+ \lim_{m\to\infty}-\frac{1}{m}\log e_m=B_*(h),\qquad
+ B_*(h)=\min_{b\in[0,\pi)}\frac{1}{2}\sum_{k=1}^K n_k\log\bigl\{1+s_k\sin^2(b+ht_k)\bigr\},
+ \label{eq:binary-exponent}
+\end{equation}
+specializing the Chernoff index for testing separate parametric families \citep{chernoff1952,liliuying2018} to axial Gaussian snapshots.
+
+\paragraph{Exact minimax binary decision.} Write complex cell coordinates \(z_{ki}=Y_{ki1}+\ii Y_{ki2}\) and define
+\begin{equation}
+ T_v=\sum_{k=1}^K\frac{r_k e^{-2\ii vt_k}}{2(a_k^2-r_k^2)}\sum_{i=1}^{mn_k} z_{ki}^2.
+ \label{eq:binary-Tv}
+\end{equation}
+The phase-dependent component of the log-likelihood is \(\Re(e^{-2\ii\phi}T_v)\). Profiling over \(\phi\) yields \(|T_v|\), whereas averaging the likelihood over \(\phi\sim\mathrm{Uniform}[0,\pi)\) yields a common factor times \(I_0(|T_v|)\), where \(I_0(x)=\pi^{-1}\int_0^\pi e^{x\cos u}\,du\) is strictly increasing on \(x\ge 0\). Under equal prior weights on \(v_0\) and \(v_1\), both criteria select the rate with larger modulus \(|T_v|\) (randomizing equally on ties). Rotating all observations preserves both moduli, making error probabilities independent of \(\phi\), while the transformation \(z_{ki}\mapsto e^{\ii(v_0+v_1)t_k}\overline{z}_{ki}\) exchanges the two hypotheses and their moduli. Because this rule has constant risk across the parameter space equal to its Bayes risk under a uniform prior, it is finite-sample minimax optimal (giving \(e_m=1/2\) at an exact alias).
+
+\paragraph{Asymptotic exponent.} For fixed phases differing by \(b\), denote the single-block densities by \(p\) and \(q\). Reflecting each visit's plane across the bisector of the two axes exchanges \(p\) and \(q\), so \(\int p^u q^{1-u}\) is log-convex and symmetric around \(u=1/2\), attaining its minimum at the Bhattacharyya affinity (\(u=1/2\)) inside equation~\eqref{eq:binary-exponent}. Restricting to a minimizing phase pair gives \(\limsup_{m\to\infty} -m^{-1}\log e_m\le B_*(h)\). Conversely, under true density \(p_m\), an erroneous decision implies that some rival phase achieves likelihood at least \(p_m\). Discretizing \([0,\pi)\) onto \(m^2\) equispaced phases approximates the rival log-likelihood within \(O(1)\) on the event \(\sum_{k,i}|z_{ki}|^2\le m^2\), whose complement has Gaussian tail probability at most \(\exp[-cm^2+O(m)]\) uniformly in \(\phi\). Applying Markov's inequality to \((q_m/p_m)^{1/2}\) at each grid point bounds \(\Pp_{p_m}(q_m/p_m\ge e^{-O(1)})\le e^{O(1)-m B_*(h)}\); summing over the \(m^2\) grid phases establishes equation~\eqref{eq:binary-exponent}.
+
+\paragraph{Design implication.} For \(0\le x\le s_{\max}=\max_k s_k\), the elementary bounds \(\gamma x\le\log(1+x)\le x\) hold with \(\gamma=\log(1+s_{\max})/s_{\max}\) (\(\gamma=1\) at \(s_{\max}=0\)). Because \(q_k=4n_ks_k\), minimizing over \(b\) yields
+\begin{equation}
+ \frac{\gamma}{8}\Psi(h)\ \le\ B_*(h)\ \le\ \frac{1}{8}\Psi(h).
+ \label{eq:binary-sandwich}
+\end{equation}
+Maximizing minimum PPS over a rival band therefore guarantees at least a fraction \(\gamma\) of the optimal worst-pair Chernoff exponent. At \(\rho_k=r_k/a_k\le 0.20\), \(\gamma\ge 0.980\), and across all 88 schedules of main-text Fig.~3 at \(h=\pi\), numerical evaluation confirmed \(B_*(h)\ge 0.997\,\Psi(h)/8\) (verified via uniform grid enclosure with spacing \(\Delta b=\pi/65{,}536\) and second-derivative bound \(M=\sum_k n_k(s_k+s_k^2/2)\), bracketing \(B_*(\pi)\) to within \(1.52\times 10^{-7}\)).

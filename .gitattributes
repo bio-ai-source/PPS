@@ -1,0 +1,9 @@
+* text=auto eol=lf
+# Preserve submission data bytes and published checksums on every OS.
+reproduction/** -text
+*.xlsx binary
+*.pdf binary
+*.png binary
+*.zip binary
+*.gz binary
+*.npz binary

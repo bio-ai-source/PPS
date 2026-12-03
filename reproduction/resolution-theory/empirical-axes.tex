@@ -1,0 +1,15 @@
+\subsection{Angular tolerance margins on empirical visit axes}
+For empirical visit axes $\theta=(\theta_1,\dots,\theta_K)$ and candidate rate $u$, the minimal uniform angular tolerance rendering $u$ compatible with $\theta$ is
+\begin{equation}
+ m_\theta(u)=\min_{\phi\in[0,\pi)}\max_{1\le k\le K} d_\pi(\theta_k-\phi-ut_k)
+ =\frac{1}{2}\bigl\{\pi-G_\theta(u)\bigr\},
+ \label{eq:empirical-tol-radius}
+\end{equation}
+where $G_\theta(u)$ denotes the largest circular gap between adjacent offsets $(\theta_k-ut_k)\bmod\pi$ (including wraparound). Across candidate rates $(v,v+h,v-h)$, tolerances admitting the reference rate $v$ while excluding both rivals form the half-open interval
+\begin{equation}
+ \bigl[m_\theta(v),\,\min\{m_\theta(v+h),m_\theta(v-h)\}\bigr),
+ \label{eq:empirical-tol-interval}
+\end{equation}
+which is non-empty whenever its signed margin $M=\min\{m_\theta(v+h),m_\theta(v-h)\}-m_\theta(v)>0$ (with perturbations bounded by $\delta$ shifting $M$ by at most $2\delta$).
+
+Across all 179 held-out tracks (half~B) at the three shifted visits, $(m_\theta(v),m_\theta(v+h),m_\theta(v-h))$ equalled $(17.20\degrees,14.32\degrees,29.70\degrees)$ from frame~0 ($M=-2.88\degrees$, admitting the upper rival whenever the reference is admitted) versus $(3.22\degrees,12.21\degrees,15.72\degrees)$ from frame~6 ($M=+8.99\degrees$). Across all 26 window-by-split combinations, $m_\theta(v)$ spanned $10.01\degrees$--$17.20\degrees$ in the four windows starting at 0--5\,min and $1.59\degrees$--$7.99\degrees$ with $M>0$ across all 22 windows starting at 10--60\,min. Whole-track bootstrap resampling (10,000 draws) yielded $M>0$ in 44 draws from frame~0 versus 9,806 from frame~6. Pooled across all 42 window, split and cross-strata combinations, cases satisfying $m_\theta(v)<6.25\degrees$ (16 combinations) retained the reference and excluded $+60\degrees\,\mathrm{h}^{-1}$ in a median of 79.2\% of replays (range 34.5--86.5\%), compared with 10.4\% (range 0.00--33.5\%) across the 26 combinations with $m_\theta(v)\ge 6.25\degrees$ (Spearman $\rho=-0.91$; \path{resolution-theory/check_margin_outcomes.py}).

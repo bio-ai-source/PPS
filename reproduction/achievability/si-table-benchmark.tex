@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Calibrated profile-likelihood confidence sets in the four-visit benchmark ($\lambda=0.9$, $n=1{,}600$ cells per visit, 5,000 experiments, $\omega\sim\mathrm{Uniform}[-2\pi,2\pi]$). Coverage reports empirical inclusion of the true rate (with 95\% Wilson intervals); Localized reports the percentage of experiments excluding every rival rate at least $\pi/2$ from $\omega$; Large errors counts point-estimate errors $\ge\pi/2$; Mean length is in radians per unit time.}
+\label{tab:benchmark-sets}
+\begin{tabular}{lcccc}\toprule
+Schedule (interior visits, ticks of $1/24$) & Coverage (\%) & Localized (\%) & Large errors & Mean length\\\midrule
+Equal spacing $(8/24, 16/24)$ & 94.7 [94.0, 95.3] & 42.0 & 1{,}299 & 1.50\\
+Local Fisher information $(15/24, 17/24)$ & 95.0 [94.4, 95.6] & 28.2 & 973 & 2.05\\
+Unweighted window, short gap first $(4/24, 16/24)$ & 94.8 [94.2, 95.4] & 97.8 & 22 & 1.13\\
+Unweighted window, reflected $(8/24, 20/24)$ & 94.8 [94.1, 95.4] & 81.0 & 258 & 1.28\\
+Global $\kappa$ $(2/24, 4/24)$ & 94.9 [94.3, 95.5] & 76.7 & 147 & 1.78\\
+Targeted PPS $(8/24, 12/24)$ & 94.8 [94.1, 95.4] & 98.9 & 16 & 1.02\\
+\bottomrule\end{tabular}
+\end{table}

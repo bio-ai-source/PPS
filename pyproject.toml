@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ppsdesign"
+version = "1.1.0"
+description = "Plan visit times and cell budgets for destructive snapshot experiments on rotating populations (phase-profiled separation)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+ppsdesign = "ppsdesign.cli:main"
+
+[tool.setuptools]
+packages = ["ppsdesign", "ppsdesign.examples"]
+package-dir = {ppsdesign = "src/ppsdesign", "ppsdesign.examples" = "examples"}
+
+[tool.setuptools.package-data]
+"ppsdesign.examples" = ["*.csv"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

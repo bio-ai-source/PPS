@@ -1,0 +1,28 @@
+quantity,value
+G1/S landmark (published position),119.0
+reporter baseline (log10),0.5755432128906253
+reporter plateau (log10),2.993820965920257
+live: tracks,5546.0
+live: tracks with a G1 landmark,5546.0
+live: median cycle (h),18.666666666666668
+live: median G1 (h),5.75
+live: median G1/cycle,0.30930019220688443
+live: growth rate (1/h),0.03647713663450399
+live: doubling time ln2/lambda (h),19.002236592887947
+balanced growth: predicted share before the landmark,0.3798534121516657
+"sequenced, pulse plates: share before the landmark",0.40614780902550685
+"sequenced, chase plates: share before the landmark",0.8096446700507615
+era fraction at the landmark,0.3288806022938757
+"sequenced, Chase_0: share before the landmark",0.7956521739130434
+"sequenced, Chase_120: share before the landmark",0.8502772643253235
+"sequenced, Chase_240: share before the landmark",0.8132992327365729
+"sequenced, Chase_360: share before the landmark",0.8023952095808383
+"sequenced, Chase_60: share before the landmark",0.8279816513761468
+"sequenced, Chase_dmso: share before the landmark",0.698019801980198
+"sequenced, Pulse_120: share before the landmark",0.3799019607843137
+"sequenced, Pulse_15: share before the landmark",0.3054298642533937
+"sequenced, Pulse_180: share before the landmark",0.41
+"sequenced, Pulse_30: share before the landmark",0.4163763066202091
+"sequenced, Pulse_45: share before the landmark",0.4379432624113475
+"sequenced, Pulse_60: share before the landmark",0.48148148148148145
+"sequenced, Pulse_dmso: share before the landmark",0.4037735849056604
