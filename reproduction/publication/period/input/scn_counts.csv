@@ -1,0 +1,4 @@
+rule,ct,replays,localized,both
+Band PPS,14-42-54,1000,869,510
+Combined forecast,18-42-54,1000,946,826
+Best regular,26-38-50,1000,421,408

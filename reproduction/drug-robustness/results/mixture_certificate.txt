@@ -1,0 +1,7 @@
+Profile numbers are the archived decimal weights in prefix_allocation.csv.
+Times 30, 80, 90 minutes; total 72 cells; minimum 16 per time.
+Absolute rival gap 60 degrees/hour; angular tolerance zero.
+Unique best endpoint allocation [28, 16, 28].
+All mixtures covered by 1149 intervals.
+Selected worst score ratio in (1.07045385,1.07045386).
+Other 324 worst score ratios each below 1.06991821.

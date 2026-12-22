@@ -1,0 +1,451 @@
+budget,target,comparator,endpoint,left_only,right_only,difference,conditional_mcse
+300,Combined forecast,Joint forecast,reference,9,0,0.009,0.002987963843
+300,"Combined forecast, equal counts",Joint forecast,reference,9,0,0.009,0.002987963843
+300,Combined forecast,Joint forecast,named,38,146,-0.108,0.01313424945
+300,"Combined forecast, equal counts",Joint forecast,named,52,177,-0.125,0.01461467032
+300,Combined forecast,Joint forecast,localized_4,306,0,0.306,0.01458000606
+300,"Combined forecast, equal counts",Joint forecast,localized_4,321,0,0.321,0.01477082182
+300,Combined forecast,Joint forecast,localized_2,3,0,0.003,0.001730316154
+300,"Combined forecast, equal counts",Joint forecast,localized_2,2,0,0.002,0.001413505571
+300,Combined forecast,Joint forecast,named_and_localized_4,188,0,0.188,0.01236158602
+300,"Combined forecast, equal counts",Joint forecast,named_and_localized_4,183,0,0.183,0.0122335874
+300,Joint forecast,"Forecast, equal counts",reference,0,9,-0.009,0.002987963843
+300,Combined forecast,"Forecast, equal counts",reference,0,0,0,0
+300,"Combined forecast, equal counts","Forecast, equal counts",reference,0,0,0,0
+300,Joint forecast,"Forecast, equal counts",named,161,61,0.1,0.01456750535
+300,Combined forecast,"Forecast, equal counts",named,98,106,-0.008,0.0142877619
+300,"Combined forecast, equal counts","Forecast, equal counts",named,13,38,-0.025,0.007101086214
+300,Joint forecast,"Forecast, equal counts",localized_4,0,0,0,0
+300,Combined forecast,"Forecast, equal counts",localized_4,306,0,0.306,0.01458000606
+300,"Combined forecast, equal counts","Forecast, equal counts",localized_4,321,0,0.321,0.01477082182
+300,Joint forecast,"Forecast, equal counts",localized_2,0,0,0,0
+300,Combined forecast,"Forecast, equal counts",localized_2,3,0,0.003,0.001730316154
+300,"Combined forecast, equal counts","Forecast, equal counts",localized_2,2,0,0.002,0.001413505571
+300,Joint forecast,"Forecast, equal counts",named_and_localized_4,0,0,0,0
+300,Combined forecast,"Forecast, equal counts",named_and_localized_4,188,0,0.188,0.01236158602
+300,"Combined forecast, equal counts","Forecast, equal counts",named_and_localized_4,183,0,0.183,0.0122335874
+300,Joint forecast,"Forecast, restricted times",reference,0,0,0,0
+300,Combined forecast,"Forecast, restricted times",reference,9,0,0.009,0.002987963843
+300,"Combined forecast, equal counts","Forecast, restricted times",reference,9,0,0.009,0.002987963843
+300,Joint forecast,"Forecast, restricted times",named,0,0,0,0
+300,Combined forecast,"Forecast, restricted times",named,38,146,-0.108,0.01313424945
+300,"Combined forecast, equal counts","Forecast, restricted times",named,52,177,-0.125,0.01461467032
+300,Joint forecast,"Forecast, restricted times",localized_4,0,0,0,0
+300,Combined forecast,"Forecast, restricted times",localized_4,306,0,0.306,0.01458000606
+300,"Combined forecast, equal counts","Forecast, restricted times",localized_4,321,0,0.321,0.01477082182
+300,Joint forecast,"Forecast, restricted times",localized_2,0,0,0,0
+300,Combined forecast,"Forecast, restricted times",localized_2,3,0,0.003,0.001730316154
+300,"Combined forecast, equal counts","Forecast, restricted times",localized_2,2,0,0.002,0.001413505571
+300,Joint forecast,"Forecast, restricted times",named_and_localized_4,0,0,0,0
+300,Combined forecast,"Forecast, restricted times",named_and_localized_4,188,0,0.188,0.01236158602
+300,"Combined forecast, equal counts","Forecast, restricted times",named_and_localized_4,183,0,0.183,0.0122335874
+300,Joint forecast,"Forecast, first tie",reference,0,0,0,0
+300,Combined forecast,"Forecast, first tie",reference,9,0,0.009,0.002987963843
+300,"Combined forecast, equal counts","Forecast, first tie",reference,9,0,0.009,0.002987963843
+300,Joint forecast,"Forecast, first tie",named,0,0,0,0
+300,Combined forecast,"Forecast, first tie",named,38,146,-0.108,0.01313424945
+300,"Combined forecast, equal counts","Forecast, first tie",named,52,177,-0.125,0.01461467032
+300,Joint forecast,"Forecast, first tie",localized_4,0,0,0,0
+300,Combined forecast,"Forecast, first tie",localized_4,306,0,0.306,0.01458000606
+300,"Combined forecast, equal counts","Forecast, first tie",localized_4,321,0,0.321,0.01477082182
+300,Joint forecast,"Forecast, first tie",localized_2,0,0,0,0
+300,Combined forecast,"Forecast, first tie",localized_2,3,0,0.003,0.001730316154
+300,"Combined forecast, equal counts","Forecast, first tie",localized_2,2,0,0.002,0.001413505571
+300,Joint forecast,"Forecast, first tie",named_and_localized_4,0,0,0,0
+300,Combined forecast,"Forecast, first tie",named_and_localized_4,188,0,0.188,0.01236158602
+300,"Combined forecast, equal counts","Forecast, first tie",named_and_localized_4,183,0,0.183,0.0122335874
+300,Joint forecast,"Analytic PPS, joint",reference,0,8,-0.008,0.002818500301
+300,Combined forecast,"Analytic PPS, joint",reference,1,0,0.001,0.001
+300,"Combined forecast, equal counts","Analytic PPS, joint",reference,1,0,0.001,0.001
+300,Joint forecast,"Analytic PPS, joint",named,122,73,0.049,0.01388494839
+300,Combined forecast,"Analytic PPS, joint",named,10,69,-0.059,0.008694515202
+300,"Combined forecast, equal counts","Analytic PPS, joint",named,77,153,-0.076,0.01498160367
+300,Joint forecast,"Analytic PPS, joint",localized_4,0,0,0,0
+300,Combined forecast,"Analytic PPS, joint",localized_4,306,0,0.306,0.01458000606
+300,"Combined forecast, equal counts","Analytic PPS, joint",localized_4,321,0,0.321,0.01477082182
+300,Joint forecast,"Analytic PPS, joint",localized_2,0,0,0,0
+300,Combined forecast,"Analytic PPS, joint",localized_2,3,0,0.003,0.001730316154
+300,"Combined forecast, equal counts","Analytic PPS, joint",localized_2,2,0,0.002,0.001413505571
+300,Joint forecast,"Analytic PPS, joint",named_and_localized_4,0,0,0,0
+300,Combined forecast,"Analytic PPS, joint",named_and_localized_4,188,0,0.188,0.01236158602
+300,"Combined forecast, equal counts","Analytic PPS, joint",named_and_localized_4,183,0,0.183,0.0122335874
+300,Joint forecast,"Weighted window, joint",reference,1,9,-0.008,0.003153719383
+300,Combined forecast,"Weighted window, joint",reference,1,0,0.001,0.001
+300,"Combined forecast, equal counts","Weighted window, joint",reference,1,0,0.001,0.001
+300,Joint forecast,"Weighted window, joint",named,302,89,0.213,0.01860045636
+300,Combined forecast,"Weighted window, joint",named,215,110,0.105,0.01772820604
+300,"Combined forecast, equal counts","Weighted window, joint",named,176,88,0.088,0.01601600801
+300,Joint forecast,"Weighted window, joint",localized_4,0,0,0,0
+300,Combined forecast,"Weighted window, joint",localized_4,306,0,0.306,0.01458000606
+300,"Combined forecast, equal counts","Weighted window, joint",localized_4,321,0,0.321,0.01477082182
+300,Joint forecast,"Weighted window, joint",localized_2,0,0,0,0
+300,Combined forecast,"Weighted window, joint",localized_2,3,0,0.003,0.001730316154
+300,"Combined forecast, equal counts","Weighted window, joint",localized_2,2,0,0.002,0.001413505571
+300,Joint forecast,"Weighted window, joint",named_and_localized_4,0,0,0,0
+300,Combined forecast,"Weighted window, joint",named_and_localized_4,188,0,0.188,0.01236158602
+300,"Combined forecast, equal counts","Weighted window, joint",named_and_localized_4,183,0,0.183,0.0122335874
+300,Joint forecast,"Local Fisher, joint",reference,0,8,-0.008,0.002818500301
+300,Combined forecast,"Local Fisher, joint",reference,1,0,0.001,0.001
+300,"Combined forecast, equal counts","Local Fisher, joint",reference,1,0,0.001,0.001
+300,Joint forecast,"Local Fisher, joint",named,122,73,0.049,0.01388494839
+300,Combined forecast,"Local Fisher, joint",named,10,69,-0.059,0.008694515202
+300,"Combined forecast, equal counts","Local Fisher, joint",named,77,153,-0.076,0.01498160367
+300,Joint forecast,"Local Fisher, joint",localized_4,0,0,0,0
+300,Combined forecast,"Local Fisher, joint",localized_4,306,0,0.306,0.01458000606
+300,"Combined forecast, equal counts","Local Fisher, joint",localized_4,321,0,0.321,0.01477082182
+300,Joint forecast,"Local Fisher, joint",localized_2,0,0,0,0
+300,Combined forecast,"Local Fisher, joint",localized_2,3,0,0.003,0.001730316154
+300,"Combined forecast, equal counts","Local Fisher, joint",localized_2,2,0,0.002,0.001413505571
+300,Joint forecast,"Local Fisher, joint",named_and_localized_4,0,0,0,0
+300,Combined forecast,"Local Fisher, joint",named_and_localized_4,188,0,0.188,0.01236158602
+300,"Combined forecast, equal counts","Local Fisher, joint",named_and_localized_4,183,0,0.183,0.0122335874
+300,Joint forecast,"Named-rival PPS, equal counts",reference,1,8,-0.007,0.002993319221
+300,Combined forecast,"Named-rival PPS, equal counts",reference,2,0,0.002,0.001413505571
+300,"Combined forecast, equal counts","Named-rival PPS, equal counts",reference,2,0,0.002,0.001413505571
+300,Joint forecast,"Named-rival PPS, equal counts",named,179,55,0.124,0.01479333779
+300,Combined forecast,"Named-rival PPS, equal counts",named,115,99,0.016,0.0146273018
+300,"Combined forecast, equal counts","Named-rival PPS, equal counts",named,22,23,-0.001,0.006711485979
+300,Joint forecast,"Named-rival PPS, equal counts",localized_4,0,0,0,0
+300,Combined forecast,"Named-rival PPS, equal counts",localized_4,306,0,0.306,0.01458000606
+300,"Combined forecast, equal counts","Named-rival PPS, equal counts",localized_4,321,0,0.321,0.01477082182
+300,Joint forecast,"Named-rival PPS, equal counts",localized_2,0,0,0,0
+300,Combined forecast,"Named-rival PPS, equal counts",localized_2,3,0,0.003,0.001730316154
+300,"Combined forecast, equal counts","Named-rival PPS, equal counts",localized_2,2,0,0.002,0.001413505571
+300,Joint forecast,"Named-rival PPS, equal counts",named_and_localized_4,0,0,0,0
+300,Combined forecast,"Named-rival PPS, equal counts",named_and_localized_4,188,0,0.188,0.01236158602
+300,"Combined forecast, equal counts","Named-rival PPS, equal counts",named_and_localized_4,183,0,0.183,0.0122335874
+300,Joint forecast,"Weighted window, equal counts",reference,1,8,-0.007,0.002993319221
+300,Combined forecast,"Weighted window, equal counts",reference,2,0,0.002,0.001413505571
+300,"Combined forecast, equal counts","Weighted window, equal counts",reference,2,0,0.002,0.001413505571
+300,Joint forecast,"Weighted window, equal counts",named,300,71,0.229,0.01785715201
+300,Combined forecast,"Weighted window, equal counts",named,216,95,0.121,0.0172236946
+300,"Combined forecast, equal counts","Weighted window, equal counts",named,185,81,0.104,0.01598247288
+300,Joint forecast,"Weighted window, equal counts",localized_4,0,0,0,0
+300,Combined forecast,"Weighted window, equal counts",localized_4,306,0,0.306,0.01458000606
+300,"Combined forecast, equal counts","Weighted window, equal counts",localized_4,321,0,0.321,0.01477082182
+300,Joint forecast,"Weighted window, equal counts",localized_2,0,0,0,0
+300,Combined forecast,"Weighted window, equal counts",localized_2,3,0,0.003,0.001730316154
+300,"Combined forecast, equal counts","Weighted window, equal counts",localized_2,2,0,0.002,0.001413505571
+300,Joint forecast,"Weighted window, equal counts",named_and_localized_4,0,0,0,0
+300,Combined forecast,"Weighted window, equal counts",named_and_localized_4,188,0,0.188,0.01236158602
+300,"Combined forecast, equal counts","Weighted window, equal counts",named_and_localized_4,183,0,0.183,0.0122335874
+300,Joint forecast,Best equal spacing,reference,5,7,-0.002,0.003465257279
+300,Combined forecast,Best equal spacing,reference,7,0,0.007,0.002637794146
+300,"Combined forecast, equal counts",Best equal spacing,reference,7,0,0.007,0.002637794146
+300,Joint forecast,Best equal spacing,named,338,32,0.306,0.01663251757
+300,Combined forecast,Best equal spacing,named,248,50,0.198,0.01609518733
+300,"Combined forecast, equal counts",Best equal spacing,named,214,33,0.181,0.01464422936
+300,Joint forecast,Best equal spacing,localized_4,0,0,0,0
+300,Combined forecast,Best equal spacing,localized_4,306,0,0.306,0.01458000606
+300,"Combined forecast, equal counts",Best equal spacing,localized_4,321,0,0.321,0.01477082182
+300,Joint forecast,Best equal spacing,localized_2,0,0,0,0
+300,Combined forecast,Best equal spacing,localized_2,3,0,0.003,0.001730316154
+300,"Combined forecast, equal counts",Best equal spacing,localized_2,2,0,0.002,0.001413505571
+300,Joint forecast,Best equal spacing,named_and_localized_4,0,0,0,0
+300,Combined forecast,Best equal spacing,named_and_localized_4,188,0,0.188,0.01236158602
+300,"Combined forecast, equal counts",Best equal spacing,named_and_localized_4,183,0,0.183,0.0122335874
+300,Joint forecast,"Broad-band PPS, equal counts",reference,1,8,-0.007,0.002993319221
+300,Combined forecast,"Broad-band PPS, equal counts",reference,2,0,0.002,0.001413505571
+300,"Combined forecast, equal counts","Broad-band PPS, equal counts",reference,2,0,0.002,0.001413505571
+300,Joint forecast,"Broad-band PPS, equal counts",named,342,22,0.32,0.01618214639
+300,Combined forecast,"Broad-band PPS, equal counts",named,251,39,0.212,0.0156620976
+300,"Combined forecast, equal counts","Broad-band PPS, equal counts",named,221,26,0.195,0.01446320104
+300,Joint forecast,"Broad-band PPS, equal counts",localized_4,0,130,-0.13,0.01064016979
+300,Combined forecast,"Broad-band PPS, equal counts",localized_4,241,65,0.176,0.01659214571
+300,"Combined forecast, equal counts","Broad-band PPS, equal counts",localized_4,227,36,0.191,0.01505807909
+300,Joint forecast,"Broad-band PPS, equal counts",localized_2,0,1,-0.001,0.001
+300,Combined forecast,"Broad-band PPS, equal counts",localized_2,3,1,0.002,0.002
+300,"Combined forecast, equal counts","Broad-band PPS, equal counts",localized_2,2,1,0.001,0.001732628639
+300,Joint forecast,"Broad-band PPS, equal counts",named_and_localized_4,0,35,-0.035,0.005814534273
+300,Combined forecast,"Broad-band PPS, equal counts",named_and_localized_4,171,18,0.153,0.0128746556
+300,"Combined forecast, equal counts","Broad-band PPS, equal counts",named_and_localized_4,161,13,0.148,0.01233889169
+300,Joint forecast,Combined forecast,reference,0,9,-0.009,0.002987963843
+300,"Combined forecast, equal counts",Combined forecast,reference,0,0,0,0
+300,Joint forecast,Combined forecast,named,146,38,0.108,0.01313424945
+300,"Combined forecast, equal counts",Combined forecast,named,90,107,-0.017,0.01403238782
+300,Joint forecast,Combined forecast,localized_4,0,306,-0.306,0.01458000606
+300,"Combined forecast, equal counts",Combined forecast,localized_4,107,92,0.015,0.01410581348
+300,Joint forecast,Combined forecast,localized_2,0,3,-0.003,0.001730316154
+300,"Combined forecast, equal counts",Combined forecast,localized_2,2,3,-0.001,0.002236963121
+300,Joint forecast,Combined forecast,named_and_localized_4,0,188,-0.188,0.01236158602
+300,"Combined forecast, equal counts",Combined forecast,named_and_localized_4,65,70,-0.005,0.01162368746
+300,Joint forecast,"Combined forecast, equal counts",reference,0,9,-0.009,0.002987963843
+300,Combined forecast,"Combined forecast, equal counts",reference,0,0,0,0
+300,Joint forecast,"Combined forecast, equal counts",named,177,52,0.125,0.01461467032
+300,Combined forecast,"Combined forecast, equal counts",named,107,90,0.017,0.01403238782
+300,Joint forecast,"Combined forecast, equal counts",localized_4,0,321,-0.321,0.01477082182
+300,Combined forecast,"Combined forecast, equal counts",localized_4,92,107,-0.015,0.01410581348
+300,Joint forecast,"Combined forecast, equal counts",localized_2,0,2,-0.002,0.001413505571
+300,Combined forecast,"Combined forecast, equal counts",localized_2,3,2,0.001,0.002236963121
+300,Joint forecast,"Combined forecast, equal counts",named_and_localized_4,0,183,-0.183,0.0122335874
+300,Combined forecast,"Combined forecast, equal counts",named_and_localized_4,70,65,0.005,0.01162368746
+300,Joint forecast,"Combined forecast, restricted times",reference,0,8,-0.008,0.002818500301
+300,Combined forecast,"Combined forecast, restricted times",reference,1,0,0.001,0.001
+300,"Combined forecast, equal counts","Combined forecast, restricted times",reference,1,0,0.001,0.001
+300,Joint forecast,"Combined forecast, restricted times",named,357,11,0.346,0.01576491461
+300,Combined forecast,"Combined forecast, restricted times",named,263,25,0.238,0.01521800209
+300,"Combined forecast, equal counts","Combined forecast, restricted times",named,235,14,0.221,0.01415483519
+300,Joint forecast,"Combined forecast, restricted times",localized_4,0,123,-0.123,0.01039129342
+300,Combined forecast,"Combined forecast, restricted times",localized_4,250,67,0.183,0.0168462101
+300,"Combined forecast, equal counts","Combined forecast, restricted times",localized_4,239,41,0.198,0.01552536753
+300,Joint forecast,"Combined forecast, restricted times",localized_2,0,1,-0.001,0.001
+300,Combined forecast,"Combined forecast, restricted times",localized_2,3,1,0.002,0.002
+300,"Combined forecast, equal counts","Combined forecast, restricted times",localized_2,2,1,0.001,0.001732628639
+300,Joint forecast,"Combined forecast, restricted times",named_and_localized_4,0,23,-0.023,0.004742730595
+300,Combined forecast,"Combined forecast, restricted times",named_and_localized_4,180,15,0.165,0.01295928019
+300,"Combined forecast, equal counts","Combined forecast, restricted times",named_and_localized_4,168,8,0.16,0.01226990426
+300,Joint forecast,Combined analytic PPS,reference,0,9,-0.009,0.002987963843
+300,Combined forecast,Combined analytic PPS,reference,0,0,0,0
+300,"Combined forecast, equal counts",Combined analytic PPS,reference,0,0,0,0
+300,Joint forecast,Combined analytic PPS,named,179,18,0.161,0.01308626189
+300,Combined forecast,Combined analytic PPS,named,108,55,0.053,0.01266299141
+300,"Combined forecast, equal counts",Combined analytic PPS,named,70,34,0.036,0.01013936915
+300,Joint forecast,Combined analytic PPS,localized_4,0,285,-0.285,0.01428212096
+300,Combined forecast,Combined analytic PPS,localized_4,104,83,0.021,0.01366549471
+300,"Combined forecast, equal counts",Combined analytic PPS,localized_4,87,51,0.036,0.01169789899
+300,Joint forecast,Combined analytic PPS,localized_2,0,0,0,0
+300,Combined forecast,Combined analytic PPS,localized_2,3,0,0.003,0.001730316154
+300,"Combined forecast, equal counts",Combined analytic PPS,localized_2,2,0,0.002,0.001413505571
+300,Joint forecast,Combined analytic PPS,named_and_localized_4,0,169,-0.169,0.01185662598
+300,Combined forecast,Combined analytic PPS,named_and_localized_4,74,55,0.019,0.01134758863
+300,"Combined forecast, equal counts",Combined analytic PPS,named_and_localized_4,50,36,0.014,0.009267679855
+300,Joint forecast,Combined weighted window,reference,0,6,-0.006,0.002443352199
+300,Combined forecast,Combined weighted window,reference,3,0,0.003,0.001730316154
+300,"Combined forecast, equal counts",Combined weighted window,reference,3,0,0.003,0.001730316154
+300,Joint forecast,Combined weighted window,named,374,4,0.37,0.01553516467
+300,Combined forecast,Combined weighted window,named,272,10,0.262,0.01461401962
+300,"Combined forecast, equal counts",Combined weighted window,named,249,4,0.245,0.01389849518
+300,Joint forecast,Combined weighted window,localized_4,0,61,-0.061,0.007572076092
+300,Combined forecast,Combined weighted window,localized_4,280,35,0.245,0.01597592658
+300,"Combined forecast, equal counts",Combined weighted window,localized_4,278,18,0.26,0.01512047052
+300,Joint forecast,Combined weighted window,localized_2,0,0,0,0
+300,Combined forecast,Combined weighted window,localized_2,3,0,0.003,0.001730316154
+300,"Combined forecast, equal counts",Combined weighted window,localized_2,2,0,0.002,0.001413505571
+300,Joint forecast,Combined weighted window,named_and_localized_4,0,11,-0.011,0.003299983317
+300,Combined forecast,Combined weighted window,named_and_localized_4,185,8,0.177,0.01272135342
+300,"Combined forecast, equal counts",Combined weighted window,named_and_localized_4,175,3,0.172,0.01218870644
+600,Combined forecast,Joint forecast,reference,6,0,0.006,0.002443352199
+600,"Combined forecast, equal counts",Joint forecast,reference,6,0,0.006,0.002443352199
+600,Combined forecast,Joint forecast,named,6,173,-0.167,0.0122988724
+600,"Combined forecast, equal counts",Joint forecast,named,102,98,0.004,0.01414864602
+600,Combined forecast,Joint forecast,localized_4,839,0,0.839,0.0116281647
+600,"Combined forecast, equal counts",Joint forecast,localized_4,946,0,0.946,0.007150883521
+600,Combined forecast,Joint forecast,localized_2,60,0,0.06,0.007513751157
+600,"Combined forecast, equal counts",Joint forecast,localized_2,121,0,0.121,0.01031821038
+600,Combined forecast,Joint forecast,named_and_localized_4,669,0,0.669,0.01488827259
+600,"Combined forecast, equal counts",Joint forecast,named_and_localized_4,826,0,0.826,0.01199449323
+600,Joint forecast,"Forecast, equal counts",reference,0,6,-0.006,0.002443352199
+600,Combined forecast,"Forecast, equal counts",reference,0,0,0,0
+600,"Combined forecast, equal counts","Forecast, equal counts",reference,0,0,0,0
+600,Joint forecast,"Forecast, equal counts",named,71,112,-0.041,0.01347221216
+600,Combined forecast,"Forecast, equal counts",named,22,230,-0.208,0.01445492805
+600,"Combined forecast, equal counts","Forecast, equal counts",named,7,44,-0.037,0.007048452361
+600,Joint forecast,"Forecast, equal counts",localized_4,0,0,0,0
+600,Combined forecast,"Forecast, equal counts",localized_4,839,0,0.839,0.0116281647
+600,"Combined forecast, equal counts","Forecast, equal counts",localized_4,946,0,0.946,0.007150883521
+600,Joint forecast,"Forecast, equal counts",localized_2,0,0,0,0
+600,Combined forecast,"Forecast, equal counts",localized_2,60,0,0.06,0.007513751157
+600,"Combined forecast, equal counts","Forecast, equal counts",localized_2,121,0,0.121,0.01031821038
+600,Joint forecast,"Forecast, equal counts",named_and_localized_4,0,0,0,0
+600,Combined forecast,"Forecast, equal counts",named_and_localized_4,669,0,0.669,0.01488827259
+600,"Combined forecast, equal counts","Forecast, equal counts",named_and_localized_4,826,0,0.826,0.01199449323
+600,Joint forecast,"Forecast, restricted times",reference,0,0,0,0
+600,Combined forecast,"Forecast, restricted times",reference,6,0,0.006,0.002443352199
+600,"Combined forecast, equal counts","Forecast, restricted times",reference,6,0,0.006,0.002443352199
+600,Joint forecast,"Forecast, restricted times",named,0,0,0,0
+600,Combined forecast,"Forecast, restricted times",named,6,173,-0.167,0.0122988724
+600,"Combined forecast, equal counts","Forecast, restricted times",named,102,98,0.004,0.01414864602
+600,Joint forecast,"Forecast, restricted times",localized_4,0,0,0,0
+600,Combined forecast,"Forecast, restricted times",localized_4,839,0,0.839,0.0116281647
+600,"Combined forecast, equal counts","Forecast, restricted times",localized_4,946,0,0.946,0.007150883521
+600,Joint forecast,"Forecast, restricted times",localized_2,0,0,0,0
+600,Combined forecast,"Forecast, restricted times",localized_2,60,0,0.06,0.007513751157
+600,"Combined forecast, equal counts","Forecast, restricted times",localized_2,121,0,0.121,0.01031821038
+600,Joint forecast,"Forecast, restricted times",named_and_localized_4,0,0,0,0
+600,Combined forecast,"Forecast, restricted times",named_and_localized_4,669,0,0.669,0.01488827259
+600,"Combined forecast, equal counts","Forecast, restricted times",named_and_localized_4,826,0,0.826,0.01199449323
+600,Joint forecast,"Forecast, first tie",reference,0,0,0,0
+600,Combined forecast,"Forecast, first tie",reference,6,0,0.006,0.002443352199
+600,"Combined forecast, equal counts","Forecast, first tie",reference,6,0,0.006,0.002443352199
+600,Joint forecast,"Forecast, first tie",named,0,0,0,0
+600,Combined forecast,"Forecast, first tie",named,6,173,-0.167,0.0122988724
+600,"Combined forecast, equal counts","Forecast, first tie",named,102,98,0.004,0.01414864602
+600,Joint forecast,"Forecast, first tie",localized_4,0,0,0,0
+600,Combined forecast,"Forecast, first tie",localized_4,839,0,0.839,0.0116281647
+600,"Combined forecast, equal counts","Forecast, first tie",localized_4,946,0,0.946,0.007150883521
+600,Joint forecast,"Forecast, first tie",localized_2,0,0,0,0
+600,Combined forecast,"Forecast, first tie",localized_2,60,0,0.06,0.007513751157
+600,"Combined forecast, equal counts","Forecast, first tie",localized_2,121,0,0.121,0.01031821038
+600,Joint forecast,"Forecast, first tie",named_and_localized_4,0,0,0,0
+600,Combined forecast,"Forecast, first tie",named_and_localized_4,669,0,0.669,0.01488827259
+600,"Combined forecast, equal counts","Forecast, first tie",named_and_localized_4,826,0,0.826,0.01199449323
+600,Joint forecast,"Analytic PPS, joint",reference,3,6,-0.003,0.003
+600,Combined forecast,"Analytic PPS, joint",reference,3,0,0.003,0.001730316154
+600,"Combined forecast, equal counts","Analytic PPS, joint",reference,3,0,0.003,0.001730316154
+600,Joint forecast,"Analytic PPS, joint",named,37,85,-0.048,0.0109460411
+600,Combined forecast,"Analytic PPS, joint",named,4,219,-0.215,0.01330232882
+600,"Combined forecast, equal counts","Analytic PPS, joint",named,72,116,-0.044,0.01364735323
+600,Joint forecast,"Analytic PPS, joint",localized_4,0,0,0,0
+600,Combined forecast,"Analytic PPS, joint",localized_4,839,0,0.839,0.0116281647
+600,"Combined forecast, equal counts","Analytic PPS, joint",localized_4,946,0,0.946,0.007150883521
+600,Joint forecast,"Analytic PPS, joint",localized_2,0,0,0,0
+600,Combined forecast,"Analytic PPS, joint",localized_2,60,0,0.06,0.007513751157
+600,"Combined forecast, equal counts","Analytic PPS, joint",localized_2,121,0,0.121,0.01031821038
+600,Joint forecast,"Analytic PPS, joint",named_and_localized_4,0,0,0,0
+600,Combined forecast,"Analytic PPS, joint",named_and_localized_4,669,0,0.669,0.01488827259
+600,"Combined forecast, equal counts","Analytic PPS, joint",named_and_localized_4,826,0,0.826,0.01199449323
+600,Joint forecast,"Weighted window, joint",reference,8,6,0.002,0.003742994792
+600,Combined forecast,"Weighted window, joint",reference,8,0,0.008,0.002818500301
+600,"Combined forecast, equal counts","Weighted window, joint",reference,8,0,0.008,0.002818500301
+600,Joint forecast,"Weighted window, joint",named,154,104,0.05,0.01599236555
+600,Combined forecast,"Weighted window, joint",named,119,236,-0.117,0.01848384843
+600,"Combined forecast, equal counts","Weighted window, joint",named,161,107,0.054,0.01628954724
+600,Joint forecast,"Weighted window, joint",localized_4,0,0,0,0
+600,Combined forecast,"Weighted window, joint",localized_4,839,0,0.839,0.0116281647
+600,"Combined forecast, equal counts","Weighted window, joint",localized_4,946,0,0.946,0.007150883521
+600,Joint forecast,"Weighted window, joint",localized_2,0,0,0,0
+600,Combined forecast,"Weighted window, joint",localized_2,60,0,0.06,0.007513751157
+600,"Combined forecast, equal counts","Weighted window, joint",localized_2,121,0,0.121,0.01031821038
+600,Joint forecast,"Weighted window, joint",named_and_localized_4,0,0,0,0
+600,Combined forecast,"Weighted window, joint",named_and_localized_4,669,0,0.669,0.01488827259
+600,"Combined forecast, equal counts","Weighted window, joint",named_and_localized_4,826,0,0.826,0.01199449323
+600,Joint forecast,"Local Fisher, joint",reference,3,6,-0.003,0.003
+600,Combined forecast,"Local Fisher, joint",reference,3,0,0.003,0.001730316154
+600,"Combined forecast, equal counts","Local Fisher, joint",reference,3,0,0.003,0.001730316154
+600,Joint forecast,"Local Fisher, joint",named,37,85,-0.048,0.0109460411
+600,Combined forecast,"Local Fisher, joint",named,4,219,-0.215,0.01330232882
+600,"Combined forecast, equal counts","Local Fisher, joint",named,72,116,-0.044,0.01364735323
+600,Joint forecast,"Local Fisher, joint",localized_4,0,0,0,0
+600,Combined forecast,"Local Fisher, joint",localized_4,839,0,0.839,0.0116281647
+600,"Combined forecast, equal counts","Local Fisher, joint",localized_4,946,0,0.946,0.007150883521
+600,Joint forecast,"Local Fisher, joint",localized_2,0,0,0,0
+600,Combined forecast,"Local Fisher, joint",localized_2,60,0,0.06,0.007513751157
+600,"Combined forecast, equal counts","Local Fisher, joint",localized_2,121,0,0.121,0.01031821038
+600,Joint forecast,"Local Fisher, joint",named_and_localized_4,0,0,0,0
+600,Combined forecast,"Local Fisher, joint",named_and_localized_4,669,0,0.669,0.01488827259
+600,"Combined forecast, equal counts","Local Fisher, joint",named_and_localized_4,826,0,0.826,0.01199449323
+600,Joint forecast,"Named-rival PPS, equal counts",reference,2,6,-0.004,0.002827011141
+600,Combined forecast,"Named-rival PPS, equal counts",reference,2,0,0.002,0.001413505571
+600,"Combined forecast, equal counts","Named-rival PPS, equal counts",reference,2,0,0.002,0.001413505571
+600,Joint forecast,"Named-rival PPS, equal counts",named,57,108,-0.051,0.0127499632
+600,Combined forecast,"Named-rival PPS, equal counts",named,25,243,-0.218,0.01485586405
+600,"Combined forecast, equal counts","Named-rival PPS, equal counts",named,17,64,-0.047,0.008880871009
+600,Joint forecast,"Named-rival PPS, equal counts",localized_4,0,0,0,0
+600,Combined forecast,"Named-rival PPS, equal counts",localized_4,839,0,0.839,0.0116281647
+600,"Combined forecast, equal counts","Named-rival PPS, equal counts",localized_4,946,0,0.946,0.007150883521
+600,Joint forecast,"Named-rival PPS, equal counts",localized_2,0,0,0,0
+600,Combined forecast,"Named-rival PPS, equal counts",localized_2,60,0,0.06,0.007513751157
+600,"Combined forecast, equal counts","Named-rival PPS, equal counts",localized_2,121,0,0.121,0.01031821038
+600,Joint forecast,"Named-rival PPS, equal counts",named_and_localized_4,0,0,0,0
+600,Combined forecast,"Named-rival PPS, equal counts",named_and_localized_4,669,0,0.669,0.01488827259
+600,"Combined forecast, equal counts","Named-rival PPS, equal counts",named_and_localized_4,826,0,0.826,0.01199449323
+600,Joint forecast,"Weighted window, equal counts",reference,7,6,0.001,0.003607216657
+600,Combined forecast,"Weighted window, equal counts",reference,7,0,0.007,0.002637794146
+600,"Combined forecast, equal counts","Weighted window, equal counts",reference,7,0,0.007,0.002637794146
+600,Joint forecast,"Weighted window, equal counts",named,182,99,0.083,0.01656458226
+600,Combined forecast,"Weighted window, equal counts",named,147,231,-0.084,0.01926954372
+600,"Combined forecast, equal counts","Weighted window, equal counts",named,187,100,0.087,0.01672455413
+600,Joint forecast,"Weighted window, equal counts",localized_4,0,0,0,0
+600,Combined forecast,"Weighted window, equal counts",localized_4,839,0,0.839,0.0116281647
+600,"Combined forecast, equal counts","Weighted window, equal counts",localized_4,946,0,0.946,0.007150883521
+600,Joint forecast,"Weighted window, equal counts",localized_2,0,0,0,0
+600,Combined forecast,"Weighted window, equal counts",localized_2,60,0,0.06,0.007513751157
+600,"Combined forecast, equal counts","Weighted window, equal counts",localized_2,121,0,0.121,0.01031821038
+600,Joint forecast,"Weighted window, equal counts",named_and_localized_4,0,0,0,0
+600,Combined forecast,"Weighted window, equal counts",named_and_localized_4,669,0,0.669,0.01488827259
+600,"Combined forecast, equal counts","Weighted window, equal counts",named_and_localized_4,826,0,0.826,0.01199449323
+600,Joint forecast,Best equal spacing,reference,7,5,0.002,0.003465257279
+600,Combined forecast,Best equal spacing,reference,8,0,0.008,0.002818500301
+600,"Combined forecast, equal counts",Best equal spacing,reference,8,0,0.008,0.002818500301
+600,Joint forecast,Best equal spacing,named,241,79,0.162,0.01714788763
+600,Combined forecast,Best equal spacing,named,191,196,-0.005,0.01968152338
+600,"Combined forecast, equal counts",Best equal spacing,named,250,84,0.166,0.01751430132
+600,Joint forecast,Best equal spacing,localized_4,0,0,0,0
+600,Combined forecast,Best equal spacing,localized_4,839,0,0.839,0.0116281647
+600,"Combined forecast, equal counts",Best equal spacing,localized_4,946,0,0.946,0.007150883521
+600,Joint forecast,Best equal spacing,localized_2,0,0,0,0
+600,Combined forecast,Best equal spacing,localized_2,60,0,0.06,0.007513751157
+600,"Combined forecast, equal counts",Best equal spacing,localized_2,121,0,0.121,0.01031821038
+600,Joint forecast,Best equal spacing,named_and_localized_4,0,0,0,0
+600,Combined forecast,Best equal spacing,named_and_localized_4,669,0,0.669,0.01488827259
+600,"Combined forecast, equal counts",Best equal spacing,named_and_localized_4,826,0,0.826,0.01199449323
+600,Joint forecast,"Broad-band PPS, equal counts",reference,2,6,-0.004,0.002827011141
+600,Combined forecast,"Broad-band PPS, equal counts",reference,2,0,0.002,0.001413505571
+600,"Combined forecast, equal counts","Broad-band PPS, equal counts",reference,2,0,0.002,0.001413505571
+600,Joint forecast,"Broad-band PPS, equal counts",named,347,42,0.305,0.01721253239
+600,Combined forecast,"Broad-band PPS, equal counts",named,290,152,0.138,0.02057618476
+600,"Combined forecast, equal counts","Broad-band PPS, equal counts",named,373,64,0.309,0.01848947973
+600,Joint forecast,"Broad-band PPS, equal counts",localized_4,0,869,-0.869,0.01067487484
+600,Combined forecast,"Broad-band PPS, equal counts",localized_4,114,144,-0.03,0.01604236134
+600,"Combined forecast, equal counts","Broad-band PPS, equal counts",localized_4,107,30,0.077,0.01145435298
+600,Joint forecast,"Broad-band PPS, equal counts",localized_2,0,11,-0.011,0.003299983317
+600,Combined forecast,"Broad-band PPS, equal counts",localized_2,59,10,0.049,0.008164904511
+600,"Combined forecast, equal counts","Broad-band PPS, equal counts",localized_2,116,6,0.11,0.01048856568
+600,Joint forecast,"Broad-band PPS, equal counts",named_and_localized_4,0,510,-0.51,0.01581613575
+600,Combined forecast,"Broad-band PPS, equal counts",named_and_localized_4,304,145,0.159,0.02059473581
+600,"Combined forecast, equal counts","Broad-band PPS, equal counts",named_and_localized_4,376,60,0.316,0.01834340428
+600,Joint forecast,Combined forecast,reference,0,6,-0.006,0.002443352199
+600,"Combined forecast, equal counts",Combined forecast,reference,0,0,0,0
+600,Joint forecast,Combined forecast,named,173,6,0.167,0.0122988724
+600,"Combined forecast, equal counts",Combined forecast,named,202,31,0.171,0.01428156024
+600,Joint forecast,Combined forecast,localized_4,0,839,-0.839,0.0116281647
+600,"Combined forecast, equal counts",Combined forecast,localized_4,129,22,0.107,0.01181908163
+600,Joint forecast,Combined forecast,localized_2,0,60,-0.06,0.007513751157
+600,"Combined forecast, equal counts",Combined forecast,localized_2,82,21,0.061,0.009968870467
+600,Joint forecast,Combined forecast,named_and_localized_4,0,669,-0.669,0.01488827259
+600,"Combined forecast, equal counts",Combined forecast,named_and_localized_4,199,42,0.157,0.01471623483
+600,Joint forecast,"Combined forecast, equal counts",reference,0,6,-0.006,0.002443352199
+600,Combined forecast,"Combined forecast, equal counts",reference,0,0,0,0
+600,Joint forecast,"Combined forecast, equal counts",named,98,102,-0.004,0.01414864602
+600,Combined forecast,"Combined forecast, equal counts",named,31,202,-0.171,0.01428156024
+600,Joint forecast,"Combined forecast, equal counts",localized_4,0,946,-0.946,0.007150883521
+600,Combined forecast,"Combined forecast, equal counts",localized_4,22,129,-0.107,0.01181908163
+600,Joint forecast,"Combined forecast, equal counts",localized_2,0,121,-0.121,0.01031821038
+600,Combined forecast,"Combined forecast, equal counts",localized_2,21,82,-0.061,0.009968870467
+600,Joint forecast,"Combined forecast, equal counts",named_and_localized_4,0,826,-0.826,0.01199449323
+600,Combined forecast,"Combined forecast, equal counts",named_and_localized_4,42,199,-0.157,0.01471623483
+600,Joint forecast,"Combined forecast, restricted times",reference,2,6,-0.004,0.002827011141
+600,Combined forecast,"Combined forecast, restricted times",reference,2,0,0.002,0.001413505571
+600,"Combined forecast, equal counts","Combined forecast, restricted times",reference,2,0,0.002,0.001413505571
+600,Joint forecast,"Combined forecast, restricted times",named,458,21,0.437,0.01697996818
+600,Combined forecast,"Combined forecast, restricted times",named,379,109,0.27,0.02038419769
+600,"Combined forecast, equal counts","Combined forecast, restricted times",named,482,41,0.441,0.01813416245
+600,Joint forecast,"Combined forecast, restricted times",localized_4,0,814,-0.814,0.01231079021
+600,Combined forecast,"Combined forecast, restricted times",localized_4,158,133,0.025,0.01704891978
+600,"Combined forecast, equal counts","Combined forecast, restricted times",localized_4,166,34,0.132,0.01351882979
+600,Joint forecast,"Combined forecast, restricted times",localized_2,0,12,-0.012,0.003444977194
+600,Combined forecast,"Combined forecast, restricted times",localized_2,57,9,0.048,0.007984970868
+600,"Combined forecast, equal counts","Combined forecast, restricted times",localized_2,116,7,0.109,0.01054657434
+600,Joint forecast,"Combined forecast, restricted times",named_and_localized_4,0,394,-0.394,0.01545972196
+600,Combined forecast,"Combined forecast, restricted times",named_and_localized_4,382,107,0.275,0.02034179905
+600,"Combined forecast, equal counts","Combined forecast, restricted times",named_and_localized_4,475,43,0.432,0.01821284458
+600,Joint forecast,Combined analytic PPS,reference,0,6,-0.006,0.002443352199
+600,Combined forecast,Combined analytic PPS,reference,0,0,0,0
+600,"Combined forecast, equal counts",Combined analytic PPS,reference,0,0,0,0
+600,Joint forecast,Combined analytic PPS,named,144,58,0.086,0.01395703403
+600,Combined forecast,Combined analytic PPS,named,43,124,-0.081,0.01267278973
+600,"Combined forecast, equal counts",Combined analytic PPS,named,114,24,0.09,0.01140307108
+600,Joint forecast,Combined analytic PPS,localized_4,0,913,-0.913,0.008916866631
+600,Combined forecast,Combined analytic PPS,localized_4,17,91,-0.074,0.01013048008
+600,"Combined forecast, equal counts",Combined analytic PPS,localized_4,51,18,0.033,0.008244936566
+600,Joint forecast,Combined analytic PPS,localized_2,0,86,-0.086,0.008870325963
+600,Combined forecast,Combined analytic PPS,localized_2,28,54,-0.026,0.009022494411
+600,"Combined forecast, equal counts",Combined analytic PPS,localized_2,47,12,0.035,0.007604790124
+600,Joint forecast,Combined analytic PPS,named_and_localized_4,0,747,-0.747,0.01375427861
+600,Combined forecast,Combined analytic PPS,named_and_localized_4,45,123,-0.078,0.01273098889
+600,"Combined forecast, equal counts",Combined analytic PPS,named_and_localized_4,114,35,0.079,0.01195415835
+600,Joint forecast,Combined weighted window,reference,3,6,-0.003,0.003
+600,Combined forecast,Combined weighted window,reference,3,0,0.003,0.001730316154
+600,"Combined forecast, equal counts",Combined weighted window,reference,3,0,0.003,0.001730316154
+600,Joint forecast,Combined weighted window,named,622,9,0.613,0.01598394465
+600,Combined forecast,Combined weighted window,named,505,59,0.446,0.01911673219
+600,"Combined forecast, equal counts",Combined weighted window,named,640,23,0.617,0.01681052032
+600,Joint forecast,Combined weighted window,localized_4,0,624,-0.624,0.01532510551
+600,Combined forecast,Combined weighted window,localized_4,321,106,0.215,0.01952322095
+600,"Combined forecast, equal counts",Combined weighted window,localized_4,351,29,0.322,0.0166310731
+600,Joint forecast,Combined weighted window,localized_2,0,3,-0.003,0.001730316154
+600,Combined forecast,Combined weighted window,localized_2,59,2,0.057,0.007603210428
+600,"Combined forecast, equal counts",Combined weighted window,localized_2,120,2,0.118,0.01040116264
+600,Joint forecast,Combined weighted window,named_and_localized_4,0,211,-0.211,0.01290913032
+600,Combined forecast,Combined weighted window,named_and_localized_4,513,55,0.458,0.01893659406
+600,"Combined forecast, equal counts",Combined weighted window,named_and_localized_4,636,21,0.615,0.01670491108

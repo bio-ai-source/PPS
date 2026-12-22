@@ -1,0 +1,6 @@
+subset,measure,count,of,fraction
+all included,equally spaced,15,35,0.42857142857142855
+all included,repeated step,4,35,0.11428571428571428
+all included,geometric,3,35,0.08571428571428572
+all included,irregular,13,35,0.37142857142857144
+all included,equal or repeated step,19,35,0.5428571428571428

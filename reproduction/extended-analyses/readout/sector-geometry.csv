@@ -1,0 +1,385 @@
+scheme,held_out,readout,sector,test_cells,axis_tangent_gap_deg,anisotropy
+plate ID,plate01,PCA,2,29,14.7796495,0.121317267
+plate ID,plate01,PCA,3,66,32.4979197,0.500994304
+plate ID,plate01,PCA,4,119,76.071795,0.568484075
+plate ID,plate01,PCA,5,39,1.30849583,0.925686627
+plate ID,plate01,PCA,6,21,3.49297029,0.662991845
+plate ID,plate01,PCA,7,32,70.5803168,0.522016001
+plate ID,plate01,PCA,8,56,64.8265806,0.260978741
+plate ID,plate01,PCA,9,21,65.6885472,0.0994471515
+plate ID,plate01,PCA,10,17,7.09030456,0.402373989
+plate ID,plate01,PCA,11,15,16.5768825,0.732223543
+plate ID,plate01,PCA,12,22,79.3637557,0.655128577
+plate ID,plate01,gene-set means,2,29,27.8531584,0.255868185
+plate ID,plate01,gene-set means,3,66,31.4313021,0.532194701
+plate ID,plate01,gene-set means,4,119,75.4049266,0.579095248
+plate ID,plate01,gene-set means,5,39,0.140342873,0.92459032
+plate ID,plate01,gene-set means,6,21,5.18504683,0.683923703
+plate ID,plate01,gene-set means,7,32,81.1179893,0.599632941
+plate ID,plate01,gene-set means,8,56,87.0681338,0.261188947
+plate ID,plate01,gene-set means,9,21,60.1679753,0.35572362
+plate ID,plate01,gene-set means,10,17,8.02798692,0.333439653
+plate ID,plate01,gene-set means,11,15,19.012995,0.705870482
+plate ID,plate01,gene-set means,12,22,80.3224195,0.642503175
+plate ID,plate01,index-sort FUCCI,2,29,26.2619282,0.213458647
+plate ID,plate01,index-sort FUCCI,3,66,73.254079,0.415842061
+plate ID,plate01,index-sort FUCCI,4,119,78.4058124,0.369454766
+plate ID,plate01,index-sort FUCCI,5,39,58.7164447,0.55052408
+plate ID,plate01,index-sort FUCCI,6,21,84.1326869,0.473262562
+plate ID,plate01,index-sort FUCCI,7,32,74.337562,0.207193383
+plate ID,plate01,index-sort FUCCI,8,56,79.8335447,0.395276483
+plate ID,plate01,index-sort FUCCI,9,21,51.4766647,0.448549987
+plate ID,plate01,index-sort FUCCI,10,17,57.7631748,0.0794563056
+plate ID,plate01,index-sort FUCCI,11,15,5.49479202,0.65273488
+plate ID,plate01,index-sort FUCCI,12,22,86.9446955,0.492663977
+plate ID,plate02,PCA,2,23,1.15924879,0.512757271
+plate ID,plate02,PCA,3,42,33.0196544,0.286216718
+plate ID,plate02,PCA,4,51,84.0319675,0.795910337
+plate ID,plate02,PCA,6,16,4.55751649,0.460304285
+plate ID,plate02,PCA,7,36,71.2489611,0.34720833
+plate ID,plate02,PCA,8,34,75.5017367,0.442716053
+plate ID,plate02,PCA,9,21,6.37918409,0.0973169805
+plate ID,plate02,gene-set means,2,23,13.0414821,0.405686345
+plate ID,plate02,gene-set means,3,42,41.0266556,0.393675268
+plate ID,plate02,gene-set means,4,51,83.8124263,0.809274007
+plate ID,plate02,gene-set means,6,16,20.8575874,0.480787875
+plate ID,plate02,gene-set means,7,36,80.5362598,0.514283006
+plate ID,plate02,gene-set means,8,34,88.9220485,0.452541418
+plate ID,plate02,gene-set means,9,21,41.8712092,0.183541221
+plate ID,plate02,index-sort FUCCI,2,23,16.7993724,0.244977193
+plate ID,plate02,index-sort FUCCI,3,42,57.0774788,0.306677097
+plate ID,plate02,index-sort FUCCI,4,51,74.8723424,0.289294946
+plate ID,plate02,index-sort FUCCI,6,16,12.8985833,0.243348771
+plate ID,plate02,index-sort FUCCI,7,36,80.4076226,0.435704194
+plate ID,plate02,index-sort FUCCI,8,34,88.6309294,0.498625417
+plate ID,plate02,index-sort FUCCI,9,21,53.8505881,0.135576832
+plate ID,plate03,PCA,2,43,18.8006402,0.48153136
+plate ID,plate03,PCA,3,46,26.8994409,0.367303788
+plate ID,plate03,PCA,4,128,78.2469418,0.792465055
+plate ID,plate03,PCA,5,43,5.03452752,0.757840998
+plate ID,plate03,PCA,6,22,8.0683089,0.773218401
+plate ID,plate03,PCA,7,42,61.1997577,0.623538066
+plate ID,plate03,PCA,8,46,89.7138089,0.324506434
+plate ID,plate03,PCA,9,19,69.2838858,0.486714305
+plate ID,plate03,PCA,10,17,26.1838829,0.548956215
+plate ID,plate03,PCA,11,23,8.32575345,0.489692291
+plate ID,plate03,PCA,12,24,83.2720804,0.764064164
+plate ID,plate03,gene-set means,2,43,23.2099485,0.504174373
+plate ID,plate03,gene-set means,3,46,27.6364842,0.410336466
+plate ID,plate03,gene-set means,4,128,76.9230751,0.806850171
+plate ID,plate03,gene-set means,5,43,5.37657935,0.787562879
+plate ID,plate03,gene-set means,6,22,13.5509942,0.799667972
+plate ID,plate03,gene-set means,7,42,71.4026666,0.639620844
+plate ID,plate03,gene-set means,8,46,72.6936314,0.368717534
+plate ID,plate03,gene-set means,9,19,76.6667049,0.510540955
+plate ID,plate03,gene-set means,10,17,33.8690531,0.521081345
+plate ID,plate03,gene-set means,11,23,13.327365,0.504383444
+plate ID,plate03,gene-set means,12,24,83.7703595,0.689321369
+plate ID,plate03,index-sort FUCCI,2,43,61.6101398,0.349374282
+plate ID,plate03,index-sort FUCCI,3,46,78.7508919,0.190138149
+plate ID,plate03,index-sort FUCCI,4,128,66.2079813,0.341307903
+plate ID,plate03,index-sort FUCCI,5,43,73.9183982,0.611471193
+plate ID,plate03,index-sort FUCCI,6,22,83.3336725,0.390775382
+plate ID,plate03,index-sort FUCCI,7,42,74.8011424,0.281052095
+plate ID,plate03,index-sort FUCCI,8,46,73.3242523,0.207216522
+plate ID,plate03,index-sort FUCCI,9,19,87.1828122,0.173080059
+plate ID,plate03,index-sort FUCCI,10,17,81.519988,0.312020002
+plate ID,plate03,index-sort FUCCI,11,23,10.024533,0.138844464
+plate ID,plate03,index-sort FUCCI,12,24,88.2226108,0.591554809
+plate ID,plate04,PCA,2,46,7.19575243,0.680584955
+plate ID,plate04,PCA,3,72,34.2090407,0.506799077
+plate ID,plate04,PCA,4,124,79.9421286,0.809187961
+plate ID,plate04,PCA,5,59,3.632266,0.909838551
+plate ID,plate04,PCA,6,27,0.965303634,0.345622208
+plate ID,plate04,PCA,7,44,59.3992216,0.310808855
+plate ID,plate04,PCA,8,62,85.7257365,0.367238983
+plate ID,plate04,PCA,9,26,70.7738941,0.353050407
+plate ID,plate04,PCA,11,19,11.3321023,0.746003069
+plate ID,plate04,PCA,12,31,77.0397954,0.547440565
+plate ID,plate04,gene-set means,2,46,8.88944986,0.648386726
+plate ID,plate04,gene-set means,3,72,35.4873253,0.571306384
+plate ID,plate04,gene-set means,4,124,79.9239655,0.837708795
+plate ID,plate04,gene-set means,5,59,4.0414688,0.918840918
+plate ID,plate04,gene-set means,6,27,12.6797447,0.346898726
+plate ID,plate04,gene-set means,7,44,74.2153292,0.379739741
+plate ID,plate04,gene-set means,8,62,77.9595823,0.50806068
+plate ID,plate04,gene-set means,9,26,81.429426,0.295916992
+plate ID,plate04,gene-set means,11,19,18.4591534,0.623919568
+plate ID,plate04,gene-set means,12,31,88.5678712,0.360019057
+plate ID,plate04,index-sort FUCCI,2,46,15.5685031,0.0856329147
+plate ID,plate04,index-sort FUCCI,3,72,75.9905825,0.529087408
+plate ID,plate04,index-sort FUCCI,4,124,83.3521264,0.199216124
+plate ID,plate04,index-sort FUCCI,5,59,40.4196495,0.316485034
+plate ID,plate04,index-sort FUCCI,6,27,89.5701097,0.376885918
+plate ID,plate04,index-sort FUCCI,7,44,62.6610086,0.372494691
+plate ID,plate04,index-sort FUCCI,8,62,76.7098106,0.493194356
+plate ID,plate04,index-sort FUCCI,9,26,70.4286088,0.519447057
+plate ID,plate04,index-sort FUCCI,11,19,80.8310615,0.168505949
+plate ID,plate04,index-sort FUCCI,12,31,88.2198618,0.422562565
+plate ID,plate05,PCA,2,32,13.9644916,0.61240368
+plate ID,plate05,PCA,3,55,37.5968825,0.443576551
+plate ID,plate05,PCA,4,97,76.872624,0.72887971
+plate ID,plate05,PCA,5,28,3.27723767,0.939533975
+plate ID,plate05,PCA,6,22,5.57187791,0.677230754
+plate ID,plate05,PCA,7,29,85.2613068,0.169715395
+plate ID,plate05,PCA,8,41,49.1234583,0.176122354
+plate ID,plate05,PCA,9,26,86.7804431,0.308584204
+plate ID,plate05,PCA,11,25,0.699634447,0.813882959
+plate ID,plate05,PCA,12,19,72.3154022,0.707949465
+plate ID,plate05,gene-set means,2,32,21.1773727,0.599718777
+plate ID,plate05,gene-set means,3,55,35.02665,0.506671597
+plate ID,plate05,gene-set means,4,97,77.3212812,0.72586531
+plate ID,plate05,gene-set means,5,28,2.87651311,0.914944
+plate ID,plate05,gene-set means,6,22,11.5073261,0.636072762
+plate ID,plate05,gene-set means,7,29,74.3898483,0.348054407
+plate ID,plate05,gene-set means,8,41,75.8547819,0.117066431
+plate ID,plate05,gene-set means,9,26,79.6745978,0.376744473
+plate ID,plate05,gene-set means,11,25,4.79523604,0.726685242
+plate ID,plate05,gene-set means,12,19,74.0384179,0.685267412
+plate ID,plate05,index-sort FUCCI,2,32,18.976922,0.253242983
+plate ID,plate05,index-sort FUCCI,3,55,61.4081687,0.347891616
+plate ID,plate05,index-sort FUCCI,4,97,68.1607976,0.501794263
+plate ID,plate05,index-sort FUCCI,5,28,68.0903908,0.531103614
+plate ID,plate05,index-sort FUCCI,6,22,84.7951365,0.261598215
+plate ID,plate05,index-sort FUCCI,7,29,60.22402,0.219948037
+plate ID,plate05,index-sort FUCCI,8,41,73.7769214,0.343392694
+plate ID,plate05,index-sort FUCCI,9,26,59.3180835,0.464554445
+plate ID,plate05,index-sort FUCCI,11,25,50.6242022,0.244714271
+plate ID,plate05,index-sort FUCCI,12,19,48.1286508,0.459984201
+plate ID,plate06,PCA,2,39,6.70800184,0.592447345
+plate ID,plate06,PCA,3,76,43.5776481,0.386428733
+plate ID,plate06,PCA,4,135,76.1330466,0.848039615
+plate ID,plate06,PCA,5,66,4.01928368,0.931826376
+plate ID,plate06,PCA,6,25,6.98810127,0.455808411
+plate ID,plate06,PCA,7,64,47.9782518,0.416293581
+plate ID,plate06,PCA,8,69,25.4594271,0.222181497
+plate ID,plate06,PCA,9,23,35.9409543,0.0392483602
+plate ID,plate06,PCA,10,17,4.64243877,0.777810269
+plate ID,plate06,PCA,11,25,4.64896458,0.856001037
+plate ID,plate06,PCA,12,27,77.3537954,0.69809362
+plate ID,plate06,gene-set means,2,39,12.6299029,0.527751858
+plate ID,plate06,gene-set means,3,76,45.2891766,0.469547032
+plate ID,plate06,gene-set means,4,135,76.424045,0.846664182
+plate ID,plate06,gene-set means,5,66,4.70486276,0.933609634
+plate ID,plate06,gene-set means,6,25,13.3954052,0.603898992
+plate ID,plate06,gene-set means,7,64,69.7123165,0.438882973
+plate ID,plate06,gene-set means,8,69,70.720524,0.00465738298
+plate ID,plate06,gene-set means,9,23,58.3880745,0.228298364
+plate ID,plate06,gene-set means,10,17,7.46173469,0.72367739
+plate ID,plate06,gene-set means,11,25,7.67922667,0.698068227
+plate ID,plate06,gene-set means,12,27,88.1356185,0.563235455
+plate ID,plate06,index-sort FUCCI,2,39,8.54594263,0.113486478
+plate ID,plate06,index-sort FUCCI,3,76,70.8367697,0.406217926
+plate ID,plate06,index-sort FUCCI,4,135,89.7602493,0.269936703
+plate ID,plate06,index-sort FUCCI,5,66,58.4148336,0.359296285
+plate ID,plate06,index-sort FUCCI,6,25,78.2640857,0.314690643
+plate ID,plate06,index-sort FUCCI,7,64,70.9426464,0.308671907
+plate ID,plate06,index-sort FUCCI,8,69,77.7373076,0.468656835
+plate ID,plate06,index-sort FUCCI,9,23,63.7147958,0.335881131
+plate ID,plate06,index-sort FUCCI,10,17,31.3481751,0.447401662
+plate ID,plate06,index-sort FUCCI,11,25,20.1485623,0.261242506
+plate ID,plate06,index-sort FUCCI,12,27,1.21725199,0.0348988027
+plate ID,plate07,PCA,2,49,5.75535167,0.576387899
+plate ID,plate07,PCA,3,93,27.2682452,0.557455586
+plate ID,plate07,PCA,4,151,79.6308766,0.797459198
+plate ID,plate07,PCA,5,76,0.308717759,0.908300978
+plate ID,plate07,PCA,6,23,5.07940349,0.71127529
+plate ID,plate07,PCA,7,49,49.513462,0.375151802
+plate ID,plate07,PCA,8,70,12.010762,0.117034616
+plate ID,plate07,PCA,11,29,0.719142351,0.779976537
+plate ID,plate07,PCA,12,30,84.227706,0.569544241
+plate ID,plate07,gene-set means,2,49,6.55539167,0.612325499
+plate ID,plate07,gene-set means,3,93,28.8848972,0.568308558
+plate ID,plate07,gene-set means,4,151,78.4640988,0.816506651
+plate ID,plate07,gene-set means,5,76,1.20389233,0.897703424
+plate ID,plate07,gene-set means,6,23,6.19813227,0.690605924
+plate ID,plate07,gene-set means,7,49,74.0306188,0.34666409
+plate ID,plate07,gene-set means,8,70,42.8048746,0.211927259
+plate ID,plate07,gene-set means,11,29,2.66323662,0.697483152
+plate ID,plate07,gene-set means,12,30,84.2150239,0.450373692
+plate ID,plate07,index-sort FUCCI,2,49,62.5432376,0.130962556
+plate ID,plate07,index-sort FUCCI,3,93,73.8030509,0.531407861
+plate ID,plate07,index-sort FUCCI,4,151,79.9478708,0.378858343
+plate ID,plate07,index-sort FUCCI,5,76,52.0875517,0.454193459
+plate ID,plate07,index-sort FUCCI,6,23,88.4823081,0.439668408
+plate ID,plate07,index-sort FUCCI,7,49,87.7869804,0.155940669
+plate ID,plate07,index-sort FUCCI,8,70,78.0376951,0.337802249
+plate ID,plate07,index-sort FUCCI,11,29,50.8286225,0.238522758
+plate ID,plate07,index-sort FUCCI,12,30,52.3989022,0.227662805
+plate ID,plate08,PCA,2,47,3.85256527,0.610012245
+plate ID,plate08,PCA,3,83,35.9521459,0.466436598
+plate ID,plate08,PCA,4,180,77.1893788,0.767449283
+plate ID,plate08,PCA,5,58,2.64437553,0.888939828
+plate ID,plate08,PCA,6,32,17.5086366,0.421649487
+plate ID,plate08,PCA,7,54,49.0423579,0.32216112
+plate ID,plate08,PCA,8,88,85.1895696,0.175315628
+plate ID,plate08,PCA,9,27,29.1194634,0.330083537
+plate ID,plate08,PCA,11,40,6.89261591,0.760289194
+plate ID,plate08,PCA,12,27,88.2834354,0.773656384
+plate ID,plate08,gene-set means,2,47,7.6388716,0.61722202
+plate ID,plate08,gene-set means,3,83,39.7157398,0.432488369
+plate ID,plate08,gene-set means,4,180,75.9401415,0.792776351
+plate ID,plate08,gene-set means,5,58,3.13428773,0.894123837
+plate ID,plate08,gene-set means,6,32,19.2513338,0.461213754
+plate ID,plate08,gene-set means,7,54,75.6983147,0.341244401
+plate ID,plate08,gene-set means,8,88,68.0601519,0.338175346
+plate ID,plate08,gene-set means,9,27,39.8458734,0.430639842
+plate ID,plate08,gene-set means,11,40,9.37669731,0.644108597
+plate ID,plate08,gene-set means,12,27,89.7819323,0.762916769
+plate ID,plate08,index-sort FUCCI,2,47,63.9412796,0.294370269
+plate ID,plate08,index-sort FUCCI,3,83,69.880623,0.516471878
+plate ID,plate08,index-sort FUCCI,4,180,78.6993176,0.287943354
+plate ID,plate08,index-sort FUCCI,5,58,59.5928121,0.503475736
+plate ID,plate08,index-sort FUCCI,6,32,39.7419633,0.181664298
+plate ID,plate08,index-sort FUCCI,7,54,64.8796938,0.420507333
+plate ID,plate08,index-sort FUCCI,8,88,80.0974185,0.471548511
+plate ID,plate08,index-sort FUCCI,9,27,63.2791927,0.407027971
+plate ID,plate08,index-sort FUCCI,11,40,28.5275165,0.315027982
+plate ID,plate08,index-sort FUCCI,12,27,85.7057106,0.506489393
+plate ID,plate09,PCA,2,38,14.9603479,0.707063596
+plate ID,plate09,PCA,3,69,45.3972563,0.408125669
+plate ID,plate09,PCA,4,152,79.1521907,0.767833753
+plate ID,plate09,PCA,5,50,5.6410337,0.939415612
+plate ID,plate09,PCA,6,18,7.07597709,0.495255946
+plate ID,plate09,PCA,7,45,64.8867223,0.364357584
+plate ID,plate09,PCA,8,64,58.8056874,0.27636384
+plate ID,plate09,PCA,9,31,16.2401712,0.124503137
+plate ID,plate09,PCA,10,21,20.6107835,0.810815829
+plate ID,plate09,PCA,11,22,10.8864372,0.571873544
+plate ID,plate09,PCA,12,22,79.4792517,0.608716459
+plate ID,plate09,gene-set means,2,38,15.6678548,0.639393404
+plate ID,plate09,gene-set means,3,69,42.9412533,0.483622177
+plate ID,plate09,gene-set means,4,152,79.9082949,0.765757797
+plate ID,plate09,gene-set means,5,50,5.03291669,0.935301794
+plate ID,plate09,gene-set means,6,18,14.5737393,0.370138962
+plate ID,plate09,gene-set means,7,45,87.3439053,0.485067741
+plate ID,plate09,gene-set means,8,64,82.4211207,0.203785654
+plate ID,plate09,gene-set means,9,31,48.5811711,0.330363346
+plate ID,plate09,gene-set means,10,21,27.2467558,0.737839018
+plate ID,plate09,gene-set means,11,22,10.2099283,0.508833984
+plate ID,plate09,gene-set means,12,22,89.4088508,0.505026581
+plate ID,plate09,index-sort FUCCI,2,38,29.3469759,0.0784911814
+plate ID,plate09,index-sort FUCCI,3,69,72.1241935,0.636138029
+plate ID,plate09,index-sort FUCCI,4,152,79.6238521,0.366077804
+plate ID,plate09,index-sort FUCCI,5,50,76.5750195,0.221706573
+plate ID,plate09,index-sort FUCCI,6,18,48.9419937,0.28364761
+plate ID,plate09,index-sort FUCCI,7,45,77.3572609,0.426294607
+plate ID,plate09,index-sort FUCCI,8,64,84.8389916,0.413789448
+plate ID,plate09,index-sort FUCCI,9,31,61.2194486,0.30570179
+plate ID,plate09,index-sort FUCCI,10,21,59.4002455,0.234714638
+plate ID,plate09,index-sort FUCCI,11,22,77.2247952,0.428159208
+plate ID,plate09,index-sort FUCCI,12,22,78.1127906,0.228603041
+plate ID,plate10,PCA,2,34,20.361166,0.47054523
+plate ID,plate10,PCA,3,62,32.0707888,0.526551371
+plate ID,plate10,PCA,4,119,76.0456484,0.761160273
+plate ID,plate10,PCA,5,20,0.0115082519,0.625015419
+plate ID,plate10,PCA,6,25,9.14340583,0.734193912
+plate ID,plate10,PCA,7,44,42.966703,0.530288769
+plate ID,plate10,PCA,8,65,61.9785193,0.329780787
+plate ID,plate10,PCA,9,34,77.0334975,0.361595801
+plate ID,plate10,PCA,10,16,87.7601193,0.155661917
+plate ID,plate10,PCA,11,20,14.0820084,0.599949825
+plate ID,plate10,gene-set means,2,34,22.3006347,0.535582948
+plate ID,plate10,gene-set means,3,62,33.6326959,0.584463887
+plate ID,plate10,gene-set means,4,119,75.3772941,0.77001079
+plate ID,plate10,gene-set means,5,20,1.86017691,0.656400296
+plate ID,plate10,gene-set means,6,25,10.0032848,0.721143609
+plate ID,plate10,gene-set means,7,44,59.7268619,0.474890475
+plate ID,plate10,gene-set means,8,65,85.0046497,0.252584248
+plate ID,plate10,gene-set means,9,34,67.0482506,0.499154459
+plate ID,plate10,gene-set means,10,16,67.2613726,0.207596648
+plate ID,plate10,gene-set means,11,20,22.2206027,0.561651594
+plate ID,plate10,index-sort FUCCI,2,34,59.9872873,0.0899050482
+plate ID,plate10,index-sort FUCCI,3,62,75.4232498,0.60669443
+plate ID,plate10,index-sort FUCCI,4,119,63.9075543,0.201626477
+plate ID,plate10,index-sort FUCCI,5,20,40.8374706,0.2165064
+plate ID,plate10,index-sort FUCCI,6,25,80.3331743,0.335142744
+plate ID,plate10,index-sort FUCCI,7,44,76.6372628,0.559984261
+plate ID,plate10,index-sort FUCCI,8,65,88.3413432,0.500170898
+plate ID,plate10,index-sort FUCCI,9,34,80.4331127,0.358360167
+plate ID,plate10,index-sort FUCCI,10,16,43.938367,0.321016136
+plate ID,plate10,index-sort FUCCI,11,20,15.2867572,0.329565259
+plate ID,plate11,PCA,2,27,1.1382142,0.785302876
+plate ID,plate11,PCA,3,46,5.82087882,0.360424955
+plate ID,plate11,PCA,4,72,76.5708905,0.486346665
+plate ID,plate11,PCA,5,30,10.3217648,0.832548469
+plate ID,plate11,gene-set means,2,27,2.58015689,0.700567483
+plate ID,plate11,gene-set means,3,46,11.2585323,0.256957638
+plate ID,plate11,gene-set means,4,72,81.137436,0.578048216
+plate ID,plate11,gene-set means,5,30,9.01367264,0.832420289
+plate ID,plate11,index-sort FUCCI,2,27,39.7945573,0.196949009
+plate ID,plate11,index-sort FUCCI,3,46,77.0122457,0.527103095
+plate ID,plate11,index-sort FUCCI,4,72,89.1699596,0.337701832
+plate ID,plate11,index-sort FUCCI,5,30,68.3384064,0.33815986
+plate ID,plate12,PCA,2,22,5.01335177,0.804458024
+plate ID,plate12,PCA,3,49,17.7971085,0.313494794
+plate ID,plate12,PCA,4,93,72.6340332,0.393512793
+plate ID,plate12,PCA,5,28,11.0850963,0.93693388
+plate ID,plate12,gene-set means,2,22,7.74015942,0.769219932
+plate ID,plate12,gene-set means,3,49,27.4250541,0.311115612
+plate ID,plate12,gene-set means,4,93,77.7796499,0.44279409
+plate ID,plate12,gene-set means,5,28,11.9140609,0.953022878
+plate ID,plate12,index-sort FUCCI,2,22,36.129006,0.266933211
+plate ID,plate12,index-sort FUCCI,3,49,68.6844717,0.463905507
+plate ID,plate12,index-sort FUCCI,4,93,86.6801988,0.403889299
+plate ID,plate12,index-sort FUCCI,5,28,48.1913906,0.486861155
+protocol transfer,pulse,PCA,1,55,25.4539947,0.435335348
+protocol transfer,pulse,PCA,2,226,7.68211763,0.385020253
+protocol transfer,pulse,PCA,3,362,52.0696186,0.301061806
+protocol transfer,pulse,PCA,4,509,84.2133018,0.776388271
+protocol transfer,pulse,PCA,6,209,4.45383868,0.464176033
+protocol transfer,pulse,PCA,8,515,85.6580015,0.30409967
+protocol transfer,pulse,PCA,10,114,3.42689682,0.375117205
+protocol transfer,pulse,PCA,12,173,86.3999158,0.492096433
+protocol transfer,pulse,gene-set means,1,55,14.1537482,0.280213534
+protocol transfer,pulse,gene-set means,2,226,17.4067626,0.335791662
+protocol transfer,pulse,gene-set means,3,362,52.8890599,0.419361866
+protocol transfer,pulse,gene-set means,4,509,79.6283291,0.813366357
+protocol transfer,pulse,gene-set means,6,209,8.6618827,0.572643546
+protocol transfer,pulse,gene-set means,8,515,74.0723147,0.435514794
+protocol transfer,pulse,gene-set means,10,114,11.0979236,0.303047298
+protocol transfer,pulse,gene-set means,12,173,84.0365216,0.350311169
+protocol transfer,pulse,index-sort FUCCI,1,55,14.0609017,0.474239683
+protocol transfer,pulse,index-sort FUCCI,2,226,27.2386692,0.239704927
+protocol transfer,pulse,index-sort FUCCI,3,362,63.6920683,0.42454924
+protocol transfer,pulse,index-sort FUCCI,4,509,75.1681854,0.382177741
+protocol transfer,pulse,index-sort FUCCI,6,209,88.2995821,0.281930584
+protocol transfer,pulse,index-sort FUCCI,8,515,86.2527191,0.442237264
+protocol transfer,pulse,index-sort FUCCI,10,114,45.2680128,0.130259789
+protocol transfer,pulse,index-sort FUCCI,12,173,85.8531154,0.469034893
+protocol transfer,chase,PCA,1,60,18.3611947,0.585951691
+protocol transfer,chase,PCA,2,203,6.90676752,0.786391709
+protocol transfer,chase,PCA,3,397,14.3678984,0.500499051
+protocol transfer,chase,PCA,4,912,38.2542514,0.526284093
+protocol transfer,chase,PCA,5,383,10.0452137,0.786466792
+protocol transfer,chase,PCA,6,29,37.0487546,0.877522954
+protocol transfer,chase,PCA,7,53,66.5143002,0.657740566
+protocol transfer,chase,PCA,8,97,47.1875201,0.320844324
+protocol transfer,chase,PCA,9,69,62.8911088,0.495569224
+protocol transfer,chase,PCA,10,39,17.1494734,0.562203025
+protocol transfer,chase,PCA,11,53,17.5745558,0.781695145
+protocol transfer,chase,PCA,12,69,84.2199333,0.626075806
+protocol transfer,chase,gene-set means,1,60,9.28662433,0.445326515
+protocol transfer,chase,gene-set means,2,203,12.6702599,0.7199892
+protocol transfer,chase,gene-set means,3,397,21.9907834,0.474961296
+protocol transfer,chase,gene-set means,4,912,40.9373987,0.605358227
+protocol transfer,chase,gene-set means,5,383,8.03138299,0.816503142
+protocol transfer,chase,gene-set means,6,29,44.2422497,0.8866294
+protocol transfer,chase,gene-set means,7,53,77.8033683,0.714505952
+protocol transfer,chase,gene-set means,8,97,75.1294483,0.260187365
+protocol transfer,chase,gene-set means,9,69,69.6549511,0.434171221
+protocol transfer,chase,gene-set means,10,39,22.7387737,0.502962256
+protocol transfer,chase,gene-set means,11,53,22.8294532,0.776352663
+protocol transfer,chase,gene-set means,12,69,85.5707684,0.639990884
+protocol transfer,chase,index-sort FUCCI,1,60,79.1854331,0.19454743
+protocol transfer,chase,index-sort FUCCI,2,203,6.59200331,0.0469244887
+protocol transfer,chase,index-sort FUCCI,3,397,64.6316937,0.394374871
+protocol transfer,chase,index-sort FUCCI,4,912,82.54177,0.322475396
+protocol transfer,chase,index-sort FUCCI,5,383,59.4515447,0.366052733
+protocol transfer,chase,index-sort FUCCI,6,29,88.0232174,0.404723966
+protocol transfer,chase,index-sort FUCCI,7,53,76.9636146,0.572662549
+protocol transfer,chase,index-sort FUCCI,8,97,87.5601039,0.39812161
+protocol transfer,chase,index-sort FUCCI,9,69,71.8406703,0.431753648
+protocol transfer,chase,index-sort FUCCI,10,39,68.0031753,0.173997033
+protocol transfer,chase,index-sort FUCCI,11,53,53.2344211,0.0909628671
+protocol transfer,chase,index-sort FUCCI,12,69,62.3642767,0.55739704

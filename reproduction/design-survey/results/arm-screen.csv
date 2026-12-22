@@ -1,0 +1,312 @@
+accession,decision,total_GSM,assay_GSM,mixed_series,candidate_arms,children,title
+GSE251652,No complete arm with three distinct times,8,8,0,0,,ERα mediated gene state switching regulates the extent of the single-cell estrogen response [scRNA-seq]
+GSE242144,No complete arm with three distinct times,10,10,0,0,,A time course of jellyfish metagenesis
+GSE230085,No complete arm with three distinct times,19,19,0,0,,"scRNA-seq of mouse 3,5-diethoxycarbonyl-1,4-dihydrocollidine (DDC) induced liver injury model"
+GSE286357,No complete arm with three distinct times,35,35,0,0,,Transcriptional regulation of temporal dynamics in human neurogenesis and neuronal maturation [scRNA-seq]
+GSE285570,No complete arm with three distinct times,50,50,0,0,,Transcriptional regulation of temporal dynamics in human neurogenesis and neuronal maturation [RNA-seq]
+GSE271578,Included,12,12,0,2,,Kinetical scRNAseq Analysis Reveals Immune Mechanisms Underlying Hindered Lung Recovery following Influenza Virus Infection in Aged Hosts
+GSE306714,No complete arm with three distinct times,3,3,0,0,,Advancing Lung Tissue Engineering Through the Discovery of Factors that Control Alveolar Epithelial Cell Fate (snRNA-seq from recellularized scaffolds)
+GSE267256,Bulk named in series title,17,0,1,0,,Bulk RNA-seq analysis reveals the crucial role of Collagen triplex helix repeat containing-1 (Cthrc1) cardiac fibroblasts for ventricular remodeling after myocardial infarction
+GSE261428,No complete arm with three distinct times,2,2,0,0,,Single cell RNA-seq analysis reveals the crucial role of Collagen triplex helix repeat containing-1 (Cthrc1) cardiac fibroblasts for ventricular remodeling after myocardial infarction
+GSE250516,Included,8,8,0,1,,IAF scRNA seq
+GSE301342,No complete arm with three distinct times,2,1,0,0,,Heterogeneity and Homogeneity in Treg responses to Interleukin-2 [scRNA-seq: IL2/JES6-1 timecourse]
+GSE305979,No sample-level single-cell RNA library evidence,34,0,0,0,,"Perturbational single-cell RNA-seq time course of CD34+ HSPC megakaryocyte differentiation with CMO multiplexing (Days 0–7, 1 uM compounds)"
+GSE305370,Included,80,40,0,2,,"Multimodal Single-Cell Integration Across Time, Individuals, and Batches"
+GSE296547,No sample-level single-cell RNA library evidence,2,0,0,0,,Hypoxia promotes airway differentiation in the human lung epithelium  [scRNAseq_hypoxia_AT2]
+GSE281535,No complete arm with three distinct times,48,48,0,0,,BrainSTEM: A multi-resolution fetal brain atlas to assess the fidelity of human midbrain cultures
+GSE277829,No assay evidence in series title or design,53,0,0,0,,KANSL3 directs transcriptional programs essential for hepatic metabolism and differentiation [RNA-seq]
+GSE255880,No complete arm with three distinct times,4,4,0,0,,Time series single-nuclei RNA sequencing experiments of the early stages of Arabidopsis flower development
+GSE288914,SuperSeries,170,12,0,1,GSE288865 GSE288867 GSE288869 GSE288871 GSE288873 GSE288875 GSE288912,A Scheduler for Rhythmic Gene Expression
+GSE295942,No assay evidence in series title or design,96,0,1,0,,Multimodal blood based profiling reveals insights into mechanisms of immunotherapy resistance
+GSE301961,No complete arm with three distinct times,30,10,0,0,,Pan organ and time course analysis of T cells in acute LCMV (armstrong) infection (day 60) [I40]
+GSE301271,No complete arm with three distinct times,30,10,0,0,,Pan organ and time course analysis of T cells in acute LCMV (armstrong) infection (day 7) [I36]
+GSE273089,No sample-level single-cell RNA library evidence,4,0,0,0,,Hypoxia promotes airway differentiation in the human lung epithelium
+GSE289042,No assay evidence in series title or design,28,0,0,0,,Drought Recovery in Plants Triggers a Cell-State Specific Immune Activation [RNA-seq]
+GSE220277,No complete arm with three distinct times,14,14,0,0,,Drought Recovery in Plants Triggers a Cell-State Specific Immune Activation [snRNA-Seq]
+GSE302850,No assay evidence in series title or design,5,0,0,0,,Time-Series Multi-Omics Identifies ZG16 as a Prognostic Immunoregulatory Driver of Colitis-associated Colon Cancer Development and Checkpoint Blockade Response
+GSE302686,No complete arm with three distinct times,3,3,0,0,,"Notch, β-catenin and MAPK signaling segregate endoderm and mesoderm in the diploblast Nematostella vectensis"
+GSE263763,SuperSeries,175,0,0,0,GSE263758 GSE263759 GSE263760 GSE263761,Integrated time-series analysis and high-content CRISPR screening delineate the dynamics of macrophage immune regulation
+GSE263761,No sample-level single-cell RNA library evidence,27,0,0,0,,Integrated time-series analysis and high-content CRISPR screening delineate the dynamics of macrophage immune regulation [CROP-seq KO150]
+GSE263760,No sample-level single-cell RNA library evidence,6,0,0,0,,Integrated time-series analysis and high-content CRISPR screening delineate the dynamics of macrophage immune regulation [CROP-seq KO15]
+GSE243254,No assay evidence in series title or design,20,0,0,0,,Addressing human astrogliosis in a human iPSC-derived 3D CNS model
+GSE227320,No complete arm with three distinct times,16,8,0,0,,Time course single-cell RNA-seq and single-cell ATAC-seq data from mESCs treated with retinoic acid
+GSE191188,No complete arm with three distinct times,5,5,0,0,,Droplet-based RNA sequencing of single cells from injured and regenerating skeletal muscles of young and aged mice
+GSE298892,No assay evidence in series title or design,4,0,1,0,,Generation of cellular diversity through temporal patterning of radial glia during mouse corticogenesis II
+GSE298355,No complete arm with three distinct times,10,10,0,0,,Single-cell RNA-seq reveals that lack of cell-to-cell communication impairs p53 activation
+GSE296691,No complete arm with three distinct times,4,4,0,0,,Sequential emergence and contraction of epithelial subtypes in the prenatal human choroid plexus revealed by a stem cell model
+GSE297097,SuperSeries,1053,351,0,18,GSE281719 GSE283941 GSE301271 GSE301960 GSE301961 GSE307874 GSE307876 GSE337460 GSE311344 GSE330911 GSE343913 GSE330896 GSE330985 GSE347307 GSE347401 GSE347435 GSE347450 GSE347456 GSE347592 GSE347606 GSE347607 GSE347608 GSE347618 GSE347703 GSE347791 GSE347792 GSE347793 GSE347795 GSE347794 GSE347796 GSE347935 GSE347937 GSE347939 GSE347938 GSE347941 GSE347940,The ImmgenT Open-Source project
+GSE294534,No complete arm with three distinct times,6,6,0,0,,Single-cell and spatiotemporal profile of ovulation in the mouse ovary
+GSE287852,No complete arm with three distinct times,1,1,0,0,,"Iterative transcription factor screening enables rapid generation of microglia-like cells from human iPSC -Single cell transcriptome timecourse analysis of TFiMGLs after SCF-MCI  (SPI1, FLI1, CEBPA, CEBPB, IRF8, and Mef2C) induction."
+GSE179357,No complete arm with three distinct times,139,33,0,0,,Single cell landscape of transdifferentiation using chemical components
+GSE271619,No complete arm with three distinct times,12,12,0,0,,A novel Induced-recurrence PDX model recapitulates epi-genomic features of Glioblastoma recurrence [scRNA-seq]
+GSE267785,No complete arm with three distinct times,23,23,0,0,,Insulin-like growth factor 2 (IGF2) as a driving force of exponential expansion in neonatal thymus
+GSE242033,No assay evidence in series title or design,24,0,0,0,,SETD3 regulates endoderm differentiation of mouse embryonic stem cells through its effect on the canonical Wnt signaling pathway activity
+GSE287797,No complete arm with three distinct times,12,12,0,0,,Temporal Evolution of Fibroblast Responses Following Salivary Gland Ductal Ligation Injury
+GSE288624,No sample-level single-cell RNA library evidence,12,0,1,0,,Wild-Type vs ORAI 1/2/3 TKO_Pathogenic Th17 cells_ 6h vs 24h
+GSE255865,No sample-level single-cell RNA library evidence,11,0,1,0,,RNA-seq profiles of various developmental stages and systematic nuclear hormone receptor (NHR) gene knockdowns in C. elegans
+GSE255108,No assay evidence in series title or design,64,24,0,0,,Targeting CDK7 function in the RNA Polymerase II transcription cycle in inflammatory arthritis
+GSE287051,No complete arm with three distinct times,2,2,0,0,,Transcriptomic characterisation of transitioning cell types in the skin of Atlantic salmon
+GSE285508,No complete arm with three distinct times,36,36,0,0,,A Vulnerable Subtype of Dopaminergic Neurons Drives Early Motor Deficits in Parkinson’s Disease
+GSE223845,No complete arm with three distinct times,3,3,0,0,,Single-cell transcriptomic profiling of dermal leukocytes
+GSE283763,No complete arm with three distinct times,15,15,0,0,,scRNAseq gene expression profile of zebrafish jaw joint cells after complete resection of the synovial jaw joint
+GSE268256,"12, 24 and 36 h belong to bulk arm",17,1,1,0,,Transcriptional profiling of DNA sensing signal activation of THP-1 cells using bulk RNA-seq and single cell RNA-seq
+GSE283737,No complete arm with three distinct times,254,14,0,0,,scBiopsy-seq: a platform for temporal single-cell RNA-seq analysis
+GSE279710,No complete arm with three distinct times,13,10,0,0,,Atlas of multilineage stem cell differentiation reveals TMEM88 as a developmental regulator of blood pressure
+GSE282555,No assay evidence in series title or design,9,0,0,0,,Stem-cell-derived limb developmental cell type characterization.
+GSE250130,No complete arm with three distinct times,28,28,0,0,,Time-series single-cell transcriptomic profiling of luteal-phase endometrium uncovers dynamic characteristics and its dysregulation in recurrent implantation failures
+GSE274766,No complete arm with three distinct times,1,1,0,0,,scRNA-seq time-course of Coccidioides posadasii infected lungs
+GSE280883,No complete arm with three distinct times,17,17,0,0,,Signal recovery in single cell batch integration
+GSE241287,Included,5,5,0,1,,scEGOT: single-cell trajectory inference framework by entropic Gaussian mixture optimal transport
+GSE280764,No complete arm with three distinct times,5,5,0,0,,scnasRNA-seq resolves in vivo single-cell RNA dynamics of immune cells during Salmonella infection [small intestine]
+GSE276177,No sample-level single-cell RNA library evidence,10,0,1,0,,Divergence from the human astrocyte developmental trajectory in glioblastoma
+GSE276176,Bulk named in series title,101,0,1,0,,Divergence from the human astrocyte developmental trajectory in glioblastoma [bulk RNA]
+GSE253173,No assay evidence in series title or design,100,100,0,0,,Coupling of response biomarkers between tumour and peripheral blood in patients undergoing chemoimmunotherapy II
+GSE252990,No assay evidence in series title or design,120,0,0,0,,Coupling of response biomarkers between tumour and peripheral blood in patients undergoing chemoimmunotherapy
+GSE240503,No sample-level single-cell RNA library evidence,187,0,0,0,,Multiomics approaches disclose very-early molecular and cellular switches during insect-venom allergen-specific immunotherapy: an observational study
+GSE248941,No assay evidence in series title or design,18,14,0,0,,CHARTING AND PROBING THE ACTIVITY OF ADARS IN HUMAN DEVELOPMENT AND CELL-FATE SPECIFICATION
+GSE279651,No complete arm with three distinct times,12,12,0,0,,scnasRNA-seq resolves in vivo single-cell RNA dynamics of immune cells during Salmonella infection
+GSE278777,No complete arm with three distinct times,16,4,0,0,,Single-cell nascent transcription reveals sparse genome usage and plasticity [single_cell]
+GSE264278,No sample-level single-cell RNA library evidence,18,0,0,0,,TIme-cource single-cell RNA-seq analysis of bleomycin and LPS-induced lung injury and fibrosis
+GSE268494,No complete arm with three distinct times,32,16,0,0,,Single Cell Multiomics Profiling for the Mouse Polycystic Kidney Disease
+GSE277518,No complete arm with three distinct times,5,5,0,0,,Contrasting the development of larval and adult body plans during the evolution of biphasic lifecycles in sea urchins
+GSE276209,No sample-level single-cell RNA library evidence,33,0,0,0,,Generation of cellular diversity through temporal patterning of radial glia during mouse corticogenesis I
+GSE255888,No complete arm with three distinct times,4,4,0,0,,DIISCO: A Bayesian framework for inferring dynamic intercellular interactions from time-series single-cell data
+GSE254121,No complete arm with three distinct times,42,42,0,0,,"Time-Course Analysis of Hepatic Single-Nuclei RNA-Sequencing in Mice Treated with  2,3,7,8-Tetrachlorodibenzo-p-dioxin (TCDD)"
+GSE205438,No complete arm with three distinct times,88,15,0,0,,RNA splicing controls organ-wide maturation of postnatal heart in mice
+GSE274608,No complete arm with three distinct times,2,1,0,0,,Time-course scRNA-seq of definitive endoderm directed differentiation
+GSE270807,Included,3,3,0,1,,Longitudinal scRNA-seq analysis of human liver bud organoid (HLBO) with iPS-derived liver sinusoidal endothelial progenitor (iLSEP)
+GSE269194,Included,12,4,0,1,,scRNA-seq time course of B cell differentiation in organoid cultures
+GSE217705,Included,6,6,0,1,,Human arterial endothelial cells from pluripotent stem cells for in vitro hematopoiesis and lymphopoiesis
+GSE250610,No complete arm with three distinct times,6,6,0,0,,Modeling Neutrophil Heterogeneity Contribution to Burn Healing in Larval Zebrafish
+GSE247571,No complete arm with three distinct times,54,8,1,0,,Progressive meristem and single-cell transcriptomes reveal the regulatory mechanisms underlying maize inflorescence development and sex differentiation
+GSE178686,No complete arm with three distinct times,14,14,0,0,,Quantitative comparison of in vitro and in vivo embryogenesis at a single cell resolution
+GSE224198,Included,26,18,0,2,,Single-cell multi-omics analysis revealing immune features of inactivated SARS-CoV-2 vaccination in systemic lupus erythematosus patients
+GSE250341,No complete arm with three distinct times,6,6,0,0,,Differences in Nature Killer cell Response and Interference with Mitochondrial DNA induced Apoptosis in Moxifloxacin Environment
+GSE229202,No complete arm with three distinct times,4,4,0,0,,Single cell RNA sequencing of healthy human airway epithelia with IL-13 treatment time course
+GSE186269,No complete arm with three distinct times,1,1,0,0,,Time-series single-cell RNA sequencing analysis of C1q-administrated murine lungs
+GSE261409,No assay evidence in series title or design,1277,0,0,0,,A time-resolved multi-omics atlas of transcriptional regulation in response to high-altitude hypoxia across whole-body tissues
+GSE249630,Included,1372,1372,0,20,,Modeling T cell temporal response to cancer immunotherapy rationalize development of combinatorial treatments protocols
+GSE125536,No complete arm with three distinct times,1,1,0,0,,Generation of chemically induced totipotent cells through multi-parametric analysis of single-cells
+GSE247934,No sample-level single-cell RNA library evidence,15,0,0,0,,Slam-seq reveals that miR-430 regulates zygotic mRNA during zebrafish embryogenesis [titration_data]
+GSE247933,No sample-level single-cell RNA library evidence,22,0,0,0,,Slam-seq reveals that miR-430 regulates zygotic mRNA during zebrafish embryogenesis [timecourse_data]
+GSE247930,No sample-level single-cell RNA library evidence,12,0,0,0,,Slam-seq reveals that miR-430 regulates zygotic mRNA during zebrafish embryogenesis [lna_data]
+GSE218628,Included,49,3,0,1,,Systematic mapping of TF-mediated cell fate changes by a pooled induction coupled with scRNA-seq and multi-omics approaches
+GSE248549,No complete arm with three distinct times,6,6,0,0,,Time- and lineage-resolved transcriptional profiling uncovers gene expression programs and clonal relationships that underlie human T lineage specification
+GSE223041,No complete arm with three distinct times,14,7,0,0,,Time course single-cell multiome sequencing data from mESCs treated with Activin A/Lithium Chloride
+GSE247600,Included,8,8,0,2,,Single-cell transcriptomics and in vitro lineage tracing reveals differential susceptibility of human iPSC-derived midbrain dopaminergic neurons in a cellular model of Parkinson’s disease
+GSE240057,Bulk named in series title,55,0,1,0,,Temporal evolution reveals bifurcated lineages in aggressive neuroendocrine small cell prostate cancer trans-differentiation (Bulk RNA-Seq)
+GSE240056,No sample-level single-cell RNA library evidence,16,0,1,0,,Temporal evolution reveals bifurcated lineages in aggressive neuroendocrine small cell prostate cancer trans-differentiation (scRNA-Seq)
+GSE247613,No complete arm with three distinct times,1,1,0,0,,A map of signaling responses in human airway epithelium [time_course]
+GSE204716,No assay evidence in series title or design,18,18,0,0,,Young infants display heterogeneous serological responses and extensive but reversible transcriptional changes following initial immunizations
+GSE220242,No complete arm with three distinct times,2,2,0,0,,Collective signalling drives rapid jumping between cell states
+GSE241543,No complete arm with three distinct times,2,2,0,0,,Tissue morphology influences the temporal program of human cerebral organoids
+GSE245190,No sample-level single-cell RNA library evidence,120,0,1,0,,"Multiplex profiling of developmental enhancers with quantitative, single-cell expression reporters [bulkMPRA (devCRE, mEB, v2)]"
+GSE245120,No assay evidence in series title or design,16,0,0,0,,Cis-regulatory control of transcriptional timing and noise in response to estrogen [RNA-Seq]
+GSE222762,No sample-level single-cell RNA library evidence,120,0,0,0,,Exploration of the activation process of Group 2 innate lymphoid cell (ILC2) isolated from mouse fat tissues to produce type 2 cytokine [mouse]
+GSE222761,No sample-level single-cell RNA library evidence,15,0,0,0,,Exploration of specific gene expression behind the intercellular heterogeneity of type 2 cytokine secretion activity of Group 2 innate lymphoid cell (ILC2) isolated from human peripheral blood
+GSE213810,No sample-level single-cell RNA library evidence,12,0,0,0,,Exploration of specific gene expression behind the intercellular heterogeneity of type 2 cytokine secretion activity of Group 2 innate lymphoid cell (ILC2) isolated from peripheral blood of severe asthma patients I
+GSE242681,No assay evidence in series title or design,71,0,0,0,,Single-plant-omics reveals the cascade of transcriptional changes during the vegetative-to-reproductive transition
+GSE242423,No complete arm with three distinct times,9,9,0,0,,"Transcription factor stoichiometry, motif affinity and syntax regulate single-cell chromatin dynamics during fibroblast reprogramming to pluripotency [scRNA]"
+GSE242419,No sample-level single-cell RNA library evidence,2,0,0,0,,"Transcription factor stoichiometry, motif affinity and syntax regulate single-cell chromatin dynamics during fibroblast reprogramming to pluripotency [multiome]"
+GSE211140,No complete arm with three distinct times,45,30,0,0,,Time series scRNAseq analysis in mouse and human informs optimization of rapid astrocyte differentiation protocols
+GSE182331,Included,23,6,1,1,,A single-cell transcriptomic atlas of A. thaliana seed germination
+GSE162931,No complete arm with three distinct times,8,8,0,0,,Single-cell RNA-seq analysis of IDH-wildtype glioblastoma in radiation time course
+GSE236802,SuperSeries,114,4,0,0,GSE236788 GSE236801,Skin treatment with non-thermal plasma modulates the immune system through miR-223-3p and its target genes
+GSE236801,No complete arm with three distinct times,4,4,0,0,,Skin treatment with non-thermal plasma modulates the immune system through miR-223-3p and its target genes 
+GSE213661,No assay evidence in series title or design,54,0,0,0,,Transcriptional network governing extraembryonic endoderm cell fate choice
+GSE207412,No complete arm with three distinct times,1943,1943,0,0,,Self-renewal and differentiation dynamics of native hematopoietic stem and progenitor cells at single-cell resolution
+GSE206056,Included,6,6,0,2,,miR-155 plays selective cell-intrinsic roles in brain infiltrating immune cell populations during neuroinflammation
+GSE220554,No assay evidence in series title or design,30,0,0,0,,Establish a rapid and efficient chemical reprogramming platform (RNA-Seq II)
+GSE218855,No complete arm with three distinct times,5,5,0,0,,Establish a rapid and efficient chemical reprogramming platform [scRNA-Seq]
+GSE230467,No complete arm with three distinct times,598,598,0,0,,Single-cell transcriptomics reveals conserved regulatory networks in human and mouse interneuron development
+GSE213151,Included,20,10,0,2,,The gene regulatory landscape of kidney organoid differentiation revealed by single nucleus multiomic analyses [multi-omics]
+GSE205783,SuperSeries,170,6,0,0,GSE205778 GSE205779 GSE205780 GSE205781 GSE224905,  Sequential and directional insulation by conserved CTCF sites underlies the Hox timer in stembryos
+GSE167011,Included,16,16,0,1,,Single cell trajectory mapping of human pluripotent stem cells differentiating towards lung and hepatocyte progenitors
+GSE210639,SuperSeries,24,15,0,0,GSE208153 GSE210638,A Mesp1-dependent developmental breakpoint in transcriptional and epigenomic specification of early cardiac precursors
+GSE208153,No complete arm with three distinct times,15,15,0,0,,Transcriptional specification of early cardiac precursor cells at single cell resolution
+GSE226824,No complete arm with three distinct times,8,8,0,0,,Time series single-cell RNA sequencing of murine hematopoetic stem and progenitors (HSPCs) following in vivo IFNα treatment
+GSE213069,No complete arm with three distinct times,8,8,0,0,,single cell CRISPR analysis in human pluripotent stem cells
+GSE204769,No complete arm with three distinct times,18,18,0,0,,Transcriptomic atlas and interaction networks of brain cells in mouse CNS demyelination and remyelination [Trem2KO]
+GSE204755,No complete arm with three distinct times,8,8,0,0,,Transcriptomic atlas and interaction networks of brain cells in mouse CNS demyelination and remyelination [B6]
+GSE223922,No complete arm with three distinct times,58,58,0,0,,Single-cell analysis of shared signatures and transcriptional diversity during zebrafish development
+GSE227244,No complete arm with three distinct times,4,4,0,0,,Cis-regulatory control of transcriptional timing and noise in response to estrogen [scRNA-seq]
+GSE226081,SuperSeries,60,25,0,1,GSE226076 GSE226077,Transcriptional characterization of iPSC-derived microglia as a model for therapeutic development in neurodegeneration
+GSE226077,Included,25,25,0,1,,Transcriptional characterization of iPSC-derived microglia as a model for therapeutic development in neurodegeneration [scRNA-seq]
+GSE226076,Bulk named in series title,35,0,1,0,,Transcriptional characterization of iPSC-derived microglia as a model for therapeutic development in neurodegeneration [Bulk RNA-seq]
+GSE196513,Included,8,8,0,1,,EPICARDIOID SINGLE-CELL GENOMICS UNCOVER PRINCIPLES OF HUMAN EPICARDIUM BIOLOGY IN HEART DEVELOPMENT AND DISEASE [scRNA-Seq]
+GSE223128,No complete arm with three distinct times,5,5,0,0,,Rapid emergence of transcriptional heterogeneity upon molecular stress predisposes cells to two distinct states of senescence
+GSE212224,No complete arm with three distinct times,6,6,0,0,,Anemia Activates a Network of Cis-Regulatory Elements in Red Blood Cell Regeneration
+GSE168412,No assay evidence in series title or design,48,0,0,0,,DNMT3B supports meso-endoderm differentiation from mouse embryonic stem cells [RNA-seq]
+GSE205738,SuperSeries,77,7,0,0,GSE205688 GSE205737,"A discrete 'early-responder' stromal-cell subtype orchestrates immunocyte recruitment to injured tissue, thereby promoting regeneration."
+GSE205737,No complete arm with three distinct times,7,7,0,0,,"A discrete 'early-responder' stromal-cell subtype orchestrates immunocyte recruitment to injured tissue, thereby promoting regeneration [scRNA-seq]"
+GSE161421,No complete arm with three distinct times,9,9,0,0,,Dissecting gonadal cell lineage specification and sex determination during human development using a single-cell transcriptomics approach
+GSE196652,No sample-level single-cell RNA library evidence,317,0,0,0,,Molecular dissection of somatic NF1 pseudarthrosis
+GSE217679,No sample-level single-cell RNA library evidence,80,0,1,0,,"Multiplex profiling of developmental enhancers with quantitative, single-cell expression reporters [bulkMPRA_devCRE_mEBs]"
+GSE213365,No sample-level single-cell RNA library evidence,833,0,1,0,,Time-course analysis of transcriptome changes induced by ex vivo culture in human cord blood hematopoietic stem cell at single cell resolution [CB]
+GSE215824,Included,8,5,0,1,,Alveolar epithelial progenitor cells drive lung regeneration via dynamic changes in chromatin topology modulated by lineage-specific Nkx2-1 activity
+GSE197610,No sample-level single-cell RNA library evidence,34,0,0,0,,The RNA Binding Protein Dead End1 Is Differentially Expressed in Male Germ Cells During Late Gestation and Targets Chromatin Modifiers and Translational Machinery
+GSE199711,No complete arm with three distinct times,5,5,0,0,,An atlas of healthy and injured cell states and niches in the human kidney [scRNA-Seq]
+GSE183277,No complete arm with three distinct times,44,44,0,0,,An atlas of healthy and injured cell states and niches in the human kidney [snCv3]
+GSE183276,No complete arm with three distinct times,49,49,0,0,,An atlas of healthy and injured cell states and niches in the human kidney [scCv3]
+GSE183274,No assay evidence in series title or design,67,0,0,0,,An atlas of healthy and injured cell states and niches in the human kidney [Slide-seq2]
+GSE183273,No sample-level single-cell RNA library evidence,34,0,0,0,,An atlas of healthy and injured cell states and niches in the human kidney [SNARE-Seq2]
+GSE213296,Bulk named in series title,8,4,1,0,,Time-course bulk RNAseq and single-cell RNAseq of murine AB1 mesothelioma and Renca renal cancer following immune checkpoint therapy
+GSE212230,No complete arm with three distinct times,30,30,0,0,,Single-cell RNA-seq of brassinosteroid response in Arabidopsis roots
+GSE200198,No complete arm with three distinct times,16,16,0,0,,A time course of sea anemone development
+GSE210358,No assay evidence in series title or design,49,49,0,0,,Lineage plasticity in prostate cancer depends on JAK/STAT inflammatory signaling
+GSE185137,SuperSeries,40,8,0,0,GSE185039 GSE185135 GSE185136 GSE186671 GSE186674 GSE189195 GSE189355,Self-Renewing Presomitic Mesoderm Progenitor Lines Reprogrammed from human urine cells
+GSE185136,No complete arm with three distinct times,3,3,0,0,,Self-Renewing Presomitic Mesoderm Progenitor Lines Reprogrammed from human urine cells [Reprogramming scRNA-seq]
+GSE181110,No complete arm with three distinct times,1,1,0,0,,Human Somitoids Generated by Reprogramming Pax8+ Urine Cells [scRNA-seq]
+GSE212050,No complete arm with three distinct times,22,22,0,0,,Inter-gastruloid heterogeneity revealed by single cell transcriptomics time course: implications for organoid based perturbation studies
+GSE207705,Bulk named in series title,35,0,1,0,,Deconstructing cold-induced brown adipocyte neogenesis in mice [bulk RNA-seq]
+GSE202639,No complete arm with three distinct times,8,8,0,0,,Embryo-scale reverse genetics at single-cell resolution
+GSE208154,Included,11,11,0,1,,The complete cell atlas of an aging multicellular organism
+GSE204779,No complete arm with three distinct times,8,8,0,0,,Modeling human extraembryonic mesoderm cells using naive pluripotent stem cells [scRNA_seq_timecourse_naiveTSC]
+GSE207985,No complete arm with three distinct times,1,1,0,0,,Diverse maturity-dependent and complementary anti-apoptotic brakes safeguard human iPSC-derived neurons from cell death [scRNA-seq]
+GSE193277,No complete arm with three distinct times,5,5,0,0,,Single cell analysis reveals the molecular signaling and cellular composition of the regenerating Hydra head
+GSE205117,No complete arm with three distinct times,22,11,0,0,,Decoding gene regulation in the mouse embryo using single-cell multi-omics
+GSE200202,No complete arm with three distinct times,24,24,0,0,,A brain precursor atlas reveals the acquisition of developmental-like states in adult cerebral tumours
+GSE185710,No sample-level single-cell RNA library evidence,41,0,0,0,,"Cross-tissue, single-cell stromal atlas identifies shared pathological fibroblast phenotypes in four chronic inflammatory diseases [RNA-Seq]"
+GSE201698,Included,6,6,0,1,,Time-course cellular interactome analysis by single-cell RNA-seq in bleomycin-induced pulmonary fibrosis
+GSE144600,No sample-level single-cell RNA library evidence,29,0,1,0,,In vivo reprogramming drives dedifferentiation and enhances liver regeneration
+GSE198714,No assay evidence in series title or design,2,2,0,0,,Quiescent cancer cells resist T cell attack by forming an immunosuppressive niche (PADMEseq)
+GSE180697,No complete arm with three distinct times,65,65,0,0,,A dynamic single cell-based framework for digital twins to prioritize disease genes and drug targets
+GSE200324,Included,4,4,0,1,,"Multiplexed, Sequential Secretion Analysis of the Same Single Cells Reveals Distinct Effector Response Dynamics Dependent on the Initial Basal State"
+GSE174309,No assay evidence in series title or design,24,0,1,0,,RNAseq time course for mature hiPS-CMs induced to proliferate with 4 cell cycle factors
+GSE198012,No sample-level single-cell RNA library evidence,7,0,0,0,,Obesity disrupts innate-adaptive immune network patterning in adipose tissue
+GSE197458,Bulk named in series title,14,0,1,0,,A single-cell liver atlas of relapsing human malaria [Bulk-seq]
+GSE197409,No complete arm with three distinct times,44,44,0,0,,A single-cell liver atlas of relapsing human malaria [scRNA-seq]
+GSE189987,No sample-level single-cell RNA library evidence,5,0,0,0,,A single-cell RNA-sequencing time course of liver colonisation by colorectal cancer metastases
+GSE196657,No complete arm with three distinct times,2,2,0,0,,Immunophenotyping of Acute Inflammatory Exacerbations of Lung Injury Driven by Mutant Surfactant Protein-C: A Role for Inflammatory Eosinophils
+GSE184854,No complete arm with three distinct times,2,2,0,0,,Time-series single-cell RNA sequencing analysis of WT or CCR2-/- murine lungs in silica-induced pulmonary fibrosis model.
+GSE154213,No complete arm with three distinct times,2,2,0,0,,A single factor elicits multilineage reprogramming of astrocytes in the adult mouse striatum
+GSE163465,No complete arm with three distinct times,7,7,0,0,,Single-cell RNA sequencing reveals the temporal diversity and dynamics of cardiac immunity after myocardial infarction
+GSE167880,No complete arm with three distinct times,18,18,0,0,,"Functional, metabolic and transcriptional maturation of human pancreatic islets derived from stem cells "
+GSE135913,No complete arm with three distinct times,12,12,0,0,,Single-cell RNA sequencing of mouse and human cochlea
+GSE160154,No assay evidence in series title or design,42,42,0,1,,Induction of T cell dysfunction and NK-like T cell differentiation in vitro and in patients after CAR T cell treatment [RNA-seq]
+GSE189636,Included,29,12,0,2,,Time-course single-cell and spatial transcriptomics of reovirus-induced myocarditis in neonatal mice
+GSE166470,No complete arm with three distinct times,3,3,0,0,,Nuclear oligo hashing improves differential analysis of single-cell RNA-seq
+GSE162632,No complete arm with three distinct times,292,30,0,0,,Single-cell RNA-sequencing reveals pervasive but highly cell type-specific genetic ancestry effects on the response to viral infection
+GSE188936,Included,12,12,0,1,,Time-Series Single Cell RNA Sequencing of Inner Ear Organoid Development
+GSE148093,SuperSeries,219,219,0,1,GSE148090 GSE148091 GSE148092 GSE183686 GSE183689 GSE183691 GSE183692,"Low-input, deterministic profiling of single-cell transcriptomes reveals individual intestinal organoid subtypes comprised of single, dominant cell types"
+GSE148090,Included,31,31,0,1,,"Low-input, deterministic profiling of single-cell transcriptomes reveals individual intestinal organoid subtypes comprised of single, dominant cell types [organoids]"
+GSE186036,No assay evidence in series title or design,100,0,0,0,,"Modular, Cascade-like Transcriptional Program of Regeneration in Stentor"
+GSE145845,SuperSeries,472,0,0,0,GSE145825 GSE145844 GSE146323,Single-cell RNA-seq analysis of prostate cancer cells
+GSE145844,No sample-level single-cell RNA library evidence,192,0,1,0,,Single-cell RNA-seq analysis of prostate cancer cells [II]
+GSE145825,No sample-level single-cell RNA library evidence,144,0,0,0,,Single-cell RNA-seq analysis of prostate cancer cells [I]
+GSE184602,No complete arm with three distinct times,10,10,0,0,,4DNESCX7WHJ1 - sci-RNA-seq on mESCs differentiated to embryoid body
+GSE184554,SuperSeries,25,10,0,0,GSE184600 GSE184602 GSE185608,Single-cell landscape of nuclear configuration and gene expression during stem cell differentiation and X inactivation
+GSE145497,No complete arm with three distinct times,6,6,0,0,,The Warburg effect is necessary to promote glycosylation in the blastema during zebrafish tail regeneration
+GSE148794,Included,88,88,0,1,,Longitudinal single cell RNA-seq of the inflamed colon
+GSE141714,No assay evidence in series title or design,28,28,0,0,,Reduction of excessive Kcnn2 activity ameliorates learning disability in the mouse model of Fetal Alcohol Spectrum Disorders
+GSE165388,Included,4,4,0,1,,Interneuron origin and molecular diversity in the human fetal brain
+GSE156111,No complete arm with three distinct times,14,14,0,0,,scRNA sequencing time series of human iPSC-derived hematopoietic progenitors (with or without Notch activation from day 0-2) developing into T cells from day 12 to day 42 compared with freshly isolated human thymocytes.
+GSE168071,No assay evidence in series title or design,47,2,0,0,,Modelling HNF1B-associated monogenic diabetes using human iPSCs reveals an early stage impairment of the pancreatic developmental program
+GSE179835,SuperSeries,82,4,0,0,GSE179831 GSE179832 GSE179834,ZEB1 Promotes Pathogenic Th1 and Th17 Cells Differentiation in Autoimmune Disease
+GSE118946,No assay evidence in series title or design,23,0,0,0,, ZBTB12-HERVH-LncRNA axis is a molecular barrier for  dedifferentiation of human stem cells
+GSE152851,No assay evidence in series title or design,486,0,0,0,,Transcriptional milestones in Dictyostelium development
+GSE146685,No assay evidence in series title or design,21,21,0,0,,"Identification of rare, transient post-mitotic cell states that are induced by injury and required for whole-body regeneration in Schmidtea mediterranea"
+GSE175634,No complete arm with three distinct times,57,57,0,0,,Single-Cell Sequencing Reveals Lineage-Specific Dynamic Genetic Regulation of Gene Expression During Human Cardiomyocyte Differentiation
+GSE175533,No sample-level single-cell RNA library evidence,147,0,1,0,,"Revisiting the Hayflick Limit: Insights from an Integrated Analysis of Changing Transcripts, Proteins, Metabolites, and Chromatin"
+GSE153162,No complete arm with three distinct times,20,20,0,0,,Molecular Logic of Cellular Diversification in the Mouse Cerebral Cortex (scRNAseq)
+GSE165063,No complete arm with three distinct times,6,6,0,0,,A Single Cell Atlas of Alveolar Development
+GSE169074,No complete arm with three distinct times,6,6,0,0,,Gene expression dynamics underlying cell fate emergence in 2D micropatterned human embryonic stem cell gastruloids
+GSE163856,No sample-level single-cell RNA library evidence,15,0,0,0,,Tissue damage leads to a conserved stress response that initiates quiescent muscle stem cell activation
+GSE165291,No complete arm with three distinct times,6,3,0,0,,Functional single-cell genomics of human cytomegalovirus infection
+GSE165075,No assay evidence in series title or design,2,2,0,0,,Human pluripotent stem cell-derived myogenic progenitor cells engraft to become quiescent functional satellite cells in vivo
+GSE164498,Bulk named in series title,80,12,1,2,,Uncovering the Gene Regulatory Networks Underlying Macrophage Polarization Through Comparative Analysis of Bulk and Single-Cell Data
+GSE156755,No complete arm with three distinct times,20,20,0,0,,SARS-CoV-2 infection dynamics in lungs of African green monkeys
+GSE134339,No complete arm with three distinct times,3,3,0,0,,"Single-cell RNA sequence of ovarian tissues at E16.5, postnatal day 0 (PD0) and postnatal day 3 (PD3) with C57/BL6J mouse"
+GSE149622,Included,7,5,0,1,,Skin-resident innate lymphoid cells converge on a pathogenic effector state
+GSE148391,No assay evidence in series title or design,30,0,0,0,,Early zebrafish development time course transcriptome
+GSE157068,No assay evidence in series title or design,17,0,0,0,,"Mouse Olfactory Epithelium, Lineage-Traced Injury timecourse K5-Cre ER^T2 > Rosa YFP"
+GSE156455,No complete arm with three distinct times,36,36,0,0,,Transcriptional programs of circuit assembly in the Drosophila visual system
+GSE145170,No complete arm with three distinct times,2,2,0,0,,Decoding myofibroblast origins in human kidney fibrosis [RNA-seq]
+GSE132144,No complete arm with three distinct times,5,5,0,0,,Single cell RNA-seq analysis reveals the crucial role of Collagen triple helix repeat containing 1 (Cthrc1) cardiac fibroblasts for ventricular remodeling after myocardial infarction [scRNA-seq]
+GSE132143,No sample-level single-cell RNA library evidence,185,0,0,0,,Single cell RNA-seq analysis reveals the crucial role of Collagen triple helix repeat containing 1 (Cthrc1) cardiac fibroblasts for ventricular remodeling after myocardial infarction [RNA-seq]
+GSE157518,No assay evidence in series title or design,62,54,0,0,,VISTA re-programs macrophage biology through the combined regulation of tolerance and anti-inflammatory pathways 
+GSE135310,No complete arm with three distinct times,7,7,0,0,,Time series single cell transcriptomics of cardiac inflammation after myocardial infarction in mice
+GSE131169,No assay evidence in series title or design,23,0,0,0,,Transcriptomic and Chromatin accessibility profiling of functional brown adipocytes derived from human pluripotent stem cells
+GSE154659,Included,78,78,0,3,,Transcriptional reprogramming of distinct peripheral sensory neuron subtypes after axonal injury
+GSE142168,No complete arm with three distinct times,4,4,0,0,,Multimodal Single-Cell Analysis Reveals Two Distinct Radioresistant Stem-like and Progenitor Cell Populations in Murine Glioma
+GSE128553,Included,4,4,0,1,,Single-cell RNA-seq of the developing C57BL/6 mouse ovary from E11.5 to E14.5
+GSE136880,No complete arm with three distinct times,8,6,0,0,,Epigenetic adaptation prolongs photoreceptor survival during retinal degeneration
+GSE150766,No complete arm with three distinct times,1,1,0,0,,MYC drives temporal evolution of small cell lung cancer subtypes by reprogramming neuroendocrine fate [Human SCLC biopsy]
+GSE149180,SuperSeries,38,1,0,0,GSE149175 GSE149178 GSE149179 GSE149444 GSE150766,MYC drives temporal evolution of small cell lung cancer subtypes by reprogramming neuroendocrine fate [SuperSeries]
+GSE149179,Bulk named in series title,11,0,1,0,,MYC drives temporal evolution of small cell lung cancer subtypes by reprogramming neuroendocrine fate [Single Cell RNA seq on RPM time-series cells and 4 RPM bulk tumors]
+GSE149178,Bulk named in series title,8,0,1,0,,MYC drives temporal evolution of small cell lung cancer subtypes by reprogramming neuroendocrine fate [Bulk RNA-seq of RPM time-series cells]
+GSE149175,Bulk named in series title,15,0,1,0,,MYC drives temporal evolution of small cell lung cancer subtypes by reprogramming neuroendocrine fate [Bulk RNA-seq of RPM and RPR2 tumors]
+GSE150311,No complete arm with three distinct times,4,4,0,0,,Single-cell RNA sequencing of intermediates during human primed and naïve reprogramming.
+GSE147564,No complete arm with three distinct times,14,14,0,0,,Single-nucleus RNA sequencing of intermediates during human primed and naïve reprogramming.
+GSE138002,No complete arm with three distinct times,12,12,0,0,,scRNA-seq of the developing human retina
+GSE114446,Bulk named in series title,33,0,1,0,,Integrated single-cell and bulk gene expression and ATAC-seq reveals heterogeneity and early changes in pathways associated with resistance to cetuximab in HNSCC-sensitive cell lines
+GSE149583,No complete arm with three distinct times,5,5,0,0,,Time-course analysis of transcriptomic changes of mesothelial cells after stress exposure
+GSE149457,No complete arm with three distinct times,11,7,0,0,,Spatiotemporal single-cell RNA sequencing of developing chicken hearts identifies interplay between cellular differentiation and morphogenesis
+GSE145727,SuperSeries,23,6,0,0,GSE105762 GSE145726,In vitro capture and characterization of embryonic rosette-stage pluripotency between naive and primed states
+GSE145638,No assay evidence in series title or design,127,127,0,0,,Transcriptome dynamics of hematopoietic stem cell formation revealed using a combinatorial Runx1/Ly6a reporter system
+GSE143492,No complete arm with three distinct times,317,317,0,0,,Single-nucleus RNA-seq identifies divergent populations of FSHD2 myotube nuclei [Fluidigm]
+GSE143453,No sample-level single-cell RNA library evidence,72,0,0,0,,Single-nucleus RNA-seq identifies divergent populations of FSHD2 myotube nuclei [Time course]
+GSE143452,No complete arm with three distinct times,8,8,0,0,,Single-nucleus RNA-seq identifies divergent populations of FSHD2 myotube nuclei [ddSeq]
+GSE134174,No assay evidence in series title or design,28,28,0,0,,Dissecting the cellular specificity of smoking effects and reconstructing lineages in the human airway epithelium
+GSE145139,No assay evidence in series title or design,3,0,0,0,,Whole transcriptome sequencing of chemotherapy-resistant muscle-invasive urothelial bladder cancer
+GSE145137,No complete arm with three distinct times,3,3,0,0,,Single-cell RNA sequencing of chemotherapy-resistant muscle-invasive urothelial bladder cancer
+GSE147405,No complete arm with three distinct times,10,10,0,0,,Context specificity of the EMT transcriptional response
+GSE146373,No complete arm with three distinct times,5,5,0,0,,Single-Cell Transcriptomic Analysis Reveals Molecular Diversity of Human Oligodendrocyte Progenitor Cells
+GSE130019,No complete arm with three distinct times,598,598,0,0,,Single cell RNA-Seq of A673/TR/shEF cell line - time course
+GSE127918,No sample-level single-cell RNA library evidence,17,0,0,0,,Reconstruction of the decidual pathway in human endometrial cells using single-cell RNA-Seq
+GSE120386,No sample-level single-cell RNA library evidence,31,0,1,0,,"RNA-seq, ChIP-seq and single cell RNA-seq of human skin Langerhans cells"
+GSE118773,Included,33,12,1,2,,Cell-to-cell variation in defective virus expression and effect on host response during influenza virus infection
+GSE110037,No complete arm with three distinct times,5,5,0,0,,Single cell RNA sequencing time-course of mesenchymal progenitors during regeneration after notexin induced muscle injury
+GSE141259,Included,60,60,0,2,,Longitudinal single-cell transcriptomics analysis of mouse lung upon bleomycin-induced injury
+GSE137398,No complete arm with three distinct times,32,32,0,0,,Single-cell profiles of retinal neurons differing in resilience to injury reveal neuroprotective genes - Time course of transcriptomic changes in single retinal ganglion cells following optic nerve crush
+GSE139200,No complete arm with three distinct times,8,8,0,0,,Single cell RNAseq of adoptively transferred Tregs in rhesus macaques
+GSE137811,No complete arm with three distinct times,14,14,0,0,,Time series single-cell transcriptomic analysis of AEC2 directed differentiation
+GSE121600,Included,22,22,0,2,,Single-cell RNA-seq reveals novel cell differentiation dynamics during human airway epithelium regeneration
+GSE114412,No complete arm with three distinct times,46,46,0,0,,Charting in vitro beta cell differentiation by single cell RNA sequencing
+GSE101132,No assay evidence in series title or design,44,0,0,0,,In vivo generation of post-infarct human cardiac muscle by laminin-promoted cardiovascular progenitors [H1 differentiation protocol]
+GSE101076,No assay evidence in series title or design,6,0,0,0,,In vivo generation of post-infarct human cardiac muscle by laminin-promoted cardiovascular progenitors [LN-521 or LN-521+LN-221]
+GSE100722,No assay evidence in series title or design,34,0,0,0,,In vivo generation of post-infarct human cardiac muscle by laminin-promoted cardiovascular progenitors [HS1001 differentiation protocol]
+GSE115301,No complete arm with three distinct times,1163,1157,1,0,,Notch signalling mediates secondary senescence
+GSE129096,Included,25,25,0,1,,Systematic comparison of single-cell and single-nucleus transcriptomes during cardiomyocyte differentiation
+GSE129122,No assay evidence in series title or design,2,0,0,0,,Time course RNA-seq profiling of mouse sorted AT2 cells
+GSE129064,No assay evidence in series title or design,4,0,0,0,,Time course RNA-seq profiling of mouse sorted Pdgfra+ fibroblasts
+GSE128985,No assay evidence in series title or design,22,0,0,0,,"Time course RNA-seq profiling in sorted endothelial, epithelial, and immune cells from WT C57BL6 mice"
+GSE100725,SuperSeries,88,4,0,0,GSE100722 GSE101076 GSE101132 GSE127955,In vivo generation of post-infarct human cardiac muscle by laminin-promoted cardiovascular progenitors
+GSE126954,No complete arm with three distinct times,8,8,0,0,,A lineage-resolved molecular atlas of C. elegans embryogenesis at single cell resolution
+GSE126579,No complete arm with three distinct times,1,1,0,0,,Inferring population dynamics from single-cell RNA-sequencing time-series data
+GSE126085,No complete arm with three distinct times,8,8,0,0,,Single-cell RNA-sequencing of CD14+ monocyte differentiation with M-CSF stimulus
+GSE115943,No complete arm with three distinct times,126,126,0,0,,Optimal-transport analysis of single-cell gene expression identifies developmental trajectories in reprogramming II
+GSE106340,Included,22,22,0,3,,Optimal-transport analysis of single-cell gene expression identifies developmental trajectories in reprogramming I
+GSE122332,SuperSeries,22,2,0,0,GSE122329 GSE122330 GSE122331,Preparing for the first breath at single cell level
+GSE122331,No sample-level single-cell RNA library evidence,16,0,0,0,,Preparing for the first breath at single cell level [whole lung time course]
+GSE103221,Included,933,21,0,2,,Resolving Cell Fate Decisions during Somatic Cell Reprogramming by Single-Cell RNA-seq
+GSE119766,No complete arm with three distinct times,663,663,0,0,,Single-cell RNA-seq of NR5A1-eGFP positive cells of the developing mouse ovary from E10.5 to P6
+GSE124308,No assay evidence in series title or design,22,0,0,0,,Convergent Pathways in Idiopathic Autism Revealed by Time Course Transcriptomic Analysis of Patient-Derived Neurons
+GSE81585,No sample-level single-cell RNA library evidence,118,0,1,0,,Transcriptome signatures of human induced pluripotent stem cell-derived cardiomyocytes classify cardiomyocyte subtype populations
+GSE107864,SuperSeries,189,0,0,0,GSE107858 GSE107863,"Single-Cell Transcriptome Analysis Reveals Estrogen Signaling Coordinately Augments One-Carbon, Polyamine, and Purine Synthesis in Breast Cancer"
+GSE107863,No sample-level single-cell RNA library evidence,96,0,0,0,,Single-cell transcriptome analysis reveals estrogen signaling augments the mitochondrial folate pathway to coordinately fuel purine and polyamine synthesis in breast cancer cells (T47D)
+GSE107858,No sample-level single-cell RNA library evidence,93,0,0,0,,Single-cell transcriptome analysis reveals estrogen signaling augments the mitochondrial folate pathway to coordinately fuel purine and polyamine synthesis in breast cancer cells (MCF7)
+GSE111717,No assay evidence in series title or design,8,0,0,0,,WNT signaling memory is required for ACTIVIN to function as a morphogen
+GSE120269,No complete arm with three distinct times,16,16,0,0,,Interleukin-1β induces mitochondrial DAMP production to activate STING-dependent innate immune programs
+GSE117089,No complete arm with three distinct times,6,3,0,0,,Joint profiling of chromatin accessibility and gene expression in thousands of single cells
+GSE102580,No complete arm with three distinct times,15,15,0,0,,A single cell atlas of the airway epithelium reveals the CFTR-rich pulmonary ionocyte
+GSE107874,Bulk named in series title,96,0,1,0,,A tetraspanin family member functionally resolves and facilitates the purification of adult pluripotent stem cells used for whole-body regeneration (Bulk)
+GSE106245,No sample-level single-cell RNA library evidence,55,0,1,0,,"Human embryonic stem cell, chimpanzee induced pluripotent stem cell, orangutan induced pluripotent stem cell, rhesus embryonic stem cell, and their derived cortical organoid RNA-seq"
+GSE113074,No complete arm with three distinct times,75,75,0,0,,The dynamics of gene expression in vertebrate embryogenesis at single cell resolution
+GSE106121,No complete arm with three distinct times,36,16,0,0,,Simultaneous lineage tracing and cell type identification using CRISPR/Cas9 induced genetic scars
+GSE111748,No assay evidence in series title or design,50,0,0,0,,Mnemiopsis leidyi high resolution developmental transcriptomic time-course 0-20 hours
+GSE104158,SuperSeries,37,19,0,1,GSE103983 GSE104156 GSE104157,Developmental diversification of cortical inhibitory interneurons
+GSE104156,No sample-level single-cell RNA library evidence,6,0,0,0,,"Single-cell RNA-seq (10X Genomics Chromium) of MGE, CGE, cortical and subcortical regions of E13.5, E18.5 and P10 mice"
+GSE103983,No sample-level single-cell RNA library evidence,12,0,0,0,,"Single-cell RNA-seq (Drop-seq) of MGE, CGE and LGE of E13.5 (MGE) and E14.5 (CGE, LGE) mouse embryos"
+GSE98664,No sample-level single-cell RNA library evidence,1507,0,0,0,,Single-cell full-length total RNA sequencing uncovers dynamics of recursive splicing and enhancer RNAs
+GSE97519,No complete arm with three distinct times,435,435,0,0,,Single-cell RNA-seq of NR5A1-eGFP positive cells of the developing mouse testis from E10.5 to E16.5
+GSE102160,No sample-level single-cell RNA library evidence,384,0,0,0,,Single cell RNA Seq data of BMDM from mouse infected with Salmonella [full time course]
+GSE100120,SuperSeries,336,92,0,0,GSE100118 GSE100119,Uncovering mechanisms of early human lineage specification by CRISPR/Cas9-mediated genome editing
+GSE102066,No sample-level single-cell RNA library evidence,0,0,0,0,,Time course profiling of scRNA-seq of non-directed differentiation of human Neural precursor cells (NPCs) generated from hESC
+GSE75417,No sample-level single-cell RNA library evidence,36,0,0,0,,mRNA-seq analysis of B3 pre-B cell line from STATegra Project
+GSE90053,No assay evidence in series title or design,81,0,0,0,,Species-Specific Developmental Timing is Maintained by Pluripotent Stem Cells Ex Utero
+GSE81275,No complete arm with three distinct times,768,768,0,0,,A multi-step transcriptional and chromatin cascade underlies motor neuron programming (single-cell RNA-seq)
+GSE75748,No sample-level single-cell RNA library evidence,1810,0,1,0,,Snapshot and temporal scRNA-seq of progenitor cells to dissect human embryonic stem cells entry into endoderm progenitors
+GSE68770,No assay evidence in series title or design,22,0,0,0,,Ten day time course of effect of influenza vaccination on gene expression profiles of spleen cells (unselected cells and B cells) in mice
+GSE68769,No assay evidence in series title or design,22,0,0,0,,Ten day time course of effect of influenza vaccination on gene expression profiles of lymph node cells (unselected cells and B cells) in mice
+GSE69926,No sample-level single-cell RNA library evidence,71,0,0,0,,Single-cell RNA-seq reveals activation of unique gene groups as a consequence of stem cell-parenchymal cell fusion

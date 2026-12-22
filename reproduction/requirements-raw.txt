@@ -1,0 +1,3 @@
+# Additional dependency for preparing the external liver HDF5 files.
+-r requirements.txt
+h5py>=3.12

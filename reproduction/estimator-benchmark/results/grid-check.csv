@@ -1,0 +1,9 @@
+schedule,method,checked_draws,max_abs_rate_difference,coarse_fine_differences_gt_pi_over_2
+near_alias,APLS,100,0.0019634954084937206,0
+near_alias,equal_weight_phasor,100,0.0019634954084937206,0
+near_alias,known_radial_ML,100,0.0019634954084937206,0
+near_alias,domain_midpoint,100,0.0,0
+nonuniform,APLS,100,0.0019634954084937206,0
+nonuniform,equal_weight_phasor,100,0.0019634954084937206,0
+nonuniform,known_radial_ML,100,0.0019634954084937206,0
+nonuniform,domain_midpoint,100,0.0,0

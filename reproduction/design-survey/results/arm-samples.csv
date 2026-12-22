@@ -1,0 +1,374 @@
+accession,sample,assay,library_evidence,time_field,raw_time,unit,time_h,axis,stratum,sample_title
+GSE271578,GSM8379993,single-cell RNA,single cell,time,Day0,d,0.0,clock,age=Aged | strain=C57BL/6 | tissue=Lung,"Lung, Aged, Day0"
+GSE271578,GSM8379995,single-cell RNA,single cell,time,Day2,d,48.0,clock,age=Aged | strain=C57BL/6 | tissue=Lung,"Lung, Aged, Day2"
+GSE271578,GSM8379997,single-cell RNA,single cell,time,Day9,d,216.0,clock,age=Aged | strain=C57BL/6 | tissue=Lung,"Lung, Aged, Day9"
+GSE271578,GSM8379999,single-cell RNA,single cell,time,Day14,d,336.0,clock,age=Aged | strain=C57BL/6 | tissue=Lung,"Lung, Aged, Day14"
+GSE271578,GSM8380001,single-cell RNA,single cell,time,Day30,d,720.0,clock,age=Aged | strain=C57BL/6 | tissue=Lung,"Lung, Aged, Day30"
+GSE271578,GSM8380003,single-cell RNA,single cell,time,Day61,d,1464.0,clock,age=Aged | strain=C57BL/6 | tissue=Lung,"Lung, Aged, Day61"
+GSE250516,GSM7980585,single-cell RNA,Single cell,timepoint,0hr,h,0.0,clock,"cell line=ATCC, CRL-4001 | cell type=Fibroblast | tissue=Skin",0hr replicate A
+GSE250516,GSM7980586,single-cell RNA,Single cell,timepoint,0hr,h,0.0,clock,"cell line=ATCC, CRL-4001 | cell type=Fibroblast | tissue=Skin",0hr replicate B
+GSE250516,GSM7980587,single-cell RNA,Single cell,timepoint,6hr,h,6.0,clock,"cell line=ATCC, CRL-4001 | cell type=Fibroblast | tissue=Skin",6hr replicate A
+GSE250516,GSM7980588,single-cell RNA,Single cell,timepoint,6hr,h,6.0,clock,"cell line=ATCC, CRL-4001 | cell type=Fibroblast | tissue=Skin",6hr replicate B
+GSE250516,GSM7980589,single-cell RNA,Single cell,timepoint,12hr,h,12.0,clock,"cell line=ATCC, CRL-4001 | cell type=Fibroblast | tissue=Skin",12hr replicate A
+GSE250516,GSM7980590,single-cell RNA,Single cell,timepoint,12hr,h,12.0,clock,"cell line=ATCC, CRL-4001 | cell type=Fibroblast | tissue=Skin",12hr replicate B
+GSE250516,GSM7980591,single-cell RNA,Single cell,timepoint,24hr,h,24.0,clock,"cell line=ATCC, CRL-4001 | cell type=Fibroblast | tissue=Skin",24hr replicate A
+GSE250516,GSM7980592,single-cell RNA,Single cell,timepoint,24hr,h,24.0,clock,"cell line=ATCC, CRL-4001 | cell type=Fibroblast | tissue=Skin",24hr replicate B
+GSE305370,GSM9170303,CITE-seq RNA,CITE-seq GEX,time point,Day 2,d,48.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 13176 at Day 2
+GSE305370,GSM9170304,CITE-seq RNA,CITE-seq GEX,time point,Day 2,d,48.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 32606 at Day 2
+GSE305370,GSM9170305,CITE-seq RNA,CITE-seq GEX,time point,Day 2,d,48.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 27678 at Day 2
+GSE305370,GSM9170306,CITE-seq RNA,CITE-seq GEX,time point,Day 2,d,48.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 31800 at Day 2
+GSE305370,GSM9170307,CITE-seq RNA,CITE-seq GEX,time point,Day 3,d,72.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 13176 at Day 3
+GSE305370,GSM9170308,CITE-seq RNA,CITE-seq GEX,time point,Day 3,d,72.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 32606 at Day 3
+GSE305370,GSM9170309,CITE-seq RNA,CITE-seq GEX,time point,Day 3,d,72.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 27678 at Day 3
+GSE305370,GSM9170310,CITE-seq RNA,CITE-seq GEX,time point,Day 3,d,72.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 31800 at Day 3
+GSE305370,GSM9170311,CITE-seq RNA,CITE-seq GEX,time point,Day 4,d,96.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 13176 at Day 4
+GSE305370,GSM9170312,CITE-seq RNA,CITE-seq GEX,time point,Day 4,d,96.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 32606 at Day 4
+GSE305370,GSM9170313,CITE-seq RNA,CITE-seq GEX,time point,Day 4,d,96.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 27678 at Day 4
+GSE305370,GSM9170314,CITE-seq RNA,CITE-seq GEX,time point,Day 4,d,96.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 31800 at Day 4
+GSE305370,GSM9170315,CITE-seq RNA,CITE-seq GEX,time point,Day 7,d,168.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 13176 at Day 7
+GSE305370,GSM9170316,CITE-seq RNA,CITE-seq GEX,time point,Day 7,d,168.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 32606 at Day 7
+GSE305370,GSM9170317,CITE-seq RNA,CITE-seq GEX,time point,Day 7,d,168.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 27678 at Day 7
+GSE305370,GSM9170318,CITE-seq RNA,CITE-seq GEX,time point,Day 7,d,168.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 31800 at Day 7
+GSE305370,GSM9170319,CITE-seq RNA,CITE-seq GEX,time point,Day 10,d,240.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 13176 at Day 10
+GSE305370,GSM9170320,CITE-seq RNA,CITE-seq GEX,time point,Day 10,d,240.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 32606 at Day 10
+GSE305370,GSM9170321,CITE-seq RNA,CITE-seq GEX,time point,Day 10,d,240.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 27678 at Day 10
+GSE305370,GSM9170322,CITE-seq RNA,CITE-seq GEX,time point,Day 10,d,240.0,clock,"cell type=CD34-positive hematopoietic stem and progenitor cell | tissue=peripheral blood | treatment=StemSpan SFEM media supplemented with CC100 and thrombopoietin (TPO), cultured for 10 days with media changes every 2-3 days",CITE-seq GEX  library from mobilized peripheral CD34+ HSPC donor 31800 at Day 10
+GSE241287,GSM7720652,single-cell RNA,scRNA-seq,time point,day 0.5,d,12.0,clock,cell line=585B--868 | strain=585B1 | tissue=PGCLC,day 0.5
+GSE241287,GSM7720653,single-cell RNA,scRNA-seq,time point,day 1,d,24.0,clock,cell line=585B--868 | strain=585B1 | tissue=PGCLC,day 1
+GSE241287,GSM7720654,single-cell RNA,scRNA-seq,time point,day 1.5,d,36.0,clock,cell line=585B--868 | strain=585B1 | tissue=PGCLC,day 1.5
+GSE241287,GSM7720655,single-cell RNA,scRNA-seq,time point,day 2,d,48.0,clock,cell line=585B--868 | strain=585B1 | tissue=PGCLC,day 2
+GSE270807,GSM8352373,single-cell RNA,scRNA-seq,time,day 3,d,72.0,clock,cell line=1383D2 and 625-A4 iPSC line | cell type=human liver bud organoid (HLBO),"HLBO on day 3 of culture after self-organization, scRNA-seq"
+GSE270807,GSM8352374,single-cell RNA,scRNA-seq,time,day 7,d,168.0,clock,cell line=1383D2 and 625-A4 iPSC line | cell type=human liver bud organoid (HLBO),"HLBO on day 7 of culture after self-organization, scRNA-seq"
+GSE270807,GSM8352375,single-cell RNA,scRNA-seq,time,day 11,d,264.0,clock,cell line=1383D2 and 625-A4 iPSC line | cell type=human liver bud organoid (HLBO),"HLBO on day 11 of culture after self-organization, scRNA-seq"
+GSE269194,GSM8308320,single-cell RNA,scRNA-seq,time point,Day 4,d,96.0,clock,library type=mRNA | tissue=PBMC,SM5PscRgXP1
+GSE269194,GSM8308321,single-cell RNA,scRNA-seq,time point,Day 12,d,288.0,clock,library type=mRNA | tissue=PBMC,SM5PscRgXP2
+GSE269194,GSM8308322,single-cell RNA,scRNA-seq,time point,Day 16,d,384.0,clock,library type=mRNA | tissue=PBMC,SM5PscRgXP3
+GSE269194,GSM8308323,single-cell RNA,scRNA-seq,time point,Day 24,d,576.0,clock,library type=mRNA | tissue=PBMC,SM5PscRgXP4
+GSE217705,GSM6725241,single-cell RNA,single cell,time,Day6,d,144.0,clock,cell line=H9_ESC | cell type=human embryonic stem cell derivatives | genotype=RAG1:GFP/w,Day6
+GSE217705,GSM6725242,single-cell RNA,single cell,time,Day12,d,288.0,clock,cell line=H9_ESC | cell type=human embryonic stem cell derivatives | genotype=RAG1:GFP/w,Day12
+GSE217705,GSM6725243,single-cell RNA,single cell,time,Day15,d,360.0,clock,cell line=H9_ESC | cell type=human embryonic stem cell derivatives | genotype=RAG1:GFP/w,Day15
+GSE217705,GSM6725244,single-cell RNA,single cell,time,Day19,d,456.0,clock,cell line=H9_ESC | cell type=human embryonic stem cell derivatives | genotype=RAG1:GFP/w,Day19
+GSE217705,GSM6725245,single-cell RNA,single cell,time,Day25a,d,600.0,clock,cell line=H9_ESC | cell type=human embryonic stem cell derivatives | genotype=RAG1:GFP/w,Day25a
+GSE217705,GSM6725246,single-cell RNA,single cell,time,Day25b,d,600.0,clock,cell line=H9_ESC | cell type=human embryonic stem cell derivatives | genotype=RAG1:GFP/w,Day25b
+GSE224198,GSM7017336,single-cell RNA,scRNA-seq,time point,Day 0,d,0.0,clock,cell type=PBMC | donor group=HC (Health control) | library=scRNA-seq,RNA_H01D0
+GSE224198,GSM7017340,single-cell RNA,scRNA-seq,time point,Day 0,d,0.0,clock,cell type=PBMC | donor group=HC (Health control) | library=scRNA-seq,RNA_H02D0
+GSE224198,GSM7017337,single-cell RNA,scRNA-seq,time point,Day 7,d,168.0,clock,cell type=PBMC | donor group=HC (Health control) | library=scRNA-seq,RNA_H01D14
+GSE224198,GSM7017341,single-cell RNA,scRNA-seq,time point,Day 7,d,168.0,clock,cell type=PBMC | donor group=HC (Health control) | library=scRNA-seq,RNA_H02D14
+GSE224198,GSM7017338,single-cell RNA,scRNA-seq,time point,Day 14,d,336.0,clock,cell type=PBMC | donor group=HC (Health control) | library=scRNA-seq,RNA_H01D60
+GSE224198,GSM7017342,single-cell RNA,scRNA-seq,time point,Day 14,d,336.0,clock,cell type=PBMC | donor group=HC (Health control) | library=scRNA-seq,RNA_H02D60
+GSE224198,GSM7017339,single-cell RNA,scRNA-seq,time point,Day 60,d,1440.0,clock,cell type=PBMC | donor group=HC (Health control) | library=scRNA-seq,RNA_H01D7
+GSE224198,GSM7017343,single-cell RNA,scRNA-seq,time point,Day 60,d,1440.0,clock,cell type=PBMC | donor group=HC (Health control) | library=scRNA-seq,RNA_H02D7
+GSE249630,GSM7952943,single-cell RNA,single-cell,days post_adoptive_transfer,1,d,24.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9222
+GSE249630,GSM7952944,single-cell RNA,single-cell,days post_adoptive_transfer,1,d,24.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9223
+GSE249630,GSM7952945,single-cell RNA,single-cell,days post_adoptive_transfer,1,d,24.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9224
+GSE249630,GSM7952946,single-cell RNA,single-cell,days post_adoptive_transfer,1,d,24.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9225
+GSE249630,GSM7952947,single-cell RNA,single-cell,days post_adoptive_transfer,1,d,24.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9226
+GSE249630,GSM7952952,single-cell RNA,single-cell,days post_adoptive_transfer,2,d,48.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9231
+GSE249630,GSM7952953,single-cell RNA,single-cell,days post_adoptive_transfer,2,d,48.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9232
+GSE249630,GSM7952954,single-cell RNA,single-cell,days post_adoptive_transfer,2,d,48.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9233
+GSE249630,GSM7952955,single-cell RNA,single-cell,days post_adoptive_transfer,2,d,48.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9234
+GSE249630,GSM7952960,single-cell RNA,single-cell,days post_adoptive_transfer,3,d,72.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9239
+GSE249630,GSM7952961,single-cell RNA,single-cell,days post_adoptive_transfer,3,d,72.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9240
+GSE249630,GSM7952962,single-cell RNA,single-cell,days post_adoptive_transfer,3,d,72.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9241
+GSE249630,GSM7952963,single-cell RNA,single-cell,days post_adoptive_transfer,3,d,72.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9242
+GSE249630,GSM7952970,single-cell RNA,single-cell,days post_adoptive_transfer,4,d,96.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9249
+GSE249630,GSM7952971,single-cell RNA,single-cell,days post_adoptive_transfer,4,d,96.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9250
+GSE249630,GSM7952972,single-cell RNA,single-cell,days post_adoptive_transfer,4,d,96.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9251
+GSE249630,GSM7952973,single-cell RNA,single-cell,days post_adoptive_transfer,4,d,96.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9252
+GSE249630,GSM7952974,single-cell RNA,single-cell,days post_adoptive_transfer,4,d,96.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9253
+GSE249630,GSM7952975,single-cell RNA,single-cell,days post_adoptive_transfer,4,d,96.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9254
+GSE249630,GSM7952982,single-cell RNA,single-cell,days post_adoptive_transfer,5,d,120.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9261
+GSE249630,GSM7952983,single-cell RNA,single-cell,days post_adoptive_transfer,5,d,120.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9262
+GSE249630,GSM7952984,single-cell RNA,single-cell,days post_adoptive_transfer,5,d,120.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9263
+GSE249630,GSM7952985,single-cell RNA,single-cell,days post_adoptive_transfer,5,d,120.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9264
+GSE249630,GSM7952992,single-cell RNA,single-cell,days post_adoptive_transfer,6,d,144.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9271
+GSE249630,GSM7952993,single-cell RNA,single-cell,days post_adoptive_transfer,6,d,144.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9272
+GSE249630,GSM7952994,single-cell RNA,single-cell,days post_adoptive_transfer,6,d,144.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9273
+GSE249630,GSM7952995,single-cell RNA,single-cell,days post_adoptive_transfer,6,d,144.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9274
+GSE249630,GSM7952996,single-cell RNA,single-cell,days post_adoptive_transfer,6,d,144.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9275
+GSE249630,GSM7952997,single-cell RNA,single-cell,days post_adoptive_transfer,6,d,144.0,clock,cell type=OT1 CD8+ | experiment id=PD1_time_course_6 | tissue=tumor | treatment=N/A | batch.set.id=Ctrl_6,AB9276
+GSE218628,GSM6753457,single-cell RNA,scRNA-seq,time point,1 day,d,24.0,clock,cell line=J1 ES cells | cell type=embryonic stem cells,"day1, scRNA-seq"
+GSE218628,GSM6753458,single-cell RNA,scRNA-seq,time point,3 days,d,72.0,clock,cell line=J1 ES cells | cell type=embryonic stem cells,"day3, scRNA-seq"
+GSE218628,GSM6753459,single-cell RNA,scRNA-seq,time point,5 days,d,120.0,clock,cell line=J1 ES cells | cell type=embryonic stem cells,"day5, scRNA-seq"
+GSE247600,GSM7897844,single-cell RNA,single cell,differentiation day,21,d,504.0,clock,cell line=KOLF2-C1 human iPSC line | cell type=iPSC differentiated into dopaminergic neurons | clone=L25 | tissue=cell line,HET1_D21
+GSE247600,GSM7897846,single-cell RNA,single cell,differentiation day,30,d,720.0,clock,cell line=KOLF2-C1 human iPSC line | cell type=iPSC differentiated into dopaminergic neurons | clone=L25 | tissue=cell line,HET1_D30
+GSE247600,GSM7897848,single-cell RNA,single cell,differentiation day,45,d,1080.0,clock,cell line=KOLF2-C1 human iPSC line | cell type=iPSC differentiated into dopaminergic neurons | clone=L25 | tissue=cell line,HET1_D45
+GSE247600,GSM7897850,single-cell RNA,single cell,differentiation day,65,d,1560.0,clock,cell line=KOLF2-C1 human iPSC line | cell type=iPSC differentiated into dopaminergic neurons | clone=L25 | tissue=cell line,HET1_D65
+GSE182331,GSM5526953,single-cell RNA,single cell,time in light,12h,h,12.0,clock,tissue=embryo,single cells 12h rep1
+GSE182331,GSM5526956,single-cell RNA,single cell,time in light,12h,h,12.0,clock,tissue=embryo,single cells 12h rep2
+GSE182331,GSM5526954,single-cell RNA,single cell,time in light,24h,h,24.0,clock,tissue=embryo,single cells 24h rep1
+GSE182331,GSM5526957,single-cell RNA,single cell,time in light,24h,h,24.0,clock,tissue=embryo,single cells 24h rep2
+GSE182331,GSM5526955,single-cell RNA,single cell,time in light,48h,h,48.0,clock,tissue=embryo,single cells 48h rep1
+GSE182331,GSM5526958,single-cell RNA,single cell,time in light,48h,h,48.0,clock,tissue=embryo,single cells 48h rep2
+GSE206056,GSM6241065,single-cell RNA,Single-cell,timepoint,day 0,d,0.0,clock,genotype=WT | strain=C57BL/6 | tissue=brain,15454X1 Wild-type (day 0)
+GSE206056,GSM6241067,single-cell RNA,Single-cell,timepoint,day 13,d,312.0,clock,genotype=WT | strain=C57BL/6 | tissue=brain,15203X1 Wild-type (day 13)
+GSE206056,GSM6241069,single-cell RNA,Single-cell,timepoint,day 21,d,504.0,clock,genotype=WT | strain=C57BL/6 | tissue=brain,15232X1 Wild-type (day 21)
+GSE213151,GSM6573642,nuclear RNA,snRNA-seq,time,day 7,d,168.0,clock,cell line=H9 hESC | tissue=Kidney organoid,H9_d7_snRNA-seq
+GSE213151,GSM6573638,nuclear RNA,snRNA-seq,time,day 12,d,288.0,clock,cell line=H9 hESC | tissue=Kidney organoid,H9_d12_snRNA-seq
+GSE213151,GSM6573634,nuclear RNA,snRNA-seq,time,day 16,d,384.0,clock,cell line=H9 hESC | tissue=Kidney organoid,H9_d16_snRNA-seq
+GSE213151,GSM6573632,nuclear RNA,snRNA-seq,time,day 19,d,456.0,clock,cell line=H9 hESC | tissue=Kidney organoid,H9_d19_snRNA-seq
+GSE213151,GSM6573628,nuclear RNA,snRNA-seq,time,day 26,d,624.0,clock,cell line=H9 hESC | tissue=Kidney organoid,H9_d26_snRNA-seq
+GSE167011,GSM5090743,single-cell RNA,Dropseq,differentiation day,day 0,d,0.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d0 [muc6865]
+GSE167011,GSM5090744,single-cell RNA,Dropseq,differentiation day,day 1,d,24.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d1 [muc6866]
+GSE167011,GSM5090745,single-cell RNA,Dropseq,differentiation day,day 2,d,48.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d2 [muc6867]
+GSE167011,GSM5090746,single-cell RNA,Dropseq,differentiation day,day 3,d,72.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d3 [muc6868]
+GSE167011,GSM5090747,single-cell RNA,Dropseq,differentiation day,day 4,d,96.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d4 [muc6869]
+GSE167011,GSM5090748,single-cell RNA,Dropseq,differentiation day,day 5,d,120.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d5 [muc6870]
+GSE167011,GSM5090749,single-cell RNA,Dropseq,differentiation day,day 6,d,144.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d6 [muc6871]
+GSE167011,GSM5090750,single-cell RNA,Dropseq,differentiation day,day 7,d,168.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d7 [muc6872]
+GSE167011,GSM5090751,single-cell RNA,Dropseq,differentiation day,day 8,d,192.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d8 [muc6873]
+GSE167011,GSM5090752,single-cell RNA,Dropseq,differentiation day,day 9,d,216.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d9 [muc6874]
+GSE167011,GSM5090753,single-cell RNA,Dropseq,differentiation day,day 10,d,240.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d10 [muc6875]
+GSE167011,GSM5090754,single-cell RNA,Dropseq,differentiation day,day 11,d,264.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d11 [muc6876]
+GSE167011,GSM5090755,single-cell RNA,Dropseq,differentiation day,day 12,d,288.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d12 [muc6877]
+GSE167011,GSM5090756,single-cell RNA,Dropseq,differentiation day,day 13,d,312.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d13 [muc6878]
+GSE167011,GSM5090757,single-cell RNA,Dropseq,differentiation day,day 14,d,336.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d14 [muc6879]
+GSE167011,GSM5090758,single-cell RNA,Dropseq,differentiation day,day 15,d,360.0,clock,cell type=human pluripotent stem cells (hPSCs),iPS differentiation d15 [muc6880]
+GSE226077,GSM7062750,single-cell RNA,Single cell,time,Day 0,d,0.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 0, Rep 1"
+GSE226077,GSM7062751,single-cell RNA,Single cell,time,Day 0,d,0.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 0, Rep 2"
+GSE226077,GSM7062752,single-cell RNA,Single cell,time,Day 0,d,0.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 0, Rep 3"
+GSE226077,GSM7062753,single-cell RNA,Single cell,time,Day 1,d,24.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 1, Rep 1"
+GSE226077,GSM7062754,single-cell RNA,Single cell,time,Day 1,d,24.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 1, Rep 2"
+GSE226077,GSM7062755,single-cell RNA,Single cell,time,Day 1,d,24.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 1, Rep 3"
+GSE226077,GSM7062756,single-cell RNA,Single cell,time,Day 2,d,48.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 2, Rep 1"
+GSE226077,GSM7062757,single-cell RNA,Single cell,time,Day 2,d,48.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 2, Rep 2"
+GSE226077,GSM7062758,single-cell RNA,Single cell,time,Day 2,d,48.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 2, Rep 3"
+GSE226077,GSM7062759,single-cell RNA,Single cell,time,Day 3,d,72.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 3, Rep 1"
+GSE226077,GSM7062760,single-cell RNA,Single cell,time,Day 3,d,72.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 3, Rep 2"
+GSE226077,GSM7062761,single-cell RNA,Single cell,time,Day 3,d,72.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 3, Rep 3"
+GSE226077,GSM7062762,single-cell RNA,Single cell,time,Day 4,d,96.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 4, Rep 1"
+GSE226077,GSM7062763,single-cell RNA,Single cell,time,Day 4,d,96.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 4, Rep 2"
+GSE226077,GSM7062764,single-cell RNA,Single cell,time,Day 4,d,96.0,clock,cell type=iPSC-derived microglia | treatment=None,"Single cell time course, Day 4, Rep 3"
+GSE196513,GSM5885676,single-cell RNA,Chromium,time,Day 2,d,48.0,clock,cell line=Human Pluripotent Stem Cell Registry ID:MRIi003-A | cell type=in vitro differentiated human induced pluriotent stem cells (hiPSC) | treatment=N/A,human induced pluripotent stem cell-derived 3D heart organoids D2
+GSE196513,GSM5885677,single-cell RNA,Chromium,time,Day 3,d,72.0,clock,cell line=Human Pluripotent Stem Cell Registry ID:MRIi003-A | cell type=in vitro differentiated human induced pluriotent stem cells (hiPSC) | treatment=N/A,human induced pluripotent stem cell-derived 3D heart organoids D3
+GSE196513,GSM5885678,single-cell RNA,Chromium,time,Day 4,d,96.0,clock,cell line=Human Pluripotent Stem Cell Registry ID:MRIi003-A | cell type=in vitro differentiated human induced pluriotent stem cells (hiPSC) | treatment=N/A,human induced pluripotent stem cell-derived 3D heart organoids D4
+GSE196513,GSM5885679,single-cell RNA,Chromium,time,Day 5,d,120.0,clock,cell line=Human Pluripotent Stem Cell Registry ID:MRIi003-A | cell type=in vitro differentiated human induced pluriotent stem cells (hiPSC) | treatment=N/A,human induced pluripotent stem cell-derived 3D heart organoids D5
+GSE196513,GSM5885680,single-cell RNA,Chromium,time,Day 7,d,168.0,clock,cell line=Human Pluripotent Stem Cell Registry ID:MRIi003-A | cell type=in vitro differentiated human induced pluriotent stem cells (hiPSC) | treatment=N/A,human induced pluripotent stem cell-derived 3D heart organoids D7
+GSE196513,GSM5885681,single-cell RNA,Chromium,time,Day 10,d,240.0,clock,cell line=Human Pluripotent Stem Cell Registry ID:MRIi003-A | cell type=in vitro differentiated human induced pluriotent stem cells (hiPSC) | treatment=N/A,human induced pluripotent stem cell-derived 3D heart organoids D10
+GSE196513,GSM5885682,single-cell RNA,Chromium,time,Day 15,d,360.0,clock,cell line=Human Pluripotent Stem Cell Registry ID:MRIi003-A | cell type=in vitro differentiated human induced pluriotent stem cells (hiPSC) | treatment=N/A,human induced pluripotent stem cell-derived 3D heart organoids D15
+GSE196513,GSM5885683,single-cell RNA,Chromium,time,Day 30,d,720.0,clock,cell line=Human Pluripotent Stem Cell Registry ID:MRIi003-A | cell type=in vitro differentiated human induced pluriotent stem cells (hiPSC) | treatment=N/A,human induced pluripotent stem cell-derived 3D heart organoids D30
+GSE215824,GSM6642024,single-cell RNA,single cell,time,Day 14,d,336.0,clock,cell type=AEP organoid | genotype=wild type | tissue=Lung,Day 14 wild type AEP organoid RNAseq
+GSE215824,GSM6642025,single-cell RNA,single cell,time,Day 21,d,504.0,clock,cell type=AEP organoid | genotype=wild type | tissue=Lung,Day 21 wild type AEP organoid RNAseq
+GSE215824,GSM6642026,single-cell RNA,single cell,time,Day 28,d,672.0,clock,cell type=AEP organoid | genotype=wild type | tissue=Lung,Day 28 wild type AEP organoid RNAseq
+GSE208154,GSM6338211,single-cell RNA,scRNAseq,developmental stage,age day 1,d,24.0,clock,cell line=N/A | cell type=all the cell types | genotype=gon-2(q388) I; muIs274 [eft-3p:del:unc-54 3'UTR + Cbr-unc-119(+)] II; daf-2(mu465[daf-2::AID] III | tissue=all the tissues,"scRNAseq C. elegans whole animals day 1, technical replicate 1"
+GSE208154,GSM6338216,single-cell RNA,scRNAseq,developmental stage,age day 1,d,24.0,clock,cell line=N/A | cell type=all the cell types | genotype=gon-2(q388) I; muIs274 [eft-3p:del:unc-54 3'UTR + Cbr-unc-119(+)] II; daf-2(mu465[daf-2::AID] III | tissue=all the tissues,"scRNAseq C. elegans whole animals day 1, technical replicate 2"
+GSE208154,GSM6338212,single-cell RNA,scRNAseq,developmental stage,age day 3,d,72.0,clock,cell line=N/A | cell type=all the cell types | genotype=gon-2(q388) I; muIs274 [eft-3p:del:unc-54 3'UTR + Cbr-unc-119(+)] II; daf-2(mu465[daf-2::AID] III | tissue=all the tissues,"scRNAseq C. elegans whole animals day 3, technical replicate 1"
+GSE208154,GSM6338217,single-cell RNA,scRNAseq,developmental stage,age day 3,d,72.0,clock,cell line=N/A | cell type=all the cell types | genotype=gon-2(q388) I; muIs274 [eft-3p:del:unc-54 3'UTR + Cbr-unc-119(+)] II; daf-2(mu465[daf-2::AID] III | tissue=all the tissues,"scRNAseq C. elegans whole animals day 3, technical replicate 2"
+GSE208154,GSM6338213,single-cell RNA,scRNAseq,developmental stage,age day 5,d,120.0,clock,cell line=N/A | cell type=all the cell types | genotype=gon-2(q388) I; muIs274 [eft-3p:del:unc-54 3'UTR + Cbr-unc-119(+)] II; daf-2(mu465[daf-2::AID] III | tissue=all the tissues,"scRNAseq C. elegans whole animals day 5, technical replicate 1"
+GSE208154,GSM6338218,single-cell RNA,scRNAseq,developmental stage,age day 5,d,120.0,clock,cell line=N/A | cell type=all the cell types | genotype=gon-2(q388) I; muIs274 [eft-3p:del:unc-54 3'UTR + Cbr-unc-119(+)] II; daf-2(mu465[daf-2::AID] III | tissue=all the tissues,"scRNAseq C. elegans whole animals day 5, technical replicate 2"
+GSE208154,GSM6338214,single-cell RNA,scRNAseq,developmental stage,age day 8,d,192.0,clock,cell line=N/A | cell type=all the cell types | genotype=gon-2(q388) I; muIs274 [eft-3p:del:unc-54 3'UTR + Cbr-unc-119(+)] II; daf-2(mu465[daf-2::AID] III | tissue=all the tissues,"scRNAseq C. elegans whole animals day 8, technical replicate 1"
+GSE208154,GSM6338219,single-cell RNA,scRNAseq,developmental stage,age day 8,d,192.0,clock,cell line=N/A | cell type=all the cell types | genotype=gon-2(q388) I; muIs274 [eft-3p:del:unc-54 3'UTR + Cbr-unc-119(+)] II; daf-2(mu465[daf-2::AID] III | tissue=all the tissues,"scRNAseq C. elegans whole animals day 8, technical replicate 2"
+GSE208154,GSM6338215,single-cell RNA,scRNAseq,developmental stage,age day 11,d,264.0,clock,cell line=N/A | cell type=all the cell types | genotype=gon-2(q388) I; muIs274 [eft-3p:del:unc-54 3'UTR + Cbr-unc-119(+)] II; daf-2(mu465[daf-2::AID] III | tissue=all the tissues,"scRNAseq C. elegans whole animals day 11, technical replicate 1"
+GSE208154,GSM6338220,single-cell RNA,scRNAseq,developmental stage,age day 11,d,264.0,clock,cell line=N/A | cell type=all the cell types | genotype=gon-2(q388) I; muIs274 [eft-3p:del:unc-54 3'UTR + Cbr-unc-119(+)] II; daf-2(mu465[daf-2::AID] III | tissue=all the tissues,"scRNAseq C. elegans whole animals day 11, technical replicate 2"
+GSE208154,GSM6338221,single-cell RNA,scRNAseq,developmental stage,age day 15,d,360.0,clock,cell line=N/A | cell type=all the cell types | genotype=gon-2(q388) I; muIs274 [eft-3p:del:unc-54 3'UTR + Cbr-unc-119(+)] II; daf-2(mu465[daf-2::AID] III | tissue=all the tissues,"scRNAseq C. elegans whole animals day 15, 1 technical replicate"
+GSE201698,GSM6069658,single-cell RNA,single cell,day,0,d,0.0,clock,cell type=lung single cell suspension | organ=lung | sex=female | strain=C57BL/6J,day00-lung
+GSE201698,GSM6069659,single-cell RNA,single cell,day,3,d,72.0,clock,cell type=lung single cell suspension | organ=lung | sex=female | strain=C57BL/6J,day03-lung
+GSE201698,GSM6069660,single-cell RNA,single cell,day,7,d,168.0,clock,cell type=lung single cell suspension | organ=lung | sex=female | strain=C57BL/6J,day07-lung
+GSE201698,GSM6069661,single-cell RNA,single cell,day,10,d,240.0,clock,cell type=lung single cell suspension | organ=lung | sex=female | strain=C57BL/6J,day10-lung
+GSE201698,GSM6069662,single-cell RNA,single cell,day,14,d,336.0,clock,cell type=lung single cell suspension | organ=lung | sex=female | strain=C57BL/6J,day14-lung
+GSE201698,GSM6069663,single-cell RNA,single cell,day,21,d,504.0,clock,cell type=lung single cell suspension | organ=lung | sex=female | strain=C57BL/6J,day21-lung
+GSE200324,GSM6031245,single-cell RNA,DropSeq,time,2 hours after LPS activation,h,2.0,clock,cell line=U937 | cell type=U937-derived macrophages | treatment=LPS,2 hours after LPS activation
+GSE200324,GSM6031246,single-cell RNA,DropSeq,time,4 hours after LPS activation,h,4.0,clock,cell line=U937 | cell type=U937-derived macrophages | treatment=LPS,4 hours after LPS activation
+GSE200324,GSM6031247,single-cell RNA,DropSeq,time,6 hours after LPS activation,h,6.0,clock,cell line=U937 | cell type=U937-derived macrophages | treatment=LPS,6 hours after LPS activation
+GSE189636,GSM5705268,single-cell RNA,scRNAseq,days post infection (dpi),4 dpi,d,96.0,clock,infection state=Mock-infected | tissue=Heart,scRNAseq_Mock_Heart_D4PI
+GSE189636,GSM5705273,single-cell RNA,scRNAseq,days post infection (dpi),7 dpi,d,168.0,clock,infection state=Mock-infected | tissue=Heart,scRNAseq_Mock_Heart_D7PI
+GSE189636,GSM5705278,single-cell RNA,scRNAseq,days post infection (dpi),10 dpi,d,240.0,clock,infection state=Mock-infected | tissue=Heart,scRNAseq_Mock_Heart_D10PI
+GSE188936,GSM5692090,single-cell RNA,single-cell,days of differentiation,Day 0,d,0.0,clock,cell line=WTC DSP-GFP | protocol=standard,Day 0
+GSE188936,GSM5692091,single-cell RNA,single-cell,days of differentiation,Day 3,d,72.0,clock,cell line=WTC DSP-GFP | protocol=standard,Day 3
+GSE188936,GSM5692092,single-cell RNA,single-cell,days of differentiation,Day 6,d,144.0,clock,cell line=WTC DSP-GFP | protocol=standard,Day 6
+GSE188936,GSM5692093,single-cell RNA,single-cell,days of differentiation,Day 8,d,192.0,clock,cell line=WTC DSP-GFP | protocol=standard,Day 8
+GSE188936,GSM5692094,single-cell RNA,single-cell,days of differentiation,Day 10,d,240.0,clock,cell line=WTC DSP-GFP | protocol=standard,Day 10
+GSE188936,GSM5692096,single-cell RNA,single-cell,days of differentiation,Day 13,d,312.0,clock,cell line=WTC DSP-GFP | protocol=standard,Day 13
+GSE188936,GSM5692098,single-cell RNA,single-cell,days of differentiation,Day 18,d,432.0,clock,cell line=WTC DSP-GFP | protocol=standard,Day 18
+GSE188936,GSM5692099,single-cell RNA,single-cell,days of differentiation,Day 24,d,576.0,clock,cell line=WTC DSP-GFP | protocol=standard,Day 24
+GSE188936,GSM5692100,single-cell RNA,single-cell,days of differentiation,Day 30,d,720.0,clock,cell line=WTC DSP-GFP | protocol=standard,Day 30
+GSE188936,GSM5692101,single-cell RNA,single-cell,days of differentiation,Day 36,d,864.0,clock,cell line=WTC DSP-GFP | protocol=standard,Day 36
+GSE148090,GSM4453981,single-cell RNA,in drop,sample day,SampleDay0,d,0.0,clock,tissue=Intestinal organoid,S0a
+GSE148090,GSM4453982,single-cell RNA,in drop,sample day,SampleDay0,d,0.0,clock,tissue=Intestinal organoid,S0b
+GSE148090,GSM4453983,single-cell RNA,in drop,sample day,SampleDay0,d,0.0,clock,tissue=Intestinal organoid,S0c
+GSE148090,GSM4453984,single-cell RNA,in drop,sample day,SampleDay0,d,0.0,clock,tissue=Intestinal organoid,S0d
+GSE148090,GSM4453985,single-cell RNA,in drop,sample day,SampleDay0,d,0.0,clock,tissue=Intestinal organoid,S0e
+GSE148090,GSM4453986,single-cell RNA,in drop,sample day,SampleDay0,d,0.0,clock,tissue=Intestinal organoid,S0f
+GSE148090,GSM4453987,single-cell RNA,in drop,sample day,SampleDay0,d,0.0,clock,tissue=Intestinal organoid,S0g
+GSE148090,GSM4453988,single-cell RNA,in drop,sample day,SampleDay0,d,0.0,clock,tissue=Intestinal organoid,S0h
+GSE148090,GSM4453989,single-cell RNA,in drop,sample day,SampleDay1,d,24.0,clock,tissue=Intestinal organoid,S1a
+GSE148090,GSM4453990,single-cell RNA,in drop,sample day,SampleDay1,d,24.0,clock,tissue=Intestinal organoid,S1b
+GSE148090,GSM4453991,single-cell RNA,in drop,sample day,SampleDay1,d,24.0,clock,tissue=Intestinal organoid,S1c
+GSE148090,GSM4453992,single-cell RNA,in drop,sample day,SampleDay1,d,24.0,clock,tissue=Intestinal organoid,S1d
+GSE148090,GSM4453993,single-cell RNA,in drop,sample day,SampleDay1,d,24.0,clock,tissue=Intestinal organoid,S1e
+GSE148090,GSM4453994,single-cell RNA,in drop,sample day,SampleDay1,d,24.0,clock,tissue=Intestinal organoid,S1f
+GSE148090,GSM4453995,single-cell RNA,in drop,sample day,SampleDay1,d,24.0,clock,tissue=Intestinal organoid,S1g
+GSE148090,GSM4453996,single-cell RNA,in drop,sample day,SampleDay1,d,24.0,clock,tissue=Intestinal organoid,S1h
+GSE148090,GSM4453997,single-cell RNA,in drop,sample day,SampleDay2,d,48.0,clock,tissue=Intestinal organoid,S2a
+GSE148090,GSM4453998,single-cell RNA,in drop,sample day,SampleDay2,d,48.0,clock,tissue=Intestinal organoid,S2b
+GSE148090,GSM4453999,single-cell RNA,in drop,sample day,SampleDay2,d,48.0,clock,tissue=Intestinal organoid,S2c
+GSE148090,GSM4454000,single-cell RNA,in drop,sample day,SampleDay2,d,48.0,clock,tissue=Intestinal organoid,S2d
+GSE148090,GSM4454001,single-cell RNA,in drop,sample day,SampleDay2,d,48.0,clock,tissue=Intestinal organoid,S2e
+GSE148090,GSM4454002,single-cell RNA,in drop,sample day,SampleDay2,d,48.0,clock,tissue=Intestinal organoid,S2f
+GSE148090,GSM4454003,single-cell RNA,in drop,sample day,SampleDay2,d,48.0,clock,tissue=Intestinal organoid,S2g
+GSE148090,GSM4454004,single-cell RNA,in drop,sample day,SampleDay3,d,72.0,clock,tissue=Intestinal organoid,S3a
+GSE148090,GSM4454005,single-cell RNA,in drop,sample day,SampleDay3,d,72.0,clock,tissue=Intestinal organoid,S3b
+GSE148090,GSM4454006,single-cell RNA,in drop,sample day,SampleDay3,d,72.0,clock,tissue=Intestinal organoid,S3c
+GSE148090,GSM4454007,single-cell RNA,in drop,sample day,SampleDay3,d,72.0,clock,tissue=Intestinal organoid,S3d
+GSE148090,GSM4454008,single-cell RNA,in drop,sample day,SampleDay3,d,72.0,clock,tissue=Intestinal organoid,S3e
+GSE148090,GSM4454009,single-cell RNA,in drop,sample day,SampleDay3,d,72.0,clock,tissue=Intestinal organoid,S3f
+GSE148090,GSM4454010,single-cell RNA,in drop,sample day,SampleDay3,d,72.0,clock,tissue=Intestinal organoid,S3g
+GSE148090,GSM4454011,single-cell RNA,in drop,sample day,SampleDay3,d,72.0,clock,tissue=Intestinal organoid,S3h
+GSE148794,GSM4481190,single-cell RNA,Smart-seq2,time point,Day 3,d,72.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY03.SCI131_01_S1
+GSE148794,GSM4481191,single-cell RNA,Smart-seq2,time point,Day 3,d,72.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY03.SCI131_02_S2
+GSE148794,GSM4481192,single-cell RNA,Smart-seq2,time point,Day 3,d,72.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY03.SCI131_03_S3
+GSE148794,GSM4481193,single-cell RNA,Smart-seq2,time point,Day 3,d,72.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY03.SCI131_04_S4
+GSE148794,GSM4481194,single-cell RNA,Smart-seq2,time point,Day 3,d,72.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY03.SCI131_05_S5
+GSE148794,GSM4481195,single-cell RNA,Smart-seq2,time point,Day 3,d,72.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY03.SCI131_06_S6
+GSE148794,GSM4481196,single-cell RNA,Smart-seq2,time point,Day 3,d,72.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY03.SCI131_07_S7
+GSE148794,GSM4481197,single-cell RNA,Smart-seq2,time point,Day 3,d,72.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY03.SCI131_08_S8
+GSE148794,GSM4481198,single-cell RNA,Smart-seq2,time point,Day 3,d,72.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY03.SCI131_09_S9
+GSE148794,GSM4481199,single-cell RNA,Smart-seq2,time point,Day 3,d,72.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY03.SCI131_10_S10
+GSE148794,GSM4481200,single-cell RNA,Smart-seq2,time point,Day 6,d,144.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY06.SCI131_11_S11
+GSE148794,GSM4481201,single-cell RNA,Smart-seq2,time point,Day 6,d,144.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY06.SCI131_12_S12
+GSE148794,GSM4481202,single-cell RNA,Smart-seq2,time point,Day 6,d,144.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY06.SCI131_13_S13
+GSE148794,GSM4481203,single-cell RNA,Smart-seq2,time point,Day 6,d,144.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY06.SCI131_14_S14
+GSE148794,GSM4481204,single-cell RNA,Smart-seq2,time point,Day 6,d,144.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY06.SCI131_15_S15
+GSE148794,GSM4481205,single-cell RNA,Smart-seq2,time point,Day 6,d,144.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY06.SCI131_16_S16
+GSE148794,GSM4481206,single-cell RNA,Smart-seq2,time point,Day 6,d,144.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY06.SCI131_17_S17
+GSE148794,GSM4481207,single-cell RNA,Smart-seq2,time point,Day 6,d,144.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY06.SCI131_18_S18
+GSE148794,GSM4481208,single-cell RNA,Smart-seq2,time point,Day 6,d,144.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY06.SCI131_19_S19
+GSE148794,GSM4481209,single-cell RNA,Smart-seq2,time point,Day 6,d,144.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY06.SCI131_20_S20
+GSE148794,GSM4481210,single-cell RNA,Smart-seq2,time point,Day 9,d,216.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY09.SCI132_11_S11
+GSE148794,GSM4481211,single-cell RNA,Smart-seq2,time point,Day 9,d,216.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY09.SCI132_12_S12
+GSE148794,GSM4481212,single-cell RNA,Smart-seq2,time point,Day 9,d,216.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY09.SCI132_13_S13
+GSE148794,GSM4481213,single-cell RNA,Smart-seq2,time point,Day 9,d,216.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY09.SCI132_14_S14
+GSE148794,GSM4481214,single-cell RNA,Smart-seq2,time point,Day 9,d,216.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY09.SCI132_15_S15
+GSE148794,GSM4481215,single-cell RNA,Smart-seq2,time point,Day 9,d,216.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY09.SCI132_16_S16
+GSE148794,GSM4481216,single-cell RNA,Smart-seq2,time point,Day 9,d,216.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY09.SCI132_17_S17
+GSE148794,GSM4481217,single-cell RNA,Smart-seq2,time point,Day 9,d,216.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY09.SCI132_18_S18
+GSE148794,GSM4481218,single-cell RNA,Smart-seq2,time point,Day 9,d,216.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY09.SCI132_19_S19
+GSE148794,GSM4481219,single-cell RNA,Smart-seq2,time point,Day 9,d,216.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY09.SCI132_20_S20
+GSE148794,GSM4481220,single-cell RNA,Smart-seq2,time point,Day 12,d,288.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY12.SCI133_01_S1
+GSE148794,GSM4481221,single-cell RNA,Smart-seq2,time point,Day 12,d,288.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY12.SCI133_02_S2
+GSE148794,GSM4481222,single-cell RNA,Smart-seq2,time point,Day 12,d,288.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY12.SCI133_03_S3
+GSE148794,GSM4481223,single-cell RNA,Smart-seq2,time point,Day 12,d,288.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY12.SCI133_04_S4
+GSE148794,GSM4481224,single-cell RNA,Smart-seq2,time point,Day 12,d,288.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY12.SCI133_05_S5
+GSE148794,GSM4481225,single-cell RNA,Smart-seq2,time point,Day 12,d,288.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY12.SCI133_06_S6
+GSE148794,GSM4481226,single-cell RNA,Smart-seq2,time point,Day 12,d,288.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY12.SCI133_07_S7
+GSE148794,GSM4481227,single-cell RNA,Smart-seq2,time point,Day 12,d,288.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY12.SCI133_08_S8
+GSE148794,GSM4481228,single-cell RNA,Smart-seq2,time point,Day 12,d,288.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY12.SCI133_09_S9
+GSE148794,GSM4481229,single-cell RNA,Smart-seq2,time point,Day 12,d,288.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY12.SCI133_10_S10
+GSE148794,GSM4481230,single-cell RNA,Smart-seq2,time point,Day 15,d,360.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY15.SCI133_11_S11
+GSE148794,GSM4481231,single-cell RNA,Smart-seq2,time point,Day 15,d,360.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY15.SCI133_12_S12
+GSE148794,GSM4481232,single-cell RNA,Smart-seq2,time point,Day 15,d,360.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY15.SCI133_13_S13
+GSE148794,GSM4481233,single-cell RNA,Smart-seq2,time point,Day 15,d,360.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY15.SCI133_14_S14
+GSE148794,GSM4481234,single-cell RNA,Smart-seq2,time point,Day 15,d,360.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY15.SCI133_15_S15
+GSE148794,GSM4481235,single-cell RNA,Smart-seq2,time point,Day 15,d,360.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY15.SCI133_16_S16
+GSE148794,GSM4481236,single-cell RNA,Smart-seq2,time point,Day 15,d,360.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY15.SCI133_17_S17
+GSE148794,GSM4481237,single-cell RNA,Smart-seq2,time point,Day 15,d,360.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY15.SCI133_18_S18
+GSE148794,GSM4481238,single-cell RNA,Smart-seq2,time point,Day 15,d,360.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY15.SCI133_19_S19
+GSE148794,GSM4481239,single-cell RNA,Smart-seq2,time point,Day 15,d,360.0,clock,tissue=Colon | treatment=DSS,Time Course IBD.DAY15.SCI133_20_S20
+GSE165388,GSM5032680,single-cell RNA,single-cell,developmental stage,geatational week 9,w,1512.0,clock,tissue=Subpallium of fetal brain,subpallium of gestational week 9
+GSE165388,GSM5032681,single-cell RNA,single-cell,developmental stage,geatational week 10,w,1680.0,clock,tissue=Subpallium of fetal brain,subpallium of gestational week 10
+GSE165388,GSM5032682,single-cell RNA,single-cell,developmental stage,geatational week 11,w,1848.0,clock,tissue=Subpallium of fetal brain,subpallium of gestational week 11
+GSE165388,GSM5032683,single-cell RNA,single-cell,developmental stage,geatational week 12,w,2016.0,clock,tissue=Subpallium of fetal brain,subpallium of gestational week 12
+GSE149622,GSM4506038,single-cell RNA,scRNA-seq,time point,day1,d,24.0,clock,cell type=innate lymphoid cells | tissue=skin | treatment=IL-23,Time_course_day1
+GSE149622,GSM4506039,single-cell RNA,scRNA-seq,time point,day2,d,48.0,clock,cell type=innate lymphoid cells | tissue=skin | treatment=IL-23,Time_course_day2
+GSE149622,GSM4506040,single-cell RNA,scRNA-seq,time point,day3,d,72.0,clock,cell type=innate lymphoid cells | tissue=skin | treatment=IL-23,Time_course_day3
+GSE149622,GSM4506041,single-cell RNA,scRNA-seq,time point,day4,d,96.0,clock,cell type=innate lymphoid cells | tissue=skin | treatment=IL-23,Time_course_day4
+GSE154659,GSM4676558,nuclear RNA,single nuclei,time after injury(h),6,h,6.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_6_rep1
+GSE154659,GSM4676559,nuclear RNA,single nuclei,time after injury(h),6,h,6.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_6_rep2
+GSE154659,GSM4676560,nuclear RNA,single nuclei,time after injury(h),24,h,24.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_24_rep1
+GSE154659,GSM4676561,nuclear RNA,single nuclei,time after injury(h),24,h,24.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_24_rep2
+GSE154659,GSM4676562,nuclear RNA,single nuclei,time after injury(h),72,h,72.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_72_rep1
+GSE154659,GSM4676563,nuclear RNA,single nuclei,time after injury(h),72,h,72.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_72_rep2
+GSE154659,GSM4676564,nuclear RNA,single nuclei,time after injury(h),168,h,168.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_168_rep1
+GSE154659,GSM4676565,nuclear RNA,single nuclei,time after injury(h),168,h,168.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_168_rep2
+GSE154659,GSM4676566,nuclear RNA,single nuclei,time after injury(h),336,h,336.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_336_rep1
+GSE154659,GSM4676567,nuclear RNA,single nuclei,time after injury(h),336,h,336.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_336_rep2
+GSE154659,GSM4676568,nuclear RNA,single nuclei,time after injury(h),672,h,672.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_672_rep1
+GSE154659,GSM4676569,nuclear RNA,single nuclei,time after injury(h),672,h,672.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_672_rep2
+GSE154659,GSM4676570,nuclear RNA,single nuclei,time after injury(h),1440,h,1440.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_1440_rep1
+GSE154659,GSM4676571,nuclear RNA,single nuclei,time after injury(h),1440,h,1440.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_1440_rep2
+GSE154659,GSM4676572,nuclear RNA,single nuclei,time after injury(h),2160,h,2160.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_2160_rep1
+GSE154659,GSM4676573,nuclear RNA,single nuclei,time after injury(h),2160,h,2160.0,clock,injury=Crush | sex=male | strain=C57/Bl6,male_C57_Crush_2160_rep2
+GSE128553,GSM3679916,single-cell RNA,single cell,developmental stage,E11.5,d,276.0,E,strain=C57BL/6 | tissue=gonads,scRNA_seq_E11.5
+GSE128553,GSM3679917,single-cell RNA,single cell,developmental stage,E12.5,d,300.0,E,strain=C57BL/6 | tissue=gonads,scRNA_seq_E12.5
+GSE128553,GSM3679918,single-cell RNA,single cell,developmental stage,E13.5,d,324.0,E,strain=C57BL/6 | tissue=gonads,scRNA_seq_E13.5
+GSE128553,GSM3679919,single-cell RNA,single cell,developmental stage,E14.5,d,348.0,E,strain=C57BL/6 | tissue=gonads,scRNA_seq_E14.5
+GSE118773,GSM3347397,single-cell RNA,single-cell,infection time points,6 hours post-infection,h,6.0,clock,cell types=A549 | virus strain=PR8,single-cell RNA-seq dataset: PR8-infected A549 cells at 6hpi
+GSE118773,GSM3347425,single-cell RNA,single-cell,infection time points,6 hours post-infection,h,6.0,clock,cell types=A549 | virus strain=PR8,single-cell RNA-seq dataset: PR8-infected A549 cells at a MOI of 0.2 harvested at 6hpi
+GSE118773,GSM3347426,single-cell RNA,single-cell,infection time points,6 hours post-infection,h,6.0,clock,cell types=A549 | virus strain=PR8,single-cell RNA-seq dataset: PR8-infected A549 cells at a MOI of 5 harvested at 6hpi
+GSE118773,GSM3347398,single-cell RNA,single-cell,infection time points,12 hours post-infection,h,12.0,clock,cell types=A549 | virus strain=PR8,single-cell RNA-seq dataset: PR8-infected A549 cells at 12hpi
+GSE118773,GSM3347399,single-cell RNA,single-cell,infection time points,24 hours post-infection,h,24.0,clock,cell types=A549 | virus strain=PR8,single-cell RNA-seq dataset: PR8-infected A549 cells at 24hpi
+GSE141259,GSM4200040,single-cell RNA,single cell,injury timecourse,day0,d,0.0,clock,tissue=Lung epithelium,hires_d0_1 [muc9271]
+GSE141259,GSM4200056,single-cell RNA,single cell,injury timecourse,day0,d,0.0,clock,tissue=Lung epithelium,hires_d0_2 [muc9287]
+GSE141259,GSM4200043,single-cell RNA,single cell,injury timecourse,day2,d,48.0,clock,tissue=Lung epithelium,hires_d2_1 [muc9274]
+GSE141259,GSM4200053,single-cell RNA,single cell,injury timecourse,day2,d,48.0,clock,tissue=Lung epithelium,hires_d2_2 [muc9284]
+GSE141259,GSM4200042,single-cell RNA,single cell,injury timecourse,day3,d,72.0,clock,tissue=Lung epithelium,hires_d3_1 [muc9273]
+GSE141259,GSM4200061,single-cell RNA,single cell,injury timecourse,day3,d,72.0,clock,tissue=Lung epithelium,hires_d3_2 [muc9292]
+GSE141259,GSM4200044,single-cell RNA,single cell,injury timecourse,day4,d,96.0,clock,tissue=Lung epithelium,hires_d4_1 [muc9275]
+GSE141259,GSM4200058,single-cell RNA,single cell,injury timecourse,day4,d,96.0,clock,tissue=Lung epithelium,hires_d4_2 [muc9289]
+GSE141259,GSM4200047,single-cell RNA,single cell,injury timecourse,day5,d,120.0,clock,tissue=Lung epithelium,hires_d5_1 [muc9278]
+GSE141259,GSM4200059,single-cell RNA,single cell,injury timecourse,day5,d,120.0,clock,tissue=Lung epithelium,hires_d5_2 [muc9290]
+GSE141259,GSM4200051,single-cell RNA,single cell,injury timecourse,day6,d,144.0,clock,tissue=Lung epithelium,hires_d6_1 [muc9282]
+GSE141259,GSM4200036,single-cell RNA,single cell,injury timecourse,day7,d,168.0,clock,tissue=Lung epithelium,hires_d7_1 [muc9267]
+GSE141259,GSM4200041,single-cell RNA,single cell,injury timecourse,day7,d,168.0,clock,tissue=Lung epithelium,hires_d7_2 [muc9272]
+GSE141259,GSM4200039,single-cell RNA,single cell,injury timecourse,day8,d,192.0,clock,tissue=Lung epithelium,hires_d8_1 [muc9270]
+GSE141259,GSM4200060,single-cell RNA,single cell,injury timecourse,day8,d,192.0,clock,tissue=Lung epithelium,hires_d8_2 [muc9291]
+GSE141259,GSM4200038,single-cell RNA,single cell,injury timecourse,day9,d,216.0,clock,tissue=Lung epithelium,hires_d9_1 [muc9269]
+GSE141259,GSM4200064,single-cell RNA,single cell,injury timecourse,day9,d,216.0,clock,tissue=Lung epithelium,hires_d9_2 [muc9295]
+GSE141259,GSM4200054,single-cell RNA,single cell,injury timecourse,day10,d,240.0,clock,tissue=Lung epithelium,hires_d10_1 [muc9285]
+GSE141259,GSM4200062,single-cell RNA,single cell,injury timecourse,day10,d,240.0,clock,tissue=Lung epithelium,hires_d10_2 [muc9293]
+GSE141259,GSM4200037,single-cell RNA,single cell,injury timecourse,day11,d,264.0,clock,tissue=Lung epithelium,hires_d11_1 [muc9268]
+GSE141259,GSM4200046,single-cell RNA,single cell,injury timecourse,day11,d,264.0,clock,tissue=Lung epithelium,hires_d11_2 [muc9277]
+GSE141259,GSM4200052,single-cell RNA,single cell,injury timecourse,day12,d,288.0,clock,tissue=Lung epithelium,hires_d12_1 [muc9283]
+GSE141259,GSM4200063,single-cell RNA,single cell,injury timecourse,day12,d,288.0,clock,tissue=Lung epithelium,hires_d12_2 [muc9294]
+GSE141259,GSM4200057,single-cell RNA,single cell,injury timecourse,day13,d,312.0,clock,tissue=Lung epithelium,hires_d13_1 [muc9288]
+GSE141259,GSM4200065,single-cell RNA,single cell,injury timecourse,day13,d,312.0,clock,tissue=Lung epithelium,hires_d13_2 [muc9296]
+GSE141259,GSM4200045,single-cell RNA,single cell,injury timecourse,day15,d,360.0,clock,tissue=Lung epithelium,hires_d15_1 [muc9276]
+GSE141259,GSM4200049,single-cell RNA,single cell,injury timecourse,day15,d,360.0,clock,tissue=Lung epithelium,hires_d15_2 [muc9280]
+GSE141259,GSM4200055,single-cell RNA,single cell,injury timecourse,day21,d,504.0,clock,tissue=Lung epithelium,hires_d21_1 [muc9286]
+GSE141259,GSM4200066,single-cell RNA,single cell,injury timecourse,day28,d,672.0,clock,tissue=Lung epithelium,hires_d28_1 [muc9297]
+GSE141259,GSM4200035,single-cell RNA,single cell,injury timecourse,day36,d,864.0,clock,tissue=Lung epithelium,hires_d36_1 [muc9265]
+GSE141259,GSM4200050,single-cell RNA,single cell,injury timecourse,day36,d,864.0,clock,tissue=Lung epithelium,hires_d36_2 [muc9281]
+GSE141259,GSM4200048,single-cell RNA,single cell,injury timecourse,day54,d,1296.0,clock,tissue=Lung epithelium,hires_d54_1 [muc9279]
+GSE121600,GSM3439913,single-cell RNA,Chromium,differentiation day,2,d,48.0,clock,cell type=airway epithelial cells  (HAECs) | medium=begm,HAECs_BEGM_ALI2
+GSE121600,GSM3439914,single-cell RNA,Chromium,differentiation day,4,d,96.0,clock,cell type=airway epithelial cells  (HAECs) | medium=begm,HAECs_BEGM_ALI4
+GSE121600,GSM3439915,single-cell RNA,Chromium,differentiation day,7,d,168.0,clock,cell type=airway epithelial cells  (HAECs) | medium=begm,HAECs_BEGM_ALI7
+GSE121600,GSM3439916,single-cell RNA,Chromium,differentiation day,12,d,288.0,clock,cell type=airway epithelial cells  (HAECs) | medium=begm,HAECs_BEGM_ALI12
+GSE121600,GSM4080088,single-cell RNA,Chromium,differentiation day,14,d,336.0,clock,cell type=airway epithelial cells  (HAECs) | medium=begm,HAECs_BEGM_ALI14_D252
+GSE121600,GSM4080089,single-cell RNA,Chromium,differentiation day,14,d,336.0,clock,cell type=airway epithelial cells  (HAECs) | medium=begm,HAECs_BEGM_ALI14_D266
+GSE121600,GSM4080090,single-cell RNA,Chromium,differentiation day,14,d,336.0,clock,cell type=airway epithelial cells  (HAECs) | medium=begm,HAECs_BEGM_ALI14_D267
+GSE121600,GSM3439917,single-cell RNA,Chromium,differentiation day,17,d,408.0,clock,cell type=airway epithelial cells  (HAECs) | medium=begm,HAECs_BEGM_ALI17
+GSE121600,GSM3439918,single-cell RNA,Chromium,differentiation day,22,d,528.0,clock,cell type=airway epithelial cells  (HAECs) | medium=begm,HAECs_BEGM_ALI22
+GSE121600,GSM4080085,single-cell RNA,Chromium,differentiation day,31,d,744.0,clock,cell type=airway epithelial cells  (HAECs) | medium=begm,HAECs_BEGM_ALI31_D395
+GSE121600,GSM3439919,single-cell RNA,Chromium,differentiation day,62,d,1488.0,clock,cell type=airway epithelial cells  (HAECs) | medium=begm,HAECs_BEGM_ALI62
+GSE129096,GSM3693210,nuclear RNA,DroNc,time point,day 0,d,0.0,clock,cell type=human induced Pluripotent Stem Cells differentiating into Cardiomyocytes | sample type=Nuclei,Day0_DroNc_BioRep1_TechRep1
+GSE129096,GSM3693211,nuclear RNA,DroNc,time point,day 0,d,0.0,clock,cell type=human induced Pluripotent Stem Cells differentiating into Cardiomyocytes | sample type=Nuclei,Day0_DroNc_BioRep1_TechRep2
+GSE129096,GSM3693223,nuclear RNA,DroNc,time point,day 0,d,0.0,clock,cell type=human induced Pluripotent Stem Cells differentiating into Cardiomyocytes | sample type=Nuclei,Day0_DroNc_BioRep2
+GSE129096,GSM3693225,nuclear RNA,DroNc,time point,day 1,d,24.0,clock,cell type=human induced Pluripotent Stem Cells differentiating into Cardiomyocytes | sample type=Nuclei,Day1_DroNc_BioRep2
+GSE129096,GSM3693216,nuclear RNA,DroNc,time point,day 3,d,72.0,clock,cell type=human induced Pluripotent Stem Cells differentiating into Cardiomyocytes | sample type=Nuclei,Day3_DroNc_BioRep1_TechRep1
+GSE129096,GSM3693217,nuclear RNA,DroNc,time point,day 3,d,72.0,clock,cell type=human induced Pluripotent Stem Cells differentiating into Cardiomyocytes | sample type=Nuclei,Day3_DroNc_BioRep1_TechRep2
+GSE129096,GSM3693227,nuclear RNA,DroNc,time point,day 3,d,72.0,clock,cell type=human induced Pluripotent Stem Cells differentiating into Cardiomyocytes | sample type=Nuclei,Day3_DroNc_BioRep2
+GSE129096,GSM3693220,nuclear RNA,DroNc,time point,day 7,d,168.0,clock,cell type=human induced Pluripotent Stem Cells differentiating into Cardiomyocytes | sample type=Nuclei,Day7_DroNc_BioRep1_TechRep1
+GSE129096,GSM3693221,nuclear RNA,DroNc,time point,day 7,d,168.0,clock,cell type=human induced Pluripotent Stem Cells differentiating into Cardiomyocytes | sample type=Nuclei,Day7_DroNc_BioRep1_TechRep2
+GSE129096,GSM3693229,nuclear RNA,DroNc,time point,day 7,d,168.0,clock,cell type=human induced Pluripotent Stem Cells differentiating into Cardiomyocytes | sample type=Nuclei,Day7_DroNc_BioRep2
+GSE129096,GSM3693231,nuclear RNA,DroNc,time point,day 15,d,360.0,clock,cell type=human induced Pluripotent Stem Cells differentiating into Cardiomyocytes | sample type=Nuclei,Day15_DroNc_BioRep2
+GSE106340,GSM2836267,single-cell RNA,Single-cell,time point,D0,d,0.0,clock,cell types=2nd MEFs (OKSM) | strain=B6;129,D0
+GSE106340,GSM2836268,single-cell RNA,Single-cell,time point,D2,d,48.0,clock,cell types=2nd MEFs (OKSM) | strain=B6;129,D2-1
+GSE106340,GSM2836269,single-cell RNA,Single-cell,time point,D2,d,48.0,clock,cell types=2nd MEFs (OKSM) | strain=B6;129,D2-2
+GSE106340,GSM2836270,single-cell RNA,Single-cell,time point,D4,d,96.0,clock,cell types=2nd MEFs (OKSM) | strain=B6;129,D4-1
+GSE106340,GSM2836271,single-cell RNA,Single-cell,time point,D4,d,96.0,clock,cell types=2nd MEFs (OKSM) | strain=B6;129,D4-2
+GSE106340,GSM2836272,single-cell RNA,Single-cell,time point,D6,d,144.0,clock,cell types=2nd MEFs (OKSM) | strain=B6;129,D6-1
+GSE106340,GSM2836273,single-cell RNA,Single-cell,time point,D6,d,144.0,clock,cell types=2nd MEFs (OKSM) | strain=B6;129,D6-2
+GSE106340,GSM2836274,single-cell RNA,Single-cell,time point,D8,d,192.0,clock,cell types=2nd MEFs (OKSM) | strain=B6;129,D8-1
+GSE106340,GSM2836275,single-cell RNA,Single-cell,time point,D8,d,192.0,clock,cell types=2nd MEFs (OKSM) | strain=B6;129,D8-2
+GSE103221,GSM3619570,single-cell RNA,10x Genomics,time point,d0,d,0.0,clock,cell type=OG2 transgenic mouse embryonic fibroblasts (MEFs) | reprogramming=cip,10x_cip_d0
+GSE103221,GSM3619571,single-cell RNA,10x Genomics,time point,d3,d,72.0,clock,cell type=OG2 transgenic mouse embryonic fibroblasts (MEFs) | reprogramming=cip,10x_cip_d3
+GSE103221,GSM3619572,single-cell RNA,10x Genomics,time point,d6,d,144.0,clock,cell type=OG2 transgenic mouse embryonic fibroblasts (MEFs) | reprogramming=cip,10x_cip_d6
+GSE103221,GSM3619573,single-cell RNA,10x Genomics,time point,d9,d,216.0,clock,cell type=OG2 transgenic mouse embryonic fibroblasts (MEFs) | reprogramming=cip,10x_cip_d9
+GSE103221,GSM3619574,single-cell RNA,10x Genomics,time point,d12,d,288.0,clock,cell type=OG2 transgenic mouse embryonic fibroblasts (MEFs) | reprogramming=cip,10x_cip_d12
+GSE103221,GSM3619575,single-cell RNA,10x Genomics,time point,d16,d,384.0,clock,cell type=OG2 transgenic mouse embryonic fibroblasts (MEFs) | reprogramming=cip,10x_cip_d16
+GSE103221,GSM3619576,single-cell RNA,10x Genomics,time point,d18,d,432.0,clock,cell type=OG2 transgenic mouse embryonic fibroblasts (MEFs) | reprogramming=cip,10x_cip_d18
+GSE103221,GSM3619577,single-cell RNA,10x Genomics,time point,d22,d,528.0,clock,cell type=OG2 transgenic mouse embryonic fibroblasts (MEFs) | reprogramming=cip,10x_cip_d22
+GSE103221,GSM3619578,single-cell RNA,10x Genomics,time point,d26,d,624.0,clock,cell type=OG2 transgenic mouse embryonic fibroblasts (MEFs) | reprogramming=cip,10x_cip_d26
+GSE103221,GSM3619579,single-cell RNA,10x Genomics,time point,d32,d,768.0,clock,cell type=OG2 transgenic mouse embryonic fibroblasts (MEFs) | reprogramming=cip,10x_cip_d32
+GSE103221,GSM3619580,single-cell RNA,10x Genomics,time point,d36,d,864.0,clock,cell type=OG2 transgenic mouse embryonic fibroblasts (MEFs) | reprogramming=cip,10x_cip_d36
+GSE103221,GSM3619581,single-cell RNA,10x Genomics,time point,d40,d,960.0,clock,cell type=OG2 transgenic mouse embryonic fibroblasts (MEFs) | reprogramming=cip,10x_cip_d40

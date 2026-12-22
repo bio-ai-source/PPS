@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use ppsdesign, please cite this software version and the associated article."
+type: software
+title: "ppsdesign: phase-profiled separation for cyclic single-cell time courses"
+authors:
+  - family-names: Huang
+    given-names: Haihui
+    affiliation: "Shaoguan University; Chinese Medicine Guangdong Laboratory"
+  - family-names: Zhang
+    given-names: Di
+    affiliation: "Shaoguan University"
+  - family-names: Peng
+    given-names: Xindong
+    affiliation: "Shaoguan University"
+  - family-names: Zhang
+    given-names: Meng
+    affiliation: "Shaoguan University"
+  - family-names: Kang
+    given-names: Dingkui
+    affiliation: "Chinese Medicine Guangdong Laboratory"
+  - family-names: Zhou
+    given-names: Yanan
+    affiliation: "Chinese Medicine Guangdong Laboratory"
+  - family-names: Liang
+    given-names: Yong
+    affiliation: "Shenzhen University; Chinese Medicine Guangdong Laboratory"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/bio-ai-source/PPS"
+abstract: "Phase-profiled separation (PPS) for auditing temporal aliasing, bounding cell budgets and jointly optimizing collection schedules and cell allocations across axial (180-degree) and directed (360-degree) cyclic single-cell readouts, accompanying Phase-profiled separation resolves temporal aliasing and optimizes sampling design for cyclic single-cell time courses."

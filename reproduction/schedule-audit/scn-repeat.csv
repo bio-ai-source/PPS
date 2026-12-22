@@ -1,0 +1,4 @@
+design,CT,replays,successes,success_rate,conditional_mcse,combined_only,other_only,difference,paired_mcse
+Combined forecast,18-42-54,10000,8468,0.8468,0.003601981875,0,0,0,0
+Band PPS,14-42-54,10000,5476,0.5476,0.004977539713,3485,493,0.2992,0.005552568694
+Best observed regular in first stream,26-38-50,10000,4021,0.4021,0.004903464428,5083,636,0.4447,0.006117019927

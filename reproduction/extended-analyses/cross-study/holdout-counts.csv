@@ -1,0 +1,37 @@
+study,population,zt,reference_cells,evaluation_cells
+GSE288579,Hepatocyte-enriched,2,582,2377
+GSE288579,Hepatocyte-enriched,6,596,2410
+GSE288579,Hepatocyte-enriched,10,538,2193
+GSE288579,Hepatocyte-enriched,14,734,2893
+GSE288579,Hepatocyte-enriched,18,529,2141
+GSE288579,Hepatocyte-enriched,22,737,2965
+GSE288579,All classifiable,2,797,3280
+GSE288579,All classifiable,6,777,3077
+GSE288579,All classifiable,10,720,2877
+GSE288579,All classifiable,14,864,3468
+GSE288579,All classifiable,18,705,2874
+GSE288579,All classifiable,22,952,3910
+GSE292219,Hepatocyte-enriched,3,1610,6462
+GSE292219,Hepatocyte-enriched,7,1533,6103
+GSE292219,Hepatocyte-enriched,11,1834,7156
+GSE292219,Hepatocyte-enriched,15,1291,5185
+GSE292219,Hepatocyte-enriched,19,324,1441
+GSE292219,Hepatocyte-enriched,23,1475,5693
+GSE292219,All classifiable,3,1612,6463
+GSE292219,All classifiable,7,1591,6383
+GSE292219,All classifiable,11,1844,7189
+GSE292219,All classifiable,15,1320,5275
+GSE292219,All classifiable,19,1045,4270
+GSE292219,All classifiable,23,1485,5731
+GSE292219,Capped lower bounds,3,1742,6995
+GSE292219,Capped lower bounds,7,1538,6130
+GSE292219,Capped lower bounds,11,1856,7239
+GSE292219,Capped lower bounds,15,1302,5238
+GSE292219,Capped lower bounds,19,330,1463
+GSE292219,Capped lower bounds,23,1491,5779
+GSE292219,Shared marker gate,3,1610,6462
+GSE292219,Shared marker gate,7,1533,6103
+GSE292219,Shared marker gate,11,1834,7156
+GSE292219,Shared marker gate,15,1291,5185
+GSE292219,Shared marker gate,19,1043,4252
+GSE292219,Shared marker gate,23,1475,5693

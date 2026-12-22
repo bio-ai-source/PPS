@@ -1,0 +1,5 @@
+cells,allowance,replays,forecast,best_regular,regular_count,total_count
+300,shared,1000,183,67,30,220
+300,schedule-specific,1000,148,2,30,220
+600,shared,1000,826,408,30,220
+600,schedule-specific,1000,766,5,30,220

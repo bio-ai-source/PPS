@@ -1,0 +1,11 @@
+schedule,offset_sd,max_abs_change_covariance_entries,max_abs_change_axis_rate_deg_h,replays_with_changed_axis_rate,ci_events_identical,note
+equal,0.0,0.0,0.0,0,True,"exact alias: the APLS profile is tied across branches 60 deg/h apart, so rounding at the 1e-17 level selects the branch"
+equal,0.02,4.163336342344337e-17,120.00000000000003,2135,True,"exact alias: the APLS profile is tied across branches 60 deg/h apart, so rounding at the 1e-17 level selects the branch"
+equal,0.05,4.163336342344337e-17,120.00000000000003,2221,True,"exact alias: the APLS profile is tied across branches 60 deg/h apart, so rounding at the 1e-17 level selects the branch"
+equal,0.1,5.551115123125783e-17,120.00000000000003,2247,True,"exact alias: the APLS profile is tied across branches 60 deg/h apart, so rounding at the 1e-17 level selects the branch"
+equal,0.2,5.551115123125783e-17,120.00000000000003,2167,True,"exact alias: the APLS profile is tied across branches 60 deg/h apart, so rounding at the 1e-17 level selects the branch"
+shifted,0.0,0.0,0.0,0,True,
+shifted,0.02,4.163336342344337e-17,0.0,0,True,
+shifted,0.05,4.163336342344337e-17,0.0,0,True,
+shifted,0.1,5.551115123125783e-17,0.0,0,True,
+shifted,0.2,5.551115123125783e-17,0.0,0,True,

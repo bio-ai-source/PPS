@@ -1,0 +1,39 @@
+{
+  "figure_1d": {
+    "script": "assay_arms.py",
+    "inputs": [
+      "results/population.csv",
+      "cache/series/*-self.txt.gz",
+      "cache/series/*-gsm.txt.gz"
+    ],
+    "outputs": [
+      "results/arm-screen.csv",
+      "results/arms.csv",
+      "results/arm-samples.csv",
+      "results/arm-summary.csv"
+    ],
+    "eligibility": "Use single-cell or single-nucleus RNA expression libraries. Separate spatial assays, targeted recapture, non-expression libraries and bulk time courses. Exclude parent SuperSeries.",
+    "grouping": "Group by organism, assay, condition, time field, axis and unit. Use culture-medium, CHIR and reprogramming labels in sample titles and batch.set.id for activation and transfer arms. Require one time per sample and at least three distinct times.",
+    "selection": "One arm per GSE. Rank by decreasing number of times, then sample count, field priority and lexical order. Count each GSM once.",
+    "classification": "Use survey.classify on unique times in hours. Record the GCD on a one-minute grid separately from the four timing classes."
+  },
+  "scope": "The query, cached metadata and timestamp classification rules below govern the sample-resolved single-cell and single-nucleus RNA time-course census (assay_arms.py) and its shared parsing module (survey.py).",
+  "purpose": "Frequency of equally spaced and repeated-step collection schedules in single-cell and single-nucleus RNA time-course series deposited in GEO.",
+  "database": "NCBI GEO DataSets (E-utilities db=gds), entry type GSE",
+  "query": "(\"single cell\"[All Fields] OR \"single-cell\"[All Fields] OR \"scRNA-seq\"[All Fields] OR \"single nucleus\"[All Fields] OR \"single-nucleus\"[All Fields] OR \"snRNA-seq\"[All Fields]) AND (\"time course\"[All Fields] OR \"time-course\"[All Fields] OR \"time series\"[All Fields]) AND \"gse\"[Filter] AND \"expression profiling by high throughput sequencing\"[DataSet Type] AND (\"2016/01/01\"[PDAT] : \"2025/12/31\"[PDAT])",
+  "sampling": "Complete census of all 311 series returned by the query.",
+  "metadata": "Series and sample records from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi with targ=self or targ=gsm, form=text, view=brief; every response cached gzip-compressed in cache/.",
+  "time_parsing": "Per series, candidate time sources are each sample characteristic whose name suggests time (time, timepoint, day, hour, stage, age, hpf, dpf, hpi, dpi, week, collection, harvest, duration, post, developmental, differentiation) and, as fall-backs, sample titles and source names. A value needs an explicit unit (min, h, hpf, hpi, d, dpf, dpi, week, month, year), an embryonic or postnatal day (E12.5, P7), or a unit implied by the characteristic name (for example 'time (h)'). Donor ages in months or years are covariates, not collection times.",
+  "inclusion": "Single-cell or single-nucleus RNA expression arm with at least three distinct collection times on a single axis (clock time, embryonic day or postnatal day), excluding parent SuperSeries and non-expression/spatial/bulk assays.",
+  "classification": {
+    "unit": "hours (days x 24, weeks x 168)",
+    "equally spaced": "largest consecutive gap at most 1.05 times the smallest",
+    "repeated step": "not equally spaced; every difference is an integer multiple of the smallest gap (1-min resolution) and the shortest gap recurs",
+    "geometric": "consecutive gaps each at least 1.5 times the previous one, or positive times with ratios at least 1.5 that vary by at most a factor 1.5",
+    "irregular": "all other schedules",
+    "lattice gap g": "largest g such that every pairwise difference is an integer multiple of g (1-min resolution); for axial snapshots rates differing by pi/g radians per hour (180/g degrees per hour) give identical laws at every visit"
+  },
+  "context": "Lattice gaps of 6 h or more place the first half-turn alias at 30 degrees per hour or less, within the range of cell-cycle axis rotation in RPE1 (about 15-20 degrees per hour).",
+  "hit_count": 311,
+  "fetched_on": "2026-11-29"
+}

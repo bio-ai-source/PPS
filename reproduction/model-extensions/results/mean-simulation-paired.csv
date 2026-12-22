@@ -1,0 +1,241 @@
+mean_level,cells_per_visit,scenario,design,estimator,comparator,large_error_difference,large_error_mcse,mse_difference,mse_mcse
+matched,400,clean,Equal,"mean, given centre",covariance only,-0.3312,0.006746140680627448,-23.908591085848126,0.5394268129461555
+matched,400,clean,Equal,"mean, centre estimated",covariance only,-0.2336,0.00838929580220005,-23.04963282087236,0.5465330286228777
+matched,400,clean,Equal,"joint, given centre",covariance only,-0.3336,0.006674662405219063,-24.027064179409614,0.5393205301597984
+matched,400,clean,Equal,"joint, centre estimated",covariance only,-0.321,0.006746918124657818,-23.814562979933893,0.5406599499532956
+matched,400,offsets 0.25,Equal,"mean, given centre",covariance only,-0.268,0.007639821553850255,-22.46384160045525,0.5483690770477992
+matched,400,offsets 0.25,Equal,"mean, centre estimated",covariance only,-0.0902,0.009668065282012707,-19.99990050088383,0.5754232379473895
+matched,400,offsets 0.25,Equal,"joint, given centre",covariance only,-0.3124,0.0068884496185737994,-22.979677995867736,0.5467556201413915
+matched,400,offsets 0.25,Equal,"joint, centre estimated",covariance only,-0.2716,0.007308718866825762,-22.18249469117679,0.5554927430691857
+matched,400,offsets 0.5,Equal,"mean, given centre",covariance only,-0.0148,0.009611174066334802,-14.484801604544007,0.6164785006767672
+matched,400,offsets 0.5,Equal,"mean, centre estimated",covariance only,0.1534,0.010590378615698531,-10.49596375425599,0.6558465239854264
+matched,400,offsets 0.5,Equal,"joint, given centre",covariance only,-0.1516,0.008502819978661072,-16.26058682062574,0.6090303537806345
+matched,400,offsets 0.5,Equal,"joint, centre estimated",covariance only,-0.0844,0.009079196790623748,-13.537020674066849,0.6387332814144987
+matched,400,offsets 1,Equal,"mean, given centre",covariance only,0.2778,0.009772642063770744,-1.7002197969589605,0.6735347685749936
+matched,400,offsets 1,Equal,"mean, centre estimated",covariance only,0.3582,0.01025278381295456,4.701115495190556,0.7252212139843517
+matched,400,offsets 1,Equal,"joint, given centre",covariance only,0.1684,0.009766645558895573,-2.3561077433198836,0.6813133642125698
+matched,400,offsets 1,Equal,"joint, centre estimated",covariance only,0.2224,0.01026297782043538,3.4726565622710384,0.7275088359412045
+matched,400,centre misspecified,Equal,"mean, given centre",covariance only,0.3444,0.007780092156703116,-11.41862837179915,0.4895036043316861
+matched,400,centre misspecified,Equal,"mean, centre estimated",covariance only,-0.2336,0.00838929580220005,-23.049632820872358,0.5465330286228777
+matched,400,centre misspecified,Equal,"joint, given centre",covariance only,0.1998,0.00809376882661988,-13.022259649351469,0.5043350824798425
+matched,400,centre misspecified,Equal,"joint, centre estimated",covariance only,-0.321,0.006746918124657818,-23.81456297993389,0.5406599499532956
+matched,400,clean,Targeted PPS,"mean, given centre",covariance only,-0.1428,0.005169814058114576,-8.654289010720749,0.355925501816347
+matched,400,clean,Targeted PPS,"mean, centre estimated",covariance only,-0.0582,0.006549132020813537,-7.6584499821314385,0.3719143549540815
+matched,400,clean,Targeted PPS,"joint, given centre",covariance only,-0.1472,0.005019110508253311,-8.798481377828692,0.3547158328079009
+matched,400,clean,Targeted PPS,"joint, centre estimated",covariance only,-0.1408,0.005031911766635563,-8.61209109540091,0.3547368682627588
+matched,400,offsets 0.25,Targeted PPS,"mean, given centre",covariance only,-0.0682,0.006362220333304553,-7.074106095442551,0.3895300474286993
+matched,400,offsets 0.25,Targeted PPS,"mean, centre estimated",covariance only,0.0898,0.007952348078900572,-3.9527795804916734,0.4252518735017867
+matched,400,offsets 0.25,Targeted PPS,"joint, given centre",covariance only,-0.1338,0.005136612595650129,-8.149940780212015,0.3620335672564731
+matched,400,offsets 0.25,Targeted PPS,"joint, centre estimated",covariance only,-0.0986,0.005501059928056266,-6.977426120210105,0.3731404846604637
+matched,400,offsets 0.5,Targeted PPS,"mean, given centre",covariance only,0.1836,0.008322983984874806,0.9223963939725741,0.4958723502653038
+matched,400,offsets 0.5,Targeted PPS,"mean, centre estimated",covariance only,0.334,0.008732929222807323,6.204386600225349,0.5372355773533074
+matched,400,offsets 0.5,Targeted PPS,"joint, given centre",covariance only,0.0094,0.006778754922820321,-1.9055289192558833,0.4539053914607385
+matched,400,offsets 0.5,Targeted PPS,"joint, centre estimated",covariance only,0.0728,0.007132335244589128,1.428153712230406,0.479959336225398
+matched,400,offsets 1,Targeted PPS,"mean, given centre",covariance only,0.4668,0.008524909783532226,13.942241965557407,0.5955469605092538
+matched,400,offsets 1,Targeted PPS,"mean, centre estimated",covariance only,0.5444,0.008386882374231311,20.056442453504918,0.6293070703290088
+matched,400,offsets 1,Targeted PPS,"joint, given centre",covariance only,0.3262,0.0084079040533366,11.941896595044767,0.581636774670432
+matched,400,offsets 1,Targeted PPS,"joint, centre estimated",covariance only,0.377,0.008468089613858705,17.09843421732015,0.6074909292211083
+matched,400,centre misspecified,Targeted PPS,"mean, given centre",covariance only,0.5316,0.008087853279711175,5.522128382326683,0.4377567323508082
+matched,400,centre misspecified,Targeted PPS,"mean, centre estimated",covariance only,-0.0582,0.006549132020813537,-7.6584499821314385,0.3719143549540814
+matched,400,centre misspecified,Targeted PPS,"joint, given centre",covariance only,0.3488,0.008168295796017811,4.634417503563537,0.44340827847306874
+matched,400,centre misspecified,Targeted PPS,"joint, centre estimated",covariance only,-0.1408,0.005031911766635563,-8.61209109540091,0.3547368682627588
+matched,400,clean,Classical earlier,"mean, given centre",covariance only,-0.1392,0.005150725967822315,-1.7128323720493435,0.11465501842724801
+matched,400,clean,Classical earlier,"mean, centre estimated",covariance only,-0.0154,0.006817760950112183,-0.4564102793826809,0.12878030928981132
+matched,400,clean,Classical earlier,"joint, given centre",covariance only,-0.1442,0.004984600410088019,-1.9839837192164054,0.10072204923598797
+matched,400,clean,Classical earlier,"joint, centre estimated",covariance only,-0.1102,0.004892441026301612,-1.6340530822085044,0.0990907013496778
+matched,400,offsets 0.25,Classical earlier,"mean, given centre",covariance only,-0.042,0.006558643393311771,1.5608006282494857,0.2278989093055626
+matched,400,offsets 0.25,Classical earlier,"mean, centre estimated",covariance only,0.1452,0.007987249290603496,3.9017244053938236,0.24251675649160395
+matched,400,offsets 0.25,Classical earlier,"joint, given centre",covariance only,-0.1154,0.005301149727906913,-1.4028745979428645,0.11583654874579942
+matched,400,offsets 0.25,Classical earlier,"joint, centre estimated",covariance only,-0.0512,0.005618008935991556,-0.6851996397948694,0.1185817064288474
+matched,400,offsets 0.5,Classical earlier,"mean, given centre",covariance only,0.216,0.008364376399858611,10.781043285949007,0.3951354801020431
+matched,400,offsets 0.5,Classical earlier,"mean, centre estimated",covariance only,0.375,0.008429069334272224,14.80688050939219,0.42449768672020716
+matched,400,offsets 0.5,Classical earlier,"joint, given centre",covariance only,0.0358,0.0069132648326336536,2.1460944888023654,0.218029574317239
+matched,400,offsets 0.5,Classical earlier,"joint, centre estimated",covariance only,0.1182,0.007114483479145553,3.8259628638403376,0.24127094090574558
+matched,400,offsets 1,Classical earlier,"mean, given centre",covariance only,0.4814,0.008448969464792934,22.413116978597177,0.4986267600023455
+matched,400,offsets 1,Classical earlier,"mean, centre estimated",covariance only,0.5544,0.007958693118799836,28.138049162510654,0.5403402059141349
+matched,400,offsets 1,Classical earlier,"joint, given centre",covariance only,0.3384,0.008346916928090326,13.333361329837807,0.4119666053150592
+matched,400,offsets 1,Classical earlier,"joint, centre estimated",covariance only,0.3824,0.008131867771594109,16.0104633276413,0.44643491439826666
+matched,400,centre misspecified,Classical earlier,"mean, given centre",covariance only,0.5312,0.008535800136882035,10.820146170116448,0.22184663839129318
+matched,400,centre misspecified,Classical earlier,"mean, centre estimated",covariance only,-0.0154,0.006817760950112183,-0.45641027938268025,0.1287803092898114
+matched,400,centre misspecified,Classical earlier,"joint, given centre",covariance only,0.391,0.0085812893964451,6.8260821200383655,0.18256898809826455
+matched,400,centre misspecified,Classical earlier,"joint, centre estimated",covariance only,-0.1102,0.004892441026301612,-1.6340530822085018,0.09909070134967782
+matched,1600,clean,Equal,"mean, given centre",covariance only,-0.259,0.006196085723717768,-22.837703781882684,0.5477184246967068
+matched,1600,clean,Equal,"mean, centre estimated",covariance only,-0.2322,0.0068048433618001615,-22.62355937595594,0.5492775521710033
+matched,1600,clean,Equal,"joint, given centre",covariance only,-0.259,0.006196085723717768,-22.86321971880569,0.5477066831784602
+matched,1600,clean,Equal,"joint, centre estimated",covariance only,-0.259,0.006196085723717768,-22.85111641853971,0.5477415450789972
+matched,1600,offsets 0.25,Equal,"mean, given centre",covariance only,-0.2354,0.006591362318325574,-22.306711655813498,0.551168317143147
+matched,1600,offsets 0.25,Equal,"mean, centre estimated",covariance only,-0.1,0.008746159103275674,-20.677596437701176,0.5664579220966711
+matched,1600,offsets 0.25,Equal,"joint, given centre",covariance only,-0.2578,0.006212531779413448,-22.720227158050367,0.5482079795448949
+matched,1600,offsets 0.25,Equal,"joint, centre estimated",covariance only,-0.2522,0.006315616312117162,-22.494950475159964,0.5505766788028712
+matched,1600,offsets 0.5,Equal,"mean, given centre",covariance only,0.022,0.008957636286965992,-14.122736794695752,0.6167582724763183
+matched,1600,offsets 0.5,Equal,"mean, centre estimated",covariance only,0.1918,0.010252003351274467,-10.302393925306623,0.6546447312071328
+matched,1600,offsets 0.5,Equal,"joint, given centre",covariance only,-0.1248,0.007803663974972707,-16.1244288847272,0.6084233006255833
+matched,1600,offsets 0.5,Equal,"joint, centre estimated",covariance only,-0.0824,0.008537952173997292,-13.930147660423449,0.641720549029899
+matched,1600,offsets 1,Equal,"mean, given centre",covariance only,0.3336,0.00940637570910264,-0.9196633168214614,0.6744268558526537
+matched,1600,offsets 1,Equal,"mean, centre estimated",covariance only,0.4266,0.00991070796797511,6.203030293902846,0.7265944389588269
+matched,1600,offsets 1,Equal,"joint, given centre",covariance only,0.2246,0.009400459655162915,-1.5910302814489417,0.6732138339070715
+matched,1600,offsets 1,Equal,"joint, centre estimated",covariance only,0.2796,0.010039169536619898,4.6984530499733665,0.7233432755825259
+matched,1600,centre misspecified,Equal,"mean, given centre",covariance only,0.4294,0.007063505264479122,-10.25339545269435,0.4974087883310819
+matched,1600,centre misspecified,Equal,"mean, centre estimated",covariance only,-0.2322,0.0068048433618001615,-22.623559375955935,0.5492775521710033
+matched,1600,centre misspecified,Equal,"joint, given centre",covariance only,0.2992,0.007350284166987498,-11.466823220768942,0.5035222207378057
+matched,1600,centre misspecified,Equal,"joint, centre estimated",covariance only,-0.259,0.006196085723717768,-22.85111641853971,0.5477415450789972
+matched,1600,clean,Targeted PPS,"mean, given centre",covariance only,-0.0032,0.0007987988582385336,-0.24183386930872353,0.0613586469176755
+matched,1600,clean,Targeted PPS,"mean, centre estimated",covariance only,0.0208,0.0022966338204818536,-0.05760650357904893,0.06239421229676309
+matched,1600,clean,Targeted PPS,"joint, given centre",covariance only,-0.0032,0.0007987988582385336,-0.2726029748324013,0.061363206335113815
+matched,1600,clean,Targeted PPS,"joint, centre estimated",covariance only,-0.0032,0.0007987988582385336,-0.2628959671147297,0.06135762696844807
+matched,1600,offsets 0.25,Targeted PPS,"mean, given centre",covariance only,0.0282,0.0026004431277942184,0.6036404197559935,0.12722670752482473
+matched,1600,offsets 0.25,Targeted PPS,"mean, centre estimated",covariance only,0.149,0.005154135526216255,2.5654281770261287,0.19567611361940548
+matched,1600,offsets 0.25,Targeted PPS,"joint, given centre",covariance only,-0.0022,0.0009160785119016785,-0.09141712554213577,0.07811621192668472
+matched,1600,offsets 0.25,Targeted PPS,"joint, centre estimated",covariance only,0.0026,0.0013111032752455738,0.16882217121267315,0.1013848907805472
+matched,1600,offsets 0.5,Targeted PPS,"mean, given centre",covariance only,0.2928,0.006522433627725591,8.773933475025903,0.3710555262983743
+matched,1600,offsets 0.5,Targeted PPS,"mean, centre estimated",covariance only,0.4438,0.007100591220393962,13.953450919515003,0.421582368818851
+matched,1600,offsets 0.5,Targeted PPS,"joint, given centre",covariance only,0.1074,0.004522956934117942,5.340703385009146,0.31093524299636033
+matched,1600,offsets 0.5,Targeted PPS,"joint, centre estimated",covariance only,0.149,0.005146367361489449,8.059949510456422,0.34976912505765656
+matched,1600,offsets 1,Targeted PPS,"mean, given centre",covariance only,0.592,0.006991207005594886,21.531173557924216,0.4889639015484466
+matched,1600,offsets 1,Targeted PPS,"mean, centre estimated",covariance only,0.681,0.00664655063375473,28.53485094666026,0.5337911607469172
+matched,1600,offsets 1,Targeted PPS,"joint, given centre",covariance only,0.4448,0.0070795915223425595,19.735364456660157,0.4904070959007302
+matched,1600,offsets 1,Targeted PPS,"joint, centre estimated",covariance only,0.4966,0.0071279625118201885,25.53277191342121,0.5272543238087259
+matched,1600,centre misspecified,Targeted PPS,"mean, given centre",covariance only,0.684,0.006599811474754446,12.588074591368276,0.22780030428909223
+matched,1600,centre misspecified,Targeted PPS,"mean, centre estimated",covariance only,0.0208,0.0022966338204818536,-0.05760650357904693,0.062394212296763105
+matched,1600,centre misspecified,Targeted PPS,"joint, given centre",covariance only,0.5208,0.007093908422537005,12.79045676997846,0.28840379102825653
+matched,1600,centre misspecified,Targeted PPS,"joint, centre estimated",covariance only,-0.0032,0.0007987988582385336,-0.2628959671147298,0.06135762696844807
+matched,1600,clean,Classical earlier,"mean, given centre",covariance only,-0.0034,0.0008233004097611895,-0.05468877086443713,0.0069560904413655785
+matched,1600,clean,Classical earlier,"mean, centre estimated",covariance only,0.0306,0.002700775228960654,0.24560369872255905,0.019182239180445433
+matched,1600,clean,Classical earlier,"joint, given centre",covariance only,-0.0034,0.0008233004097611895,-0.07820654857607164,0.006811585991738046
+matched,1600,clean,Classical earlier,"joint, centre estimated",covariance only,-0.0032,0.0007987988582385335,-0.05800940027333359,0.006319993492143607
+matched,1600,offsets 0.25,Classical earlier,"mean, given centre",covariance only,0.0394,0.002975113150730898,1.472499930998969,0.12643185948338678
+matched,1600,offsets 0.25,Classical earlier,"mean, centre estimated",covariance only,0.1976,0.005702398747044445,3.3084854510732518,0.1485360739828573
+matched,1600,offsets 0.25,Classical earlier,"joint, given centre",covariance only,0.0016,0.0012648351519436508,0.08080701214133293,0.015014430199184052
+matched,1600,offsets 0.25,Classical earlier,"joint, centre estimated",covariance only,0.0126,0.0018997288738024673,0.21466454693872183,0.023508014001533486
+matched,1600,offsets 0.5,Classical earlier,"mean, given centre",covariance only,0.3222,0.0066517878240553675,11.457800852280846,0.3597434159565619
+matched,1600,offsets 0.5,Classical earlier,"mean, centre estimated",covariance only,0.4914,0.00709896380166933,15.401374470820464,0.39250746614220033
+matched,1600,offsets 0.5,Classical earlier,"joint, given centre",covariance only,0.1282,0.004812232695610566,2.916701465555208,0.17332482853209036
+matched,1600,offsets 0.5,Classical earlier,"joint, centre estimated",covariance only,0.1772,0.00545948653250832,3.8234724148345705,0.18120475937628525
+matched,1600,offsets 1,Classical earlier,"mean, given centre",covariance only,0.6068,0.0069432264602802465,22.70543153955619,0.47006873226692336
+matched,1600,offsets 1,Classical earlier,"mean, centre estimated",covariance only,0.6966,0.006514458967184229,29.39050767705359,0.5224255039455726
+matched,1600,offsets 1,Classical earlier,"joint, given centre",covariance only,0.4526,0.007085244395052827,13.654359738949351,0.3761627771142986
+matched,1600,offsets 1,Classical earlier,"joint, centre estimated",covariance only,0.4944,0.007088284471954485,16.74019332343222,0.4210366377290868
+matched,1600,centre misspecified,Classical earlier,"mean, given centre",covariance only,0.6874,0.006604920362472126,13.013221499608232,0.19160412187277684
+matched,1600,centre misspecified,Classical earlier,"mean, centre estimated",covariance only,0.0306,0.002700775228960654,0.2456036987225564,0.019182239180445336
+matched,1600,centre misspecified,Classical earlier,"joint, given centre",covariance only,0.5552,0.00707393809133385,8.94309707609903,0.1484730564798576
+matched,1600,centre misspecified,Classical earlier,"joint, centre estimated",covariance only,-0.0032,0.0007987988582385335,-0.058009400273334476,0.006319993492143616
+mean-dominant,400,clean,Equal,"mean, given centre",covariance only,-0.3114,0.0065493959200359445,-22.68356400206791,0.5262639573635297
+mean-dominant,400,clean,Equal,"mean, centre estimated",covariance only,-0.3042,0.006718742464186286,-22.609071479702322,0.5267668843085684
+mean-dominant,400,clean,Equal,"joint, given centre",covariance only,-0.3114,0.0065493959200359445,-22.685024321693565,0.5262609048130356
+mean-dominant,400,clean,Equal,"joint, centre estimated",covariance only,-0.3106,0.006556990683641778,-22.651751634687603,0.5264200869087963
+mean-dominant,400,offsets 0.25,Equal,"mean, given centre",covariance only,-0.2962,0.006801644247745877,-22.19421120809289,0.5291965227159867
+mean-dominant,400,offsets 0.25,Equal,"mean, centre estimated",covariance only,-0.1722,0.008637381134960648,-20.95400720679299,0.5386231514294364
+mean-dominant,400,offsets 0.25,Equal,"joint, given centre",covariance only,-0.3008,0.006722567261256404,-22.281861418556982,0.5281821944183879
+mean-dominant,400,offsets 0.25,Equal,"joint, centre estimated",covariance only,-0.2188,0.008007380072603362,-21.36548914087268,0.536187590058317
+mean-dominant,400,offsets 0.5,Equal,"mean, given centre",covariance only,-0.0456,0.00907306960837531,-14.609093994120878,0.5915169854979548
+mean-dominant,400,offsets 0.5,Equal,"mean, centre estimated",covariance only,0.1462,0.010412818895931682,-10.222763039093325,0.6294695228086232
+mean-dominant,400,offsets 0.5,Equal,"joint, given centre",covariance only,-0.064,0.008926182574150577,-14.810832262595042,0.5910548663519687
+mean-dominant,400,offsets 0.5,Equal,"joint, centre estimated",covariance only,0.1006,0.01021551757670026,-10.767455908140706,0.6282825640834285
+mean-dominant,400,offsets 1,Equal,"mean, given centre",covariance only,0.2996,0.00957007237470289,-0.6383845689834623,0.657487875589752
+mean-dominant,400,offsets 1,Equal,"mean, centre estimated",covariance only,0.3938,0.010040143071419795,6.425788960117568,0.7147630425897541
+mean-dominant,400,offsets 1,Equal,"joint, given centre",covariance only,0.2868,0.009569089062867929,-0.7994045340636218,0.6574656178165065
+mean-dominant,400,offsets 1,Equal,"joint, centre estimated",covariance only,0.3764,0.010075957174511834,6.331617219942692,0.7156048610568271
+mean-dominant,400,centre misspecified,Equal,"mean, given centre",covariance only,0.3742,0.007518389271343104,-10.047756513431244,0.476833712052565
+mean-dominant,400,centre misspecified,Equal,"mean, centre estimated",covariance only,-0.3042,0.006718742464186286,-22.609071479702322,0.5267668843085684
+mean-dominant,400,centre misspecified,Equal,"joint, given centre",covariance only,0.3672,0.007494268797752225,-10.103506480041816,0.47666189482149146
+mean-dominant,400,centre misspecified,Equal,"joint, centre estimated",covariance only,-0.3106,0.006556990683641778,-22.6517516346876,0.5264200869087963
+mean-dominant,400,clean,Targeted PPS,"mean, given centre",covariance only,-0.1414,0.0049280894079797915,-8.428392569887176,0.33770982746794875
+mean-dominant,400,clean,Targeted PPS,"mean, centre estimated",covariance only,-0.1358,0.005071174948971156,-8.367199517009912,0.3379391796424406
+mean-dominant,400,clean,Targeted PPS,"joint, given centre",covariance only,-0.1414,0.0049280894079797915,-8.430219117629703,0.3377049084017722
+mean-dominant,400,clean,Targeted PPS,"joint, centre estimated",covariance only,-0.141,0.004930381499675909,-8.403667738120046,0.33775535183997174
+mean-dominant,400,offsets 0.25,Targeted PPS,"mean, given centre",covariance only,-0.1184,0.00534434284080653,-7.6801737999384905,0.34742488775034386
+mean-dominant,400,offsets 0.25,Targeted PPS,"mean, centre estimated",covariance only,-0.009,0.006837627558599987,-6.165246056753022,0.36250424810708637
+mean-dominant,400,offsets 0.25,Targeted PPS,"joint, given centre",covariance only,-0.1274,0.005192228793877403,-7.829223534009204,0.3435189467716214
+mean-dominant,400,offsets 0.25,Targeted PPS,"joint, centre estimated",covariance only,-0.0532,0.006293001857180315,-6.607430001354072,0.3608187280105433
+mean-dominant,400,offsets 0.5,Targeted PPS,"mean, given centre",covariance only,0.1396,0.008007196203304102,-0.2567512094267948,0.47393235438538056
+mean-dominant,400,offsets 0.5,Targeted PPS,"mean, centre estimated",covariance only,0.307,0.008593309548352064,4.830305632258968,0.5167958796151874
+mean-dominant,400,offsets 0.5,Targeted PPS,"joint, given centre",covariance only,0.1132,0.007813409106937537,-0.5052350874198973,0.47267479330675305
+mean-dominant,400,offsets 0.5,Targeted PPS,"joint, centre estimated",covariance only,0.2546,0.008431487768905286,4.2687638297315145,0.513536384601631
+mean-dominant,400,offsets 1,Targeted PPS,"mean, given centre",covariance only,0.4634,0.008470326870166078,12.505721051281679,0.5724569990233404
+mean-dominant,400,offsets 1,Targeted PPS,"mean, centre estimated",covariance only,0.5554,0.008268000965650259,20.059311635660112,0.6191770139133833
+mean-dominant,400,offsets 1,Targeted PPS,"joint, given centre",covariance only,0.446,0.008465880593703491,12.290494799199067,0.5720005764739255
+mean-dominant,400,offsets 1,Targeted PPS,"joint, centre estimated",covariance only,0.5364,0.008322791705452833,19.81017855639573,0.619388646172904
+mean-dominant,400,centre misspecified,Targeted PPS,"mean, given centre",covariance only,0.546,0.007868238801432456,4.019507345571369,0.35906891003687164
+mean-dominant,400,centre misspecified,Targeted PPS,"mean, centre estimated",covariance only,-0.1358,0.005071174948971156,-8.367199517009908,0.3379391796424406
+mean-dominant,400,centre misspecified,Targeted PPS,"joint, given centre",covariance only,0.5344,0.007895302094222349,4.023216303942688,0.3605177620653145
+mean-dominant,400,centre misspecified,Targeted PPS,"joint, centre estimated",covariance only,-0.141,0.004930381499675909,-8.403667738120046,0.33775535183997174
+mean-dominant,400,clean,Classical earlier,"mean, given centre",covariance only,-0.1488,0.005033565272833081,-2.2479990351181947,0.10952049072271249
+mean-dominant,400,clean,Classical earlier,"mean, centre estimated",covariance only,-0.1376,0.005266763309581306,-2.146679997030265,0.10978594756261366
+mean-dominant,400,clean,Classical earlier,"joint, given centre",covariance only,-0.1488,0.005033565272833081,-2.2492025372443356,0.10951379644334862
+mean-dominant,400,clean,Classical earlier,"joint, centre estimated",covariance only,-0.1464,0.005055543462768447,-2.2016138938389296,0.10944130933024328
+mean-dominant,400,offsets 0.25,Classical earlier,"mean, given centre",covariance only,-0.1192,0.005611111201338177,-1.0835153030388158,0.14881745627261364
+mean-dominant,400,offsets 0.25,Classical earlier,"mean, centre estimated",covariance only,0.0266,0.0073040507823786596,0.38425739087203553,0.1632674706991817
+mean-dominant,400,offsets 0.25,Classical earlier,"joint, given centre",covariance only,-0.1282,0.005414685195203192,-1.4451898251871291,0.13350404548026856
+mean-dominant,400,offsets 0.25,Classical earlier,"joint, centre estimated",covariance only,-0.017,0.006805252551702875,-0.33930488625498445,0.14318191040234568
+mean-dominant,400,offsets 0.5,Classical earlier,"mean, given centre",covariance only,0.1616,0.0082407930524936,8.598477127123752,0.3678633816499765
+mean-dominant,400,offsets 0.5,Classical earlier,"mean, centre estimated",covariance only,0.3452,0.008420307138962503,13.031083078886825,0.4027253098175601
+mean-dominant,400,offsets 0.5,Classical earlier,"joint, given centre",covariance only,0.1362,0.008095864413644833,7.378714517475662,0.34964994510448666
+mean-dominant,400,offsets 0.5,Classical earlier,"joint, centre estimated",covariance only,0.3042,0.00832984689354216,11.273450648098807,0.382582250835564
+mean-dominant,400,offsets 1,Classical earlier,"mean, given centre",covariance only,0.4702,0.008475656868459835,21.367067940780178,0.4925292110432287
+mean-dominant,400,offsets 1,Classical earlier,"mean, centre estimated",covariance only,0.5566,0.007970695979579183,27.32275239456673,0.5338114802811955
+mean-dominant,400,offsets 1,Classical earlier,"joint, given centre",covariance only,0.453,0.008488380912877581,20.306552555977305,0.48509148986926376
+mean-dominant,400,offsets 1,Classical earlier,"joint, centre estimated",covariance only,0.5414,0.008024343338691549,25.88354206576648,0.525180663783102
+mean-dominant,400,centre misspecified,Classical earlier,"mean, given centre",covariance only,0.5404,0.008495175195387089,10.895177319507514,0.22255818100873953
+mean-dominant,400,centre misspecified,Classical earlier,"mean, centre estimated",covariance only,-0.1376,0.005266763309581306,-2.1466799970302652,0.10978594756261369
+mean-dominant,400,centre misspecified,Classical earlier,"joint, given centre",covariance only,0.5344,0.008495749734585556,10.742801787391377,0.22066731040901874
+mean-dominant,400,centre misspecified,Classical earlier,"joint, centre estimated",covariance only,-0.1464,0.005055543462768447,-2.2016138938389282,0.10944130933024328
+mean-dominant,1600,clean,Equal,"mean, given centre",covariance only,-0.2616,0.006216173755875284,-23.03456066393971,0.5478320612027039
+mean-dominant,1600,clean,Equal,"mean, centre estimated",covariance only,-0.2614,0.006221072925924428,-23.01323349642282,0.5479826486264434
+mean-dominant,1600,clean,Equal,"joint, given centre",covariance only,-0.2616,0.006216173755875284,-23.035092318279805,0.5478304062701408
+mean-dominant,1600,clean,Equal,"joint, centre estimated",covariance only,-0.2616,0.006216173755875284,-23.028729172283764,0.5478585333526217
+mean-dominant,1600,offsets 0.25,Equal,"mean, given centre",covariance only,-0.247,0.0064688924333198465,-22.57548826992395,0.5496525462286602
+mean-dominant,1600,offsets 0.25,Equal,"mean, centre estimated",covariance only,-0.1212,0.008529751657150782,-21.342650650987704,0.5595664722254772
+mean-dominant,1600,offsets 0.25,Equal,"joint, given centre",covariance only,-0.2524,0.006380202927641062,-22.653408678409377,0.5491887516804134
+mean-dominant,1600,offsets 0.25,Equal,"joint, centre estimated",covariance only,-0.1712,0.007837754658039247,-21.80293830033555,0.5564330742557433
+mean-dominant,1600,offsets 0.5,Equal,"mean, given centre",covariance only,0.0068,0.008931220820306047,-15.164604124251687,0.608231498521842
+mean-dominant,1600,offsets 0.5,Equal,"mean, centre estimated",covariance only,0.1902,0.010308542341623369,-10.855487323045082,0.6482403342647522
+mean-dominant,1600,offsets 0.5,Equal,"joint, given centre",covariance only,-0.0148,0.008821097117188438,-15.422562833514906,0.6073610658048285
+mean-dominant,1600,offsets 0.5,Equal,"joint, centre estimated",covariance only,0.1476,0.010130319475442762,-11.269800351796803,0.6476104487448101
+mean-dominant,1600,offsets 1,Equal,"mean, given centre",covariance only,0.3538,0.009337159552546048,0.2849979370713806,0.6780526346634036
+mean-dominant,1600,offsets 1,Equal,"mean, centre estimated",covariance only,0.4288,0.009990298955218652,5.640971131839072,0.7205415249498606
+mean-dominant,1600,offsets 1,Equal,"joint, given centre",covariance only,0.3372,0.009367859059394058,0.22813747093606554,0.679424577549747
+mean-dominant,1600,offsets 1,Equal,"joint, centre estimated",covariance only,0.412,0.010015551020909959,5.628162691538905,0.7205081351102994
+mean-dominant,1600,centre misspecified,Equal,"mean, given centre",covariance only,0.436,0.007042067746310648,-10.381991397017474,0.4956338023277084
+mean-dominant,1600,centre misspecified,Equal,"mean, centre estimated",covariance only,-0.2614,0.006221072925924428,-23.01323349642282,0.5479826486264434
+mean-dominant,1600,centre misspecified,Equal,"joint, given centre",covariance only,0.426,0.007028134812010024,-10.44140970728599,0.49565701982053856
+mean-dominant,1600,centre misspecified,Equal,"joint, centre estimated",covariance only,-0.2616,0.006216173755875284,-23.028729172283768,0.5478585333526217
+mean-dominant,1600,clean,Targeted PPS,"mean, given centre",covariance only,-0.0028,0.0007473578184121367,-0.25110629436935494,0.056608611315833106
+mean-dominant,1600,clean,Targeted PPS,"mean, centre estimated",covariance only,-0.0028,0.0007473578184121367,-0.23535575398164518,0.056631453629452995
+mean-dominant,1600,clean,Targeted PPS,"joint, given centre",covariance only,-0.0028,0.0007473578184121367,-0.2517506049788795,0.05660848839609253
+mean-dominant,1600,clean,Targeted PPS,"joint, centre estimated",covariance only,-0.0028,0.0007473578184121367,-0.24639270374020789,0.05660834149719143
+mean-dominant,1600,offsets 0.25,Targeted PPS,"mean, given centre",covariance only,0.0184,0.0021755998361209228,0.44744812967721476,0.10600992716142316
+mean-dominant,1600,offsets 0.25,Targeted PPS,"mean, centre estimated",covariance only,0.1302,0.004867682288951615,1.9996193188404707,0.1652161470797428
+mean-dominant,1600,offsets 0.25,Targeted PPS,"joint, given centre",covariance only,0.0104,0.0017829761077367673,0.33722478970079917,0.10087924224701025
+mean-dominant,1600,offsets 0.25,Targeted PPS,"joint, centre estimated",covariance only,0.0756,0.003885865153295713,1.4605702482807286,0.15654751256330826
+mean-dominant,1600,offsets 0.5,Targeted PPS,"mean, given centre",covariance only,0.2714,0.0063400668205830365,7.504900842068132,0.3325968477364496
+mean-dominant,1600,offsets 0.5,Targeted PPS,"mean, centre estimated",covariance only,0.4438,0.007061039842454604,12.864858681024865,0.3967147010627255
+mean-dominant,1600,offsets 0.5,Targeted PPS,"joint, given centre",covariance only,0.245,0.00614186816114623,7.180364398034378,0.32832982037045133
+mean-dominant,1600,offsets 0.5,Targeted PPS,"joint, centre estimated",covariance only,0.3862,0.0069324976671313035,12.271068396668861,0.3923533699600389
+mean-dominant,1600,offsets 1,Targeted PPS,"mean, given centre",covariance only,0.6076,0.0069292171859570125,21.969752233093146,0.4840363956179366
+mean-dominant,1600,offsets 1,Targeted PPS,"mean, centre estimated",covariance only,0.6846,0.006590391084824192,28.393353386199205,0.524986396330673
+mean-dominant,1600,offsets 1,Targeted PPS,"joint, given centre",covariance only,0.5896,0.006980265956434934,21.76335666462858,0.4834104550104262
+mean-dominant,1600,offsets 1,Targeted PPS,"joint, centre estimated",covariance only,0.6632,0.006702397811774937,28.290913784963905,0.5274275211028562
+mean-dominant,1600,centre misspecified,Targeted PPS,"mean, given centre",covariance only,0.6932,0.006540895096371165,12.072296326312683,0.1880398527452626
+mean-dominant,1600,centre misspecified,Targeted PPS,"mean, centre estimated",covariance only,-0.0028,0.0007473578184121367,-0.2353557539816453,0.056631453629452995
+mean-dominant,1600,centre misspecified,Targeted PPS,"joint, given centre",covariance only,0.6806,0.00661252395796181,12.054027830735093,0.19116436846177504
+mean-dominant,1600,centre misspecified,Targeted PPS,"joint, centre estimated",covariance only,-0.0028,0.0007473578184121367,-0.24639270374020772,0.05660834149719142
+mean-dominant,1600,clean,Classical earlier,"mean, given centre",covariance only,-0.0018,0.0005995197117501269,-0.0926919030654708,0.004968285372459269
+mean-dominant,1600,clean,Classical earlier,"mean, centre estimated",covariance only,-0.0012,0.0006926817173798644,-0.06567966031047924,0.005406107337321331
+mean-dominant,1600,clean,Classical earlier,"joint, given centre",covariance only,-0.0018,0.0005995197117501269,-0.09316049904466124,0.0049650155445771635
+mean-dominant,1600,clean,Classical earlier,"joint, centre estimated",covariance only,-0.0018,0.0005995197117501269,-0.08478266027284526,0.0049203384492474645
+mean-dominant,1600,offsets 0.25,Classical earlier,"mean, given centre",covariance only,0.0274,0.002443571609026772,1.1287018332109064,0.10974556766172974
+mean-dominant,1600,offsets 0.25,Classical earlier,"mean, centre estimated",covariance only,0.1764,0.005435302797756594,2.6773863605736508,0.12931054606377854
+mean-dominant,1600,offsets 0.25,Classical earlier,"joint, given centre",covariance only,0.0186,0.002090856842652622,0.7155018089023392,0.08244777563834965
+mean-dominant,1600,offsets 0.25,Classical earlier,"joint, centre estimated",covariance only,0.1268,0.004756982002862225,1.8963174783537091,0.10623400393822965
+mean-dominant,1600,offsets 0.5,Classical earlier,"mean, given centre",covariance only,0.3142,0.006595784477571634,11.357545774315422,0.3608991754172117
+mean-dominant,1600,offsets 0.5,Classical earlier,"mean, centre estimated",covariance only,0.4862,0.0070747383262193455,15.067062373858128,0.3851402361043452
+mean-dominant,1600,offsets 0.5,Classical earlier,"joint, given centre",covariance only,0.2864,0.006425205417177771,9.831018412601946,0.33783703021316747
+mean-dominant,1600,offsets 0.5,Classical earlier,"joint, centre estimated",covariance only,0.4448,0.007034236852539123,13.193432509716077,0.36371240667476873
+mean-dominant,1600,offsets 1,Classical earlier,"mean, given centre",covariance only,0.6156,0.006891794205101679,24.119135633498722,0.4829235512149408
+mean-dominant,1600,offsets 1,Classical earlier,"mean, centre estimated",covariance only,0.698,0.0064998191920934215,29.929090902946914,0.5239046957559224
+mean-dominant,1600,offsets 1,Classical earlier,"joint, given centre",covariance only,0.6012,0.006936954394203082,23.085640319791306,0.47517659382056177
+mean-dominant,1600,offsets 1,Classical earlier,"joint, centre estimated",covariance only,0.6816,0.00659492127301907,28.405096812518522,0.515231459360649
+mean-dominant,1600,centre misspecified,Classical earlier,"mean, given centre",covariance only,0.6978,0.006519473345795755,13.078006814114444,0.1918521305680502
+mean-dominant,1600,centre misspecified,Classical earlier,"mean, centre estimated",covariance only,-0.0012,0.0006926817173798644,-0.06567966031047885,0.005406107337321327
+mean-dominant,1600,centre misspecified,Classical earlier,"joint, given centre",covariance only,0.6926,0.006550544246548159,12.909953219118039,0.1896088369631441
+mean-dominant,1600,centre misspecified,Classical earlier,"joint, centre estimated",covariance only,-0.0018,0.0005995197117501269,-0.08478266027284487,0.004920338449247447

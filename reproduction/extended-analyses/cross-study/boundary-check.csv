@@ -1,0 +1,17 @@
+times,budget,heterogeneous,case,draws,retention
+2 10 18,300,0,Shape boundary,10000,0.9642
+2 10 18,300,0,Constant,10000,0.9493
+2 10 18,300,1,Shape boundary,10000,0.9625
+2 10 18,300,1,Constant,10000,0.9487
+2 10 18,600,0,Shape boundary,10000,0.9689
+2 10 18,600,0,Constant,10000,0.9473
+2 10 18,600,1,Shape boundary,10000,0.967
+2 10 18,600,1,Constant,10000,0.9513
+2 6 18,300,0,Shape boundary,10000,0.9648
+2 6 18,300,0,Constant,10000,0.9504
+2 6 18,300,1,Shape boundary,10000,0.9669
+2 6 18,300,1,Constant,10000,0.9542
+2 6 18,600,0,Shape boundary,10000,0.967
+2 6 18,600,0,Constant,10000,0.9465
+2 6 18,600,1,Shape boundary,10000,0.9672
+2 6 18,600,1,Constant,10000,0.9512

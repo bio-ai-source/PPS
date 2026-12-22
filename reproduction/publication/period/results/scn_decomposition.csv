@@ -1,0 +1,4 @@
+rule,ct,replays,localized_excluding_30h,localized_compatible_30h,not_localized,compatible_given_localized
+Band PPS,14-42-54,1000,510,359,131,0.4131185270425777
+Combined forecast,18-42-54,1000,826,120,54,0.12684989429175475
+Best regular,26-38-50,1000,408,13,579,0.030878859857482184

@@ -1,0 +1,62 @@
+{
+  "designs": {
+    "Equal (0, 3, 6 h)": [
+      0,
+      36,
+      72
+    ],
+    "Shifted (0, 2 h 35, 6 h)": [
+      0,
+      31,
+      72
+    ],
+    "Unweighted window": [
+      0,
+      9,
+      27
+    ],
+    "PPS, control weights": [
+      0,
+      10,
+      41
+    ],
+    "PPS, drug weights": [
+      0,
+      10,
+      12
+    ],
+    "PPS, drug weights, rivals from 10 deg/h": [
+      0,
+      12,
+      19
+    ]
+  },
+  "spans": {
+    "Equal (0, 3, 6 h)": {
+      "drug": 0.26300000000000023,
+      "control": -18.167
+    },
+    "Shifted (0, 2 h 35, 6 h)": {
+      "drug": 0.26300000000000023,
+      "control": -18.167
+    },
+    "Unweighted window": {
+      "drug": -4.109999999999999,
+      "control": -14.802
+    },
+    "PPS, control weights": {
+      "drug": -3.922999999999999,
+      "control": -19.171
+    },
+    "PPS, drug weights": {
+      "drug": -1.4229999999999994,
+      "control": -11.373
+    },
+    "PPS, drug weights, rivals from 10 deg/h": {
+      "drug": -2.0429999999999997,
+      "control": -12.556999999999999
+    }
+  },
+  "tv_target_psi": 3.3067142927378717,
+  "np_target_psi": 6.182557232019766
+}

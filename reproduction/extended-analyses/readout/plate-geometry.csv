@@ -1,0 +1,43 @@
+scheme,held_out,readout,eligible_sectors,eligible_test_cells,median_axis_tangent_gap_deg,median_anisotropy
+plate ID,plate01,PCA,11,437,32.4979197,0.522016001
+plate ID,plate01,gene-set means,11,437,31.4313021,0.579095248
+plate ID,plate01,index-sort FUCCI,11,437,73.254079,0.415842061
+plate ID,plate02,PCA,7,223,33.0196544,0.442716053
+plate ID,plate02,gene-set means,7,223,41.8712092,0.452541418
+plate ID,plate02,index-sort FUCCI,7,223,57.0774788,0.289294946
+plate ID,plate03,PCA,11,453,26.8994409,0.548956215
+plate ID,plate03,gene-set means,11,453,33.8690531,0.521081345
+plate ID,plate03,index-sort FUCCI,11,453,74.8011424,0.312020002
+plate ID,plate04,PCA,10,510,46.8041312,0.527119821
+plate ID,plate04,gene-set means,10,510,54.8513273,0.539683532
+plate ID,plate04,index-sort FUCCI,10,510,76.3501965,0.374690304
+plate ID,plate05,PCA,10,374,43.3601704,0.644817217
+plate ID,plate05,gene-set means,10,374,54.532534,0.617895769
+plate ID,plate05,index-sort FUCCI,10,374,60.8160944,0.345642155
+plate ID,plate06,PCA,11,566,25.4594271,0.592447345
+plate ID,plate06,gene-set means,11,566,45.2891766,0.563235455
+plate ID,plate06,index-sort FUCCI,11,566,63.7147958,0.314690643
+plate ID,plate07,PCA,9,570,12.010762,0.576387899
+plate ID,plate07,gene-set means,9,570,28.8848972,0.612325499
+plate ID,plate07,index-sort FUCCI,9,570,73.8030509,0.337802249
+plate ID,plate08,PCA,10,636,32.5358046,0.538224422
+plate ID,plate08,gene-set means,10,636,39.7808066,0.539217887
+plate ID,plate08,index-sort FUCCI,10,636,64.4104867,0.413767652
+plate ID,plate09,PCA,11,532,20.6107835,0.571873544
+plate ID,plate09,gene-set means,11,532,42.9412533,0.505026581
+plate ID,plate09,index-sort FUCCI,11,532,76.5750195,0.30570179
+plate ID,plate10,PCA,10,439,37.5187459,0.52842007
+plate ID,plate10,gene-set means,10,439,46.6797789,0.548617271
+plate ID,plate10,index-sort FUCCI,10,439,69.6654021,0.332354002
+plate ID,plate11,PCA,4,175,8.0713218,0.635824771
+plate ID,plate11,gene-set means,4,175,10.1361025,0.639307849
+plate ID,plate11,index-sort FUCCI,4,175,72.675326,0.337930846
+plate ID,plate12,PCA,4,192,14.4411024,0.598985408
+plate ID,plate12,gene-set means,4,192,19.6695575,0.606007011
+plate ID,plate12,index-sort FUCCI,4,192,58.4379311,0.433897403
+protocol transfer,chase,PCA,12,2364,27.7049747,0.606013748
+protocol transfer,chase,gene-set means,12,2364,31.8834259,0.622674556
+protocol transfer,chase,index-sort FUCCI,12,2364,69.9219228,0.380213802
+protocol transfer,pulse,PCA,8,2163,38.7618067,0.4101778
+protocol transfer,pulse,gene-set means,8,2163,35.1479113,0.384836518
+protocol transfer,pulse,index-sort FUCCI,8,2163,69.4301268,0.403363491

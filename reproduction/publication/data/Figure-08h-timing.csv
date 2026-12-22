@@ -1,0 +1,7 @@
+window,rule,cells_per_visit_for_timing,first_min_after_division,middle_min_after_division,last_min_after_division,modeled_n80,lower_grid_limit
+W1,planned,50,30,320,390,25.0000000000,25
+W1,window-early,50,30,120,390,46.5655771822,25
+W1,window-late,50,30,300,390,28.0264698294,25
+W2,planned,50,390,445,750,62.5812503100,25
+W2,window-early,50,390,480,750,98.0565674654,25
+W2,window-late,50,390,660,750,693.9907766585,25

@@ -1,0 +1,120 @@
+panel,rule,acquisition,percent_kept_both_excluded,origin_min,tolerance,median_percent_truth_kept,min_percent,max_percent,circadian_time,information_per_cell,schedule,neurons_per_collection,percent_all_rivals_excluded,setting,family,tie_group,success_percent
+a,equal,0303,0.0,,,,,,,,,,,,,,
+a,equal,0403,0.0,,,,,,,,,,,,,,
+a,equal,0503,0.0,,,,,,,,,,,,,,
+a,equal,0603,0.0,,,,,,,,,,,,,,
+a,equal,0607,0.0,,,,,,,,,,,,,,
+a,equal,0608,0.0,,,,,,,,,,,,,,
+a,equal,0609,0.0,,,,,,,,,,,,,,
+a,equal,0610,0.0,,,,,,,,,,,,,,
+a,equal,0611,0.0,,,,,,,,,,,,,,
+a,shifted,0303,0.0,,,,,,,,,,,,,,
+a,shifted,0403,0.0,,,,,,,,,,,,,,
+a,shifted,0503,0.0,,,,,,,,,,,,,,
+a,shifted,0603,0.0,,,,,,,,,,,,,,
+a,shifted,0607,0.0,,,,,,,,,,,,,,
+a,shifted,0608,0.0,,,,,,,,,,,,,,
+a,shifted,0609,0.0,,,,,,,,,,,,,,
+a,shifted,0610,0.0,,,,,,,,,,,,,,
+a,shifted,0611,0.0,,,,,,,,,,,,,,
+a,prior only,0303,92.24,,,,,,,,,,,,,,
+a,prior only,0403,99.94,,,,,,,,,,,,,,
+a,prior only,0503,84.13,,,,,,,,,,,,,,
+a,prior only,0603,94.16,,,,,,,,,,,,,,
+a,prior only,0607,68.24,,,,,,,,,,,,,,
+a,prior only,0608,91.92,,,,,,,,,,,,,,
+a,prior only,0609,75.94,,,,,,,,,,,,,,
+a,prior only,0610,67.31,,,,,,,,,,,,,,
+a,prior only,0611,87.55,,,,,,,,,,,,,,
+a,history tolerance-aware,0303,77.4,,,,,,,,,,,,,,
+a,history tolerance-aware,0403,99.94,,,,,,,,,,,,,,
+a,history tolerance-aware,0503,80.9,,,,,,,,,,,,,,
+a,history tolerance-aware,0603,90.16,,,,,,,,,,,,,,
+a,history tolerance-aware,0607,86.82,,,,,,,,,,,,,,
+a,history tolerance-aware,0608,95.62,,,,,,,,,,,,,,
+a,history tolerance-aware,0609,85.96,,,,,,,,,,,,,,
+a,history tolerance-aware,0610,71.24,,,,,,,,,,,,,,
+a,history tolerance-aware,0611,99.98,,,,,,,,,,,,,,
+a,snapshot pilot,0303,94.3,,,,,,,,,,,,,,
+a,snapshot pilot,0403,99.94,,,,,,,,,,,,,,
+a,snapshot pilot,0503,83.71,,,,,,,,,,,,,,
+a,snapshot pilot,0603,94.69,,,,,,,,,,,,,,
+a,snapshot pilot,0607,58.79,,,,,,,,,,,,,,
+a,snapshot pilot,0608,82.22,,,,,,,,,,,,,,
+a,snapshot pilot,0609,75.5,,,,,,,,,,,,,,
+a,snapshot pilot,0610,67.48,,,,,,,,,,,,,,
+a,snapshot pilot,0611,80.56,,,,,,,,,,,,,,
+b,,,,30,none,80.64,58.3,99.22,,,,,,,,,
+b,,,,30,generic 10 deg,100.0,99.96,100.0,,,,,,,,,
+b,,,,30,historical,99.94,98.96,100.0,,,,,,,,,
+b,,,,30,dense pilot,100.0,92.78,100.0,,,,,,,,,
+b,,,,0,none,22.22,0.0,85.88,,,,,,,,,
+b,,,,0,generic 10 deg,83.44,67.8,99.22,,,,,,,,,
+b,,,,0,historical,100.0,99.9,100.0,,,,,,,,,
+b,,,,0,dense pilot,100.0,82.2,100.0,,,,,,,,,
+c,,,,,,,,,14,0.57336,,,,,,,
+c,,,,,,,,,18,0.70994,,,,,,,
+c,,,,,,,,,22,0.08545,,,,,,,
+c,,,,,,,,,26,0.14687,,,,,,,
+c,,,,,,,,,30,0.01591,,,,,,,
+c,,,,,,,,,34,1.24691,,,,,,,
+c,,,,,,,,,38,0.49026,,,,,,,
+c,,,,,,,,,42,0.3264,,,,,,,
+c,,,,,,,,,46,0.36018,,,,,,,
+c,,,,,,,,,50,0.30358,,,,,,,
+c,,,,,,,,,54,0.71722,,,,,,,
+c,,,,,,,,,58,0.00167,,,,,,,
+d,PPS,,,,,,,,,,CT14-18-54,25,1.0,,,,
+d,PPS,,,,,,,,,,CT14-18-54,50,4.7,,,,
+d,PPS,,,,,,,,,,CT14-18-54,100,26.6,,,,
+d,PPS,,,,,,,,,,CT14-18-54,200,88.8,,,,
+d,PPS,,,,,,,,,,CT14-18-54,400,100.0,,,,
+d,20-h (CT14 start),,,,,,,,,,CT14-34-54,25,0.0,,,,
+d,20-h (CT14 start),,,,,,,,,,CT14-34-54,50,0.1,,,,
+d,20-h (CT14 start),,,,,,,,,,CT14-34-54,100,1.5,,,,
+d,20-h (CT14 start),,,,,,,,,,CT14-34-54,200,17.7,,,,
+d,20-h (CT14 start),,,,,,,,,,CT14-34-54,400,84.4,,,,
+d,Unweighted,,,,,,,,,,CT14-22-58,25,0.0,,,,
+d,Unweighted,,,,,,,,,,CT14-22-58,50,0.0,,,,
+d,Unweighted,,,,,,,,,,CT14-22-58,100,0.0,,,,
+d,Unweighted,,,,,,,,,,CT14-22-58,200,0.0,,,,
+d,Unweighted,,,,,,,,,,CT14-22-58,400,0.0,,,,
+d,Mirror,,,,,,,,,,CT14-50-58,25,0.0,,,,
+d,Mirror,,,,,,,,,,CT14-50-58,50,0.0,,,,
+d,Mirror,,,,,,,,,,CT14-50-58,100,0.0,,,,
+d,Mirror,,,,,,,,,,CT14-50-58,200,0.0,,,,
+d,Mirror,,,,,,,,,,CT14-50-58,400,0.0,,,,
+e,Equal spacing,,,,,,,,,,"(8,16)",,,"Four-visit benchmark (relaxation 1.6, n = 1,600)",equal,,69.98
+e,Unweighted window,,,,,,,,,,"(4,16)",,,"Four-visit benchmark (relaxation 1.6, n = 1,600)",weight-blind twin,Unweighted window,92.88
+e,"Unweighted window, mirrored twin",,,,,,,,,,"(8,20)",,,"Four-visit benchmark (relaxation 1.6, n = 1,600)",weight-blind twin,Unweighted window,72.34
+e,PPS-risk with allocation,,,,,,,,,,"(5,10)",,,"Four-visit benchmark (relaxation 1.6, n = 1,600)",PPS,,99.8
+e,Robust PPS-risk (MSE),,,,,,,,,,"(4,12)",,,"Four-visit benchmark (relaxation 1.6, n = 1,600)",PPS,,96.38
+e,Equal spacing,,,,,,,,,,middle 3.00 h,,,RPE1-calibrated continuous domain (n = 50),equal,,32.86
+e,Unweighted window,,,,,,,,,,middle 2.58 h,,,RPE1-calibrated continuous domain (n = 50),weight-blind twin,Unweighted window,95.84
+e,"Unweighted window, mirrored twin",,,,,,,,,,middle 3.42 h,,,RPE1-calibrated continuous domain (n = 50),weight-blind twin,Unweighted window,96.64
+e,PowerCHORD,,,,,,,,,,middle 0.08 h,,,RPE1-calibrated continuous domain (n = 50),weight-blind twin,PowerCHORD,60.38
+e,"PowerCHORD, mirrored twin",,,,,,,,,,middle 5.92 h,,,RPE1-calibrated continuous domain (n = 50),weight-blind twin,PowerCHORD,39.38
+e,"PPS, targeted",,,,,,,,,,middle 0.83 h,,,RPE1-calibrated continuous domain (n = 50),PPS,,100.0
+e,PPS-risk (MSE),,,,,,,,,,middle 0.83 h,,,RPE1-calibrated continuous domain (n = 50),PPS,,100.0
+e,Equal spacing,,,,,,,,,,"0, 3, 6 h",,,"RPE1 live imaging (9 acquisitions, n = 50)",equal,,0.0
+e,"Quarter turn, early",,,,,,,,,,"0, 1.5, 6 h",,,"RPE1 live imaging (9 acquisitions, n = 50)",weight-blind twin,Quarter turn,86.26
+e,"Quarter turn, late",,,,,,,,,,"0, 4.5, 6 h",,,"RPE1 live imaging (9 acquisitions, n = 50)",weight-blind twin,Quarter turn,85.86
+e,"Forecast, dense 20% pilot",,,,,,,,,,pilot-planned,,,"RPE1 live imaging (9 acquisitions, n = 50)",Forecast,,80.9
+e,"Forecast, other acquisitions only",,,,,,,,,,planned from history,,,"RPE1 live imaging (9 acquisitions, n = 50)",Forecast,,81.3
+e,"PPS, 60 fixed pilot cells",,,,,,,,,,planned from snapshots,,,"RPE1 live imaging (9 acquisitions, n = 50)",PPS,,82.22
+e,"Forecast, other acquisitions only, tolerance-aware",,,,,,,,,,planned from history,,,"RPE1 live imaging (9 acquisitions, n = 50)",Forecast,,86.82
+e,Equal spacing,,,,,,,,,,"0, 3, 6 h",,,"RPE1 palbociclib (73 tracks, n = 24)",equal,,0.0
+e,"Quarter turn, early",,,,,,,,,,"0, 1.5, 6 h",,,"RPE1 palbociclib (73 tracks, n = 24)",weight-blind twin,Quarter turn,49.45
+e,"Quarter turn, late",,,,,,,,,,"0, 4.5, 6 h",,,"RPE1 palbociclib (73 tracks, n = 24)",weight-blind twin,Quarter turn,20.55
+e,"PPS, treated weights",,,,,,,,,,"0, 0.83, 1 h",,,"RPE1 palbociclib (73 tracks, n = 24)",PPS,,97.95
+e,Unweighted window (band optimum),,,,,,,,,,"0, 0.75, 2.25 h",,,"RPE1 palbociclib (73 tracks, n = 24)",weight-blind twin,Unweighted window,83.55
+e,"Unweighted window, tied twin",,,,,,,,,,"0, 1.5, 2.25 h",,,"RPE1 palbociclib (73 tracks, n = 24)",weight-blind twin,Unweighted window,59.35
+e,"Unweighted window, mirrored twin",,,,,,,,,,"3.75, 5.25, 6 h",,,"RPE1 palbociclib (73 tracks, n = 24)",weight-blind twin,Unweighted window,0.2
+e,20-h triple from CT14,,,,,,,,,,CT14-34-54,,,"Mouse SCN Drop-seq (3 collections, n = 200)",equal,,17.7
+e,Weight-blind optimum,,,,,,,,,,CT14-22-58,,,"Mouse SCN Drop-seq (3 collections, n = 200)",weight-blind twin,Unweighted window,0.0
+e,"Weight-blind optimum, mirrored twin",,,,,,,,,,CT14-50-58,,,"Mouse SCN Drop-seq (3 collections, n = 200)",weight-blind twin,Unweighted window,0.0
+e,"PPS, information-weighted",,,,,,,,,,CT14-18-54,,,"Mouse SCN Drop-seq (3 collections, n = 200)",PPS,,88.8
+e,Equal spacing,,,,,,,,,,middle 3.00 h,,,RPE1 scEU-seq emulation (n = 50),equal,,0.0
+e,"Quarter turn, early",,,,,,,,,,middle 1.50 h,,,RPE1 scEU-seq emulation (n = 50),weight-blind twin,Quarter turn,84.2
+e,"Quarter turn, late",,,,,,,,,,middle 4.50 h,,,RPE1 scEU-seq emulation (n = 50),weight-blind twin,Quarter turn,98.95
+e,Joint endpoint forecast,,,,,,,,,,middle 4.83 h,,,RPE1 scEU-seq emulation (n = 50),Forecast,,98.3

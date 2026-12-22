@@ -1,0 +1,193 @@
+study,population,budget,analysis,comparator,paired_draws,gain,conditional_mcse,draws_higher,draws_lower,draws_tied
+GSE288579,Hepatocyte-enriched,300,Frozen origin,Forecast,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,300,Frozen origin,Forecast equal counts,2000,0.9905,0.00216961485391,1981,0,19
+GSE288579,Hepatocyte-enriched,300,Frozen origin,Best regular,2000,0.9905,0.00216961485391,1981,0,19
+GSE288579,Hepatocyte-enriched,300,Frozen origin,Eight-hour early,2000,0.9905,0.00216961485391,1981,0,19
+GSE288579,Hepatocyte-enriched,300,Frozen origin,Eight-hour late,2000,0.9905,0.00216961485391,1981,0,19
+GSE288579,Hepatocyte-enriched,300,Frozen origin,Analytic PPS,2000,0.9905,0.00216961485391,1981,0,19
+GSE288579,Hepatocyte-enriched,300,Frozen origin,Normalized window,2000,0.9905,0.00216961485391,1981,0,19
+GSE288579,Hepatocyte-enriched,300,Frozen origin,Fixed eight-hour average,2000,0.9905,0.00216961485391,1981,0,19
+GSE288579,Hepatocyte-enriched,300,"Profiled origin, Wald",Forecast,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,300,"Profiled origin, Wald",Forecast equal counts,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,300,"Profiled origin, Wald",Best regular,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,300,"Profiled origin, Wald",Eight-hour early,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,300,"Profiled origin, Wald",Eight-hour late,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,300,"Profiled origin, Wald",Analytic PPS,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,300,"Profiled origin, Wald",Normalized window,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,300,"Profiled origin, Wald",Fixed eight-hour average,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,Frozen origin,Forecast,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,Frozen origin,Forecast equal counts,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,Frozen origin,Best regular,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,Frozen origin,Eight-hour early,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,Frozen origin,Eight-hour late,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,Frozen origin,Analytic PPS,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,Frozen origin,Normalized window,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,Frozen origin,Fixed eight-hour average,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,"Profiled origin, Wald",Forecast,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,"Profiled origin, Wald",Forecast equal counts,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,"Profiled origin, Wald",Best regular,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,"Profiled origin, Wald",Eight-hour early,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,"Profiled origin, Wald",Eight-hour late,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,"Profiled origin, Wald",Analytic PPS,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,"Profiled origin, Wald",Normalized window,2000,0,0,0,0,2000
+GSE288579,Hepatocyte-enriched,600,"Profiled origin, Wald",Fixed eight-hour average,2000,0,0,0,0,2000
+GSE288579,All classifiable,300,Frozen origin,Forecast,2000,0,0,0,0,2000
+GSE288579,All classifiable,300,Frozen origin,Forecast equal counts,2000,0.991,0.00211228096271,1982,0,18
+GSE288579,All classifiable,300,Frozen origin,Best regular,2000,0.991,0.00211228096271,1982,0,18
+GSE288579,All classifiable,300,Frozen origin,Eight-hour early,2000,0.991,0.00211228096271,1982,0,18
+GSE288579,All classifiable,300,Frozen origin,Eight-hour late,2000,0.991,0.00211228096271,1982,0,18
+GSE288579,All classifiable,300,Frozen origin,Analytic PPS,2000,0.991,0.00211228096271,1982,0,18
+GSE288579,All classifiable,300,Frozen origin,Normalized window,2000,0.991,0.00211228096271,1982,0,18
+GSE288579,All classifiable,300,Frozen origin,Fixed eight-hour average,2000,0.991,0.00211228096271,1982,0,18
+GSE288579,All classifiable,300,"Profiled origin, Wald",Forecast,2000,0,0,0,0,2000
+GSE288579,All classifiable,300,"Profiled origin, Wald",Forecast equal counts,2000,0,0,0,0,2000
+GSE288579,All classifiable,300,"Profiled origin, Wald",Best regular,2000,0,0,0,0,2000
+GSE288579,All classifiable,300,"Profiled origin, Wald",Eight-hour early,2000,0,0,0,0,2000
+GSE288579,All classifiable,300,"Profiled origin, Wald",Eight-hour late,2000,0,0,0,0,2000
+GSE288579,All classifiable,300,"Profiled origin, Wald",Analytic PPS,2000,0,0,0,0,2000
+GSE288579,All classifiable,300,"Profiled origin, Wald",Normalized window,2000,0,0,0,0,2000
+GSE288579,All classifiable,300,"Profiled origin, Wald",Fixed eight-hour average,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,Frozen origin,Forecast,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,Frozen origin,Forecast equal counts,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,Frozen origin,Best regular,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,Frozen origin,Eight-hour early,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,Frozen origin,Eight-hour late,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,Frozen origin,Analytic PPS,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,Frozen origin,Normalized window,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,Frozen origin,Fixed eight-hour average,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,"Profiled origin, Wald",Forecast,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,"Profiled origin, Wald",Forecast equal counts,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,"Profiled origin, Wald",Best regular,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,"Profiled origin, Wald",Eight-hour early,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,"Profiled origin, Wald",Eight-hour late,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,"Profiled origin, Wald",Analytic PPS,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,"Profiled origin, Wald",Normalized window,2000,0,0,0,0,2000
+GSE288579,All classifiable,600,"Profiled origin, Wald",Fixed eight-hour average,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,300,Frozen origin,Forecast,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,300,Frozen origin,Forecast equal counts,2000,0.003,0.00122321221546,6,0,1994
+GSE292219,Hepatocyte-enriched,300,Frozen origin,Best regular,2000,0.144,0.00785256845979,288,0,1712
+GSE292219,Hepatocyte-enriched,300,Frozen origin,Eight-hour early,2000,0.144,0.00785256845979,288,0,1712
+GSE292219,Hepatocyte-enriched,300,Frozen origin,Eight-hour late,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,300,Frozen origin,Analytic PPS,2000,0.001,0.000706929893934,2,0,1998
+GSE292219,Hepatocyte-enriched,300,Frozen origin,Normalized window,2000,0.001,0.000706929893934,2,0,1998
+GSE292219,Hepatocyte-enriched,300,Frozen origin,Fixed eight-hour average,2000,0.072,0.0039262842299,288,0,1712
+GSE292219,Hepatocyte-enriched,300,"Profiled origin, Wald",Forecast,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,300,"Profiled origin, Wald",Forecast equal counts,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,300,"Profiled origin, Wald",Best regular,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,300,"Profiled origin, Wald",Eight-hour early,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,300,"Profiled origin, Wald",Eight-hour late,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,300,"Profiled origin, Wald",Analytic PPS,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,300,"Profiled origin, Wald",Normalized window,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,300,"Profiled origin, Wald",Fixed eight-hour average,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,600,Frozen origin,Forecast,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,600,Frozen origin,Forecast equal counts,2000,-0.0005,0.0005,0,1,1999
+GSE292219,Hepatocyte-enriched,600,Frozen origin,Best regular,2000,0.001,0.001,3,1,1996
+GSE292219,Hepatocyte-enriched,600,Frozen origin,Eight-hour early,2000,0.001,0.001,3,1,1996
+GSE292219,Hepatocyte-enriched,600,Frozen origin,Eight-hour late,2000,-0.0005,0.0005,0,1,1999
+GSE292219,Hepatocyte-enriched,600,Frozen origin,Analytic PPS,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,600,Frozen origin,Normalized window,2000,-0.0005,0.0005,0,1,1999
+GSE292219,Hepatocyte-enriched,600,Frozen origin,Fixed eight-hour average,2000,0.00025,0.000661579620149,3,1,1996
+GSE292219,Hepatocyte-enriched,600,"Profiled origin, Wald",Forecast,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,600,"Profiled origin, Wald",Forecast equal counts,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,600,"Profiled origin, Wald",Best regular,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,600,"Profiled origin, Wald",Eight-hour early,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,600,"Profiled origin, Wald",Eight-hour late,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,600,"Profiled origin, Wald",Analytic PPS,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,600,"Profiled origin, Wald",Normalized window,2000,0,0,0,0,2000
+GSE292219,Hepatocyte-enriched,600,"Profiled origin, Wald",Fixed eight-hour average,2000,0,0,0,0,2000
+GSE292219,All classifiable,300,Frozen origin,Forecast,2000,0,0,0,0,2000
+GSE292219,All classifiable,300,Frozen origin,Forecast equal counts,2000,0.001,0.000706929893934,2,0,1998
+GSE292219,All classifiable,300,Frozen origin,Best regular,2000,0.0875,0.00631995616464,175,0,1825
+GSE292219,All classifiable,300,Frozen origin,Eight-hour early,2000,0.0875,0.00631995616464,175,0,1825
+GSE292219,All classifiable,300,Frozen origin,Eight-hour late,2000,0,0,0,0,2000
+GSE292219,All classifiable,300,Frozen origin,Analytic PPS,2000,0,0,0,0,2000
+GSE292219,All classifiable,300,Frozen origin,Normalized window,2000,0,0,0,0,2000
+GSE292219,All classifiable,300,Frozen origin,Fixed eight-hour average,2000,0.04375,0.00315997808232,175,0,1825
+GSE292219,All classifiable,300,"Profiled origin, Wald",Forecast,2000,0,0,0,0,2000
+GSE292219,All classifiable,300,"Profiled origin, Wald",Forecast equal counts,2000,0,0,0,0,2000
+GSE292219,All classifiable,300,"Profiled origin, Wald",Best regular,2000,0,0,0,0,2000
+GSE292219,All classifiable,300,"Profiled origin, Wald",Eight-hour early,2000,0,0,0,0,2000
+GSE292219,All classifiable,300,"Profiled origin, Wald",Eight-hour late,2000,0,0,0,0,2000
+GSE292219,All classifiable,300,"Profiled origin, Wald",Analytic PPS,2000,0,0,0,0,2000
+GSE292219,All classifiable,300,"Profiled origin, Wald",Normalized window,2000,0,0,0,0,2000
+GSE292219,All classifiable,300,"Profiled origin, Wald",Fixed eight-hour average,2000,0,0,0,0,2000
+GSE292219,All classifiable,600,Frozen origin,Forecast,2000,0,0,0,0,2000
+GSE292219,All classifiable,600,Frozen origin,Forecast equal counts,2000,-0.0005,0.0005,0,1,1999
+GSE292219,All classifiable,600,Frozen origin,Best regular,2000,0,0.000707283624201,1,1,1998
+GSE292219,All classifiable,600,Frozen origin,Eight-hour early,2000,0,0.000707283624201,1,1,1998
+GSE292219,All classifiable,600,Frozen origin,Eight-hour late,2000,-0.0005,0.0005,0,1,1999
+GSE292219,All classifiable,600,Frozen origin,Analytic PPS,2000,0,0,0,0,2000
+GSE292219,All classifiable,600,Frozen origin,Normalized window,2000,-0.0005,0.0005,0,1,1999
+GSE292219,All classifiable,600,Frozen origin,Fixed eight-hour average,2000,-0.00025,0.000559128842514,1,1,1998
+GSE292219,All classifiable,600,"Profiled origin, Wald",Forecast,2000,0,0,0,0,2000
+GSE292219,All classifiable,600,"Profiled origin, Wald",Forecast equal counts,2000,0,0,0,0,2000
+GSE292219,All classifiable,600,"Profiled origin, Wald",Best regular,2000,0,0,0,0,2000
+GSE292219,All classifiable,600,"Profiled origin, Wald",Eight-hour early,2000,0,0,0,0,2000
+GSE292219,All classifiable,600,"Profiled origin, Wald",Eight-hour late,2000,0,0,0,0,2000
+GSE292219,All classifiable,600,"Profiled origin, Wald",Analytic PPS,2000,0,0,0,0,2000
+GSE292219,All classifiable,600,"Profiled origin, Wald",Normalized window,2000,0,0,0,0,2000
+GSE292219,All classifiable,600,"Profiled origin, Wald",Fixed eight-hour average,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,300,Frozen origin,Forecast,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,300,Frozen origin,Forecast equal counts,2000,0.0015,0.000865592066052,3,0,1997
+GSE292219,Capped lower bounds,300,Frozen origin,Best regular,2000,0.143,0.00782982458785,286,0,1714
+GSE292219,Capped lower bounds,300,Frozen origin,Eight-hour early,2000,0.143,0.00782982458785,286,0,1714
+GSE292219,Capped lower bounds,300,Frozen origin,Eight-hour late,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,300,Frozen origin,Analytic PPS,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,300,Frozen origin,Normalized window,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,300,Frozen origin,Fixed eight-hour average,2000,0.0715,0.00391491229393,286,0,1714
+GSE292219,Capped lower bounds,300,"Profiled origin, Wald",Forecast,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,300,"Profiled origin, Wald",Forecast equal counts,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,300,"Profiled origin, Wald",Best regular,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,300,"Profiled origin, Wald",Eight-hour early,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,300,"Profiled origin, Wald",Eight-hour late,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,300,"Profiled origin, Wald",Analytic PPS,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,300,"Profiled origin, Wald",Normalized window,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,300,"Profiled origin, Wald",Fixed eight-hour average,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,Frozen origin,Forecast,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,Frozen origin,Forecast equal counts,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,Frozen origin,Best regular,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,Frozen origin,Eight-hour early,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,Frozen origin,Eight-hour late,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,Frozen origin,Analytic PPS,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,Frozen origin,Normalized window,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,Frozen origin,Fixed eight-hour average,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,"Profiled origin, Wald",Forecast,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,"Profiled origin, Wald",Forecast equal counts,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,"Profiled origin, Wald",Best regular,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,"Profiled origin, Wald",Eight-hour early,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,"Profiled origin, Wald",Eight-hour late,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,"Profiled origin, Wald",Analytic PPS,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,"Profiled origin, Wald",Normalized window,2000,0,0,0,0,2000
+GSE292219,Capped lower bounds,600,"Profiled origin, Wald",Fixed eight-hour average,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,300,Frozen origin,Forecast,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,300,Frozen origin,Forecast equal counts,2000,0.003,0.00122321221546,6,0,1994
+GSE292219,Shared marker gate,300,Frozen origin,Best regular,2000,0.097,0.00661947193546,194,0,1806
+GSE292219,Shared marker gate,300,Frozen origin,Eight-hour early,2000,0.097,0.00661947193546,194,0,1806
+GSE292219,Shared marker gate,300,Frozen origin,Eight-hour late,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,300,Frozen origin,Analytic PPS,2000,0.001,0.000706929893934,2,0,1998
+GSE292219,Shared marker gate,300,Frozen origin,Normalized window,2000,0.001,0.000706929893934,2,0,1998
+GSE292219,Shared marker gate,300,Frozen origin,Fixed eight-hour average,2000,0.0485,0.00330973596773,194,0,1806
+GSE292219,Shared marker gate,300,"Profiled origin, Wald",Forecast,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,300,"Profiled origin, Wald",Forecast equal counts,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,300,"Profiled origin, Wald",Best regular,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,300,"Profiled origin, Wald",Eight-hour early,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,300,"Profiled origin, Wald",Eight-hour late,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,300,"Profiled origin, Wald",Analytic PPS,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,300,"Profiled origin, Wald",Normalized window,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,300,"Profiled origin, Wald",Fixed eight-hour average,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,Frozen origin,Forecast,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,Frozen origin,Forecast equal counts,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,Frozen origin,Best regular,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,Frozen origin,Eight-hour early,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,Frozen origin,Eight-hour late,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,Frozen origin,Analytic PPS,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,Frozen origin,Normalized window,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,Frozen origin,Fixed eight-hour average,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,"Profiled origin, Wald",Forecast,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,"Profiled origin, Wald",Forecast equal counts,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,"Profiled origin, Wald",Best regular,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,"Profiled origin, Wald",Eight-hour early,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,"Profiled origin, Wald",Eight-hour late,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,"Profiled origin, Wald",Analytic PPS,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,"Profiled origin, Wald",Normalized window,2000,0,0,0,0,2000
+GSE292219,Shared marker gate,600,"Profiled origin, Wald",Fixed eight-hour average,2000,0,0,0,0,2000

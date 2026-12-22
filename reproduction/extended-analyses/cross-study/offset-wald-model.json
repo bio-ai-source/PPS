@@ -1,0 +1,15 @@
+{
+  "training": "GSE145197",
+  "training_mice": 10,
+  "source_combinations": 36,
+  "centre_real": 0.030480702019337377,
+  "centre_imag": 0.05299937626820728,
+  "angular_allowance_deg": 45.163610723326485,
+  "relative_shape_allowance": 0.6282683097913251,
+  "simulations": 512,
+  "training_sha256": "5c327b03b89a1d20587a87f7bccfe93984cc2f6bb0b066d98a2eaf46753b4ac9",
+  "protocol_sha256": "7a1dcdb79311d7b5a028df78d48708080ff3704c574fb8ce4730c410350264b6",
+  "design_sha256": "094eb6dc340a4f364f09bebdca49769d1f1a2a48fd96d2f9fcda0a72c239a1d7",
+  "weights_sha256": "d075df12d567b738243527e8e0629b10825088a3f3f6cae2d8c42f4b95069c0f",
+  "offset_wald_sha256": "ac176a1ad31ccd946b41ff1cda3dca17cb1f680717a9396dd59d655e791693c0"
+}

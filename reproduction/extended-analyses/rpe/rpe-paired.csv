@@ -1,0 +1,41 @@
+start_min,metric,rule,comparator,batches,min_paired_difference,median_paired_difference,max_paired_difference,batches_higher,batches_tied,batches_lower
+0,joint_dual_alias,snapshot pilot,quarter-late,9,-0.655734,-0.287129,-0.061787,0,0,9
+0,joint_dual_alias,snapshot pilot,prior only,9,-0.625734,-0.319908,-0.102179,0,0,9
+0,joint_dual_alias,snapshot pilot,historical,9,-0.595734,-0.080847,0.036613,3,0,6
+0,joint_dual_alias,historical,quarter-late,9,-0.5104,-0.0984,0.0714,1,0,8
+0,joint_dual_alias,history tolerance-aware,quarter-late,9,-0.4476,-0.06,0.5302,4,0,5
+0,joint_within_10,snapshot pilot,quarter-late,9,0,0,0,0,9,0
+0,joint_within_10,snapshot pilot,prior only,9,0,0,0,0,9,0
+0,joint_within_10,snapshot pilot,historical,9,0,0,0,0,9,0
+0,joint_within_10,historical,quarter-late,9,0,0,0,0,9,0
+0,joint_within_10,history tolerance-aware,quarter-late,9,0,0,0,0,9,0
+0,disconnected,snapshot pilot,quarter-late,9,-0.54855,-0.381846,-9.6e-05,0,0,9
+0,disconnected,snapshot pilot,prior only,9,-0.48245,-0.345946,-9.6e-05,0,0,9
+0,disconnected,snapshot pilot,historical,9,-0.51295,-0.303289,-9.6e-05,0,0,9
+0,disconnected,historical,quarter-late,9,-0.197,0,0.051,4,1,4
+0,disconnected,history tolerance-aware,quarter-late,9,-0.2692,0,0.0406,4,1,4
+0,mean_total_width,snapshot pilot,quarter-late,9,7.8345729,22.6398781,33.5103991,9,0,0
+0,mean_total_width,snapshot pilot,prior only,9,13.6263214,21.0428831,28.8847378,9,0,0
+0,mean_total_width,snapshot pilot,historical,9,7.1568539,23.4486245,48.8836743,9,0,0
+0,mean_total_width,historical,quarter-late,9,-25.9730038,0.677719,21.88952805,5,0,4
+0,mean_total_width,history tolerance-aware,quarter-late,9,-17.1277667,2.2612305,21.88952805,5,0,4
+30,joint_dual_alias,snapshot pilot,quarter-late,9,-0.508241,-0.282492,-0.008881,0,0,9
+30,joint_dual_alias,snapshot pilot,prior only,9,-0.414696,-0.226455,-0.014378,0,0,9
+30,joint_dual_alias,snapshot pilot,historical,9,-0.540441,-0.254892,0.155437,2,0,7
+30,joint_dual_alias,historical,quarter-late,9,-0.2094,-0.0456,0.0322,1,1,7
+30,joint_dual_alias,history tolerance-aware,quarter-late,9,-0.072,0.001,0.0786,5,2,2
+30,joint_within_10,snapshot pilot,quarter-late,9,-0.388419,-0.005477,0.044587,2,0,7
+30,joint_within_10,snapshot pilot,prior only,9,-0.408519,-0.037224,-0.004577,0,0,9
+30,joint_within_10,snapshot pilot,historical,9,-0.042114,0.000723,0.185981,6,0,3
+30,joint_within_10,historical,quarter-late,9,-0.5744,-0.0118,-0.005,0,0,9
+30,joint_within_10,history tolerance-aware,quarter-late,9,-0.1562,-0.0022,0.0204,2,0,7
+30,disconnected,snapshot pilot,quarter-late,9,-0.289475,-0.058046,0.377497,1,0,8
+30,disconnected,snapshot pilot,prior only,9,-0.258236,-0.026929,0.398297,4,0,5
+30,disconnected,snapshot pilot,historical,9,-0.197503,-0.084446,0.399071,3,0,6
+30,disconnected,historical,quarter-late,9,-0.4032,-0.0682,0.575,4,0,5
+30,disconnected,history tolerance-aware,quarter-late,9,-0.1098,0.0044,0.1566,5,0,4
+30,mean_total_width,snapshot pilot,quarter-late,9,1.78595711,39.31707448,59.41355675,9,0,0
+30,mean_total_width,snapshot pilot,prior only,9,7.15893041,29.73459329,46.88352495,9,0,0
+30,mean_total_width,snapshot pilot,historical,9,3.41936687,47.61991731,78.24903927,9,0,0
+30,mean_total_width,historical,quarter-late,9,-18.83548252,-4.88311981,3.56440529,1,0,8
+30,mean_total_width,history tolerance-aware,quarter-late,9,-13.02356335,-3.70110285,-0.26798717,0,0,9

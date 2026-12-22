@@ -1,0 +1,7 @@
+offset_gap_deg,per_family_tolerance_deg,residual_offset_gap_deg,min_KL_fraction,sup_KL_fraction,inf_cell_multiplier,max_cell_multiplier
+25,0,25.0,1.0,1.0,1.0,1.0
+25,2,17.0,0.4663700712678963,0.47860161651989547,2.089420439637044,2.1442199266375552
+25,5,5.0,0.040614921858479,0.04253001127553362,23.512808250189043,24.621492649535515
+25,6.25,0.0,0.0,0.0,inf,inf
+25,10,0.0,0.0,0.0,inf,inf
+25,15,0.0,0.0,0.0,inf,inf

@@ -1,0 +1,3 @@
+schedule,trials,median_abs_difference_deg_h,within_1_deg_h,periodogram_alias_errors,apls_alias_errors,both_alias
+equal,1000,0.07472376792698299,581,1000,742,742
+shifted,1000,0.030336953956833668,1000,288,288,288
