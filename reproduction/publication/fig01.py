@@ -19,7 +19,7 @@ def arrow(xy,xy2,c=INK,lw=1,ms=6,**kw):
     cv.add_patch(FancyArrowPatch(xy,xy2,arrowstyle='-|>',color=c,lw=lw,mutation_scale=ms,shrinkA=0,shrinkB=0,**kw))
 
 def readouts():
-    panel(f,1.6,3.5,'a','How single-cell snapshots encode phase')
+    panel(f,1.6,3.5,'a','Directed and axial phase readouts')
     txt(23.2,10.3,'RPE1 cell cycle',8.5,BLUE,True)
     txt(62.1,10.3,'Mouse SCN clock',8.5,TEAL,True)
     txt(23.2,15.2,'354 cells at 4 h',7.6)

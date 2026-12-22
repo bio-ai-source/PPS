@@ -41,7 +41,7 @@ def scn(f):
     curves = pd.read_csv(SCN / 'acceptance_curves.csv')
     table = pd.read_csv(SCN / 'whole_domain.csv').query(
         "n_each == 200 and regime == 'common_pps'").set_index('rule')
-    panel(f, 1.4, 3.8, 'a', 'Which rhythms fit the SCN snapshots?')
+    panel(f, 1.4, 3.8, 'a', 'Compatible rates across SCN schedules')
     panel(f, 113.5, 3.8, 'b', 'Resolution by schedule')
     x0, w = 36.0, 74.0
     x = lambda r: x0 + w*(r + 7.5)/45
