@@ -47,7 +47,7 @@ def scn(f):
     x = lambda r: x0 + w*(r + 7.5)/45
     label(f, 1.7, 10.1, 'Three harvests (CT)', 7.35, SLATE, ha='left')
     label(f, 1.7, 14.0, '200 neurons each', 7.35, SLATE, ha='left')
-    label(f, 33.9, 12.1, '%', 7.1, SLATE, ha='right')
+    label(f, 28.6, 43.9, 'Replays accepting each rate (%)', 7.5, rotation=90)
     for r, s in [(0,'Constant'), (12,'30 h'), (20,'18 h'), (30,'12 h')]:
         label(f, x(r), 13.1, s, 7.15, SLATE)
         dot(f, x(r), 15.8, ORANGE, 4, 'v', ORANGE)
@@ -62,8 +62,6 @@ def scn(f):
         r = table.loc[rule]
         ct = list(map(int,r.schedule.split('-')))
         y = 17.6+14.1*i
-        if i:
-            line(f, 1.4, y-1.8, 178.5, y-1.8, GRID, .48)
         label(f, 1.7, y+1.6, name, 7.65, col, True, ha='left')
         # Shared CT scale, with the varied middle harvest highlighted.
         xx = [2.7 + (t-14)/40*22.8 for t in ct]
@@ -77,22 +75,24 @@ def scn(f):
         c = curves[curves.rule==rule].sort_values('rate')
         assert len(c) == 901
         a.axvspan(13.1,17.1,facecolor=MINT,lw=0)
-        for rr in (0,12,20,30):
-            a.axvline(rr, color='#D5C5BB', lw=.49, ls=(0,(2,2)))
-        a.axvline(24,color=PURPLE,lw=.6, ls=(0,(2,1.25)))
         a.fill_between(c.rate, 0, c.acceptance*100, color=col, lw=0, alpha=.20)
         a.plot(c.rate,c.acceptance*100, color=col, lw=1.10,
                solid_capstyle='round', clip_on=False)
         value = 100*r.accepts_24_n/r.replays
         assert abs(value/100 - c.loc[c.rate==24, 'acceptance'].item()) < 1e-10
+        rivals = c[c.rate.isin([0,12,20,30])]
+        assert len(rivals) == 4
+        a.plot(rivals.rate, rivals.acceptance*100, 'o', ms=3.6, color=ORANGE,
+               mec='white', mew=.45, zorder=5, clip_on=False)
         a.plot(24, value, marker='o', ms=3.8, markerfacecolor='white',
                markeredgecolor=PURPLE, markeredgewidth=1.05,zorder=6,clip_on=False)
-        a.text(25.95, np.clip(value,37,81), f'{value:.1f}%', color=PURPLE, weight='bold',
-               ha='left',va='center',fontsize=7.05)
+        beside = value > 10
+        a.text(25.6 if beside else 24, value if beside else 22, f'{value:.1f}%', color=PURPLE,
+               weight='bold',ha='left' if beside else 'center',va='center',fontsize=7.05)
         a.set_xlim(-7.5,37.5)
         a.set_ylim(0,100)
         a.set_yticks([0,100])
-        a.tick_params(length=0,labelsize=7,pad=2.7,labelcolor=SLATE)
+        a.tick_params(length=0,labelsize=7.2,pad=2.7)
         a.spines[['right','top','left']].set_visible(False)
         a.spines['bottom'].set_color('#C4D1D8')
         a.spines['bottom'].set_linewidth(.5)
@@ -114,10 +114,6 @@ def scn(f):
                 line(f, xc-7, y+7.55, xc-7+14*p, y+7.55, col, 4.6)
         label(f, 155.5, y+5.25, f'{r.median_total_width:.2f}', 8.0, INK)
         label(f, 171.3, y+5.25, f'{int(r.median_branches)}', 8.0, INK)
-    line(f, 1.4, 72.05, 27.1, 72.05)
-    label(f, 1.7, 75.45, 'Replays accepting', 7.05, SLATE, ha='left')
-    label(f, 1.7, 78.85, 'each rate (%)', 7.05, SLATE, ha='left')
-    line(f, 113.5, 72.05, 178.5, 72.05)
     label(f, 113.7, 75.55, 'Both endpoints require reference retention.', 7.05, SLATE, ha='left')
     label(f, 113.7, 78.9, 'Width and branch count are medians.', 7.05, SLATE, ha='left')
 
@@ -141,17 +137,15 @@ def animal(f):
         avg = yy.mean(axis=0)
         agg = summary[summary.n_cells==n].set_index('rule').loc[names,'joint_exclude_distant']
         np.testing.assert_allclose(avg,100*agg,rtol=1e-9)
-        x0, w = 13.75+32.5*idx, 29.75
+        x0, w = 13.75+33.25*idx, 29.75
         a = axes(f, x0, 102.9, w, 33.4)
         a.set_xlim(-.37,2.37)
-        a.set_ylim(0,100)
+        a.set_ylim(-3,102)
         a.set_yticks(np.arange(0,101,25))
         a.set_xticks([])
-        a.tick_params(axis='y',length=0, pad=2,labelsize=7,labelcolor=SLATE,labelleft=idx==0)
+        a.tick_params(axis='y',length=2,labelsize=7.2,labelleft=idx==0)
         if idx==0:
             a.set_ylabel('Joint success (%)',labelpad=.85,fontsize=7.5)
-        a.spines[:].set_visible(False)
-        a.grid(True,axis='y',color=GRID,lw=.5)
         a.set_axisbelow(True)
         label(f, x0+w/2, 98, f'{n} cells per visit', 7.8, INK, True)
         a.plot([0,1,2],yy.T,color=SLATE,linewidth=.54,alpha=.36,zorder=2,clip_on=False)
@@ -185,15 +179,12 @@ def phase(f):
     x0, w = 120.0, 57.8
     a = axes(f, x0, 117.0, w, 26.9)
     a.set(xlim=(-.5,4.5),ylim=(0,54))
-    a.spines[:].set_visible(False)
     a.axhspan(tol.min(), tol.max(), color=MINT, lw=0)
     a.axhline(np.median(tol),color=TEAL,ls=(0,(2,1.8)),lw=.7)
     a.set_xticks([])
     a.set_yticks([0,15,30,45],['0°','15°','30°','45°'])
-    a.tick_params(axis='y', length=0,pad=2,labelsize=7,labelcolor=SLATE)
-    a.grid(axis='y',color='#CCDBE0',lw=.5)
+    a.tick_params(axis='y', length=2,labelsize=7.2)
     a.set_axisbelow(True)
-    a.axhline(0,color='#C1D0D6',lw=.6,clip_on=False)
     for i,(r,s) in enumerate([(12,'30 h'),(20,'18 h'),(30,'12 h'),(0,'Constant')]):
         x = x0+(i+.5)*w/5
         q = np.mod((r-15.)*times,360)
@@ -217,7 +208,7 @@ def phase(f):
         label(f,x,109.5,s,7.25,col,True)
         a.plot([i,i],[0,limit],color=col,lw=1.7,solid_capstyle='butt')
         a.plot([i],[limit],marker='D',mfc=col,mec='white',mew=.58,ms=4.6)
-        a.text(i,limit+5.7, f'{limit:g}°',ha='center',va='center',color=col,
+        a.text(i+.13,limit, f'{limit:g}°',ha='left',va='center',color=col,
                fontsize=7.15,weight='bold')
     # Displace along x only, deterministically, to keep equal or nearby angles distinct.
     xx, yy = [], []

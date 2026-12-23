@@ -35,8 +35,6 @@ def curves(fig, rows, counts):
     for ax in a, b:
         ax.set(xscale="log", ylim=(-3,104), yticks=[0,20,40,60,80,100])
         ax.minorticks_off()
-        for y in [20,40,60,100]:
-            ax.axhline(y,color=GRID,lw=.48,zorder=0)
         ax.axhline(80,color=SLATE,lw=.8,ls=(0,(3,2)),zorder=1)
 
     # Compute the TV ceiling from the analytical bound in Theorem 2.
@@ -124,17 +122,15 @@ def discs(fig, rows):
                 ax.plot(x+np.cos(theta)*d,y+np.sin(theta)*d,color=color,lw=width,ls=style)
             ax.text(x,y+7.6,f"t = {tm:g}",ha="center",va="center",fontsize=7.1,color=INK)
             ax.text(x,y-7.6,f"{abs(gap):.2f}°",ha="center",va="center",fontsize=7.3,color=INK)
-    ax.plot([0,64],[23.6]*2,lw=.55,color=GRID)
 
 
 def counts_panel(fig, counts):
-    ax=axes(fig,104.5,81,72.5,35.5)
+    ax=axes(fig,104.5,81,71,35.5)
     ax.set(xscale="log",xlim=(8,3e8),ylim=(-.55,4.55),yticks=[])
     ax.set_xticks([1e2,1e3,1e4,1e5,1e6,1e7],["10²","10³","10⁴","10⁵","10⁶","10⁷"])
     ax.set_xlabel("Cells per visit for 80% exclusion")
     ax.minorticks_off()
     ax.spines["left"].set_visible(False)
-    ax.grid(axis="x",color=GRID,lw=.5,zorder=0)
     for y,k in enumerate(reversed(STYLE)):
         fmt={"weight":"bold" if k=="plr" else "normal","fontsize":7.5}
         if k=="plr":

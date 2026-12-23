@@ -27,13 +27,10 @@ def txt(fig, x, y, text, size=7.5, color=INK, ha="left", **kw):
     return fig.text(x / 180, 1 - y / HEIGHT, text, fontsize=size, ha=ha, va="center", color=color, **kw)
 
 
-def tidy(ax, grid="y"):
+def tidy(ax):
     ax.set_axisbelow(True)
     ax.spines[["top", "right"]].set_visible(False)
     ax.tick_params(length=2, width=.5, pad=1.6)
-    ax.grid(False)
-    if grid:
-        ax.grid(True, axis=grid, color=GRID, lw=.45, ls="-")
     ax.xaxis.labelpad = 2
     ax.yaxis.labelpad = 2
 
@@ -70,7 +67,6 @@ def scn_clock(fig):
     heat.set_yticks(np.arange(6) + .5, CANONICAL, fontstyle="italic", fontsize=7.25)
     heat.tick_params(length=0, pad=1.7)
     heat.spines[:].set_visible(False)
-    heat.grid(False)
     txt(fig, 13.5, 8, "Mean RNA (z)", color=SLATE)
     cb = fig.colorbar(mesh, cax=axes(fig, 37, 7.1, 19, 1.8), orientation="horizontal", ticks=[])
     cb.outline.set_visible(False)
@@ -105,13 +101,13 @@ def scn_clock(fig):
     ax.text(38, 69, "Axis  7.5°/h", fontsize=7.3, color=ORANGE, weight="bold")
 
 
-def budget_axis(ax):
+def budget_axis(ax, target_from=0):
     tidy(ax)
     ax.set_xscale("log", base=2)
     ax.set(xticks=NS, xlim=(22, 455), ylim=(-4, 105), yticks=[0, 20, 40, 60, 80, 100])
     ax.set_xticklabels([str(n) for n in NS])
     ax.minorticks_off()
-    ax.axhline(80, color=SLATE, lw=.6, ls=(0, (3, 2)), zorder=1)
+    ax.axhline(80, xmin=target_from, color=SLATE, lw=.6, ls=(0, (3, 2)), zorder=1)
 
 
 def scn_success(fig):
@@ -120,7 +116,7 @@ def scn_success(fig):
     txt(fig, 71, 12.3, "PPS", 7.5, TEAL, weight="bold")
     txt(fig, 95, 12.3, "20-h grid", 7.5, INK, weight="bold")
     ax = axes(fig, 78, 16.5, 43, 36)
-    budget_axis(ax)
+    budget_axis(ax, .5)  # the legend fills the left half
     data = read(SCN, "design-named.csv").query("signal=='mean' and tolerance=='declared' and event=='excl all'")
     for label, design, k, color, mark in [
             ("PPS, 3 visits", "max-min separation", 3, TEAL, "o"),
@@ -152,7 +148,7 @@ def calibration(fig):
     txt(fig, 131.5, 8.7, "Constant and 12-h alternatives", 7.5, SLATE)
     txt(fig, 131.5, 12.3, f"Mean absolute error {np.mean(abs(x-y)):.1f} points", 7.5, BLUE, weight="bold")
     ax = axes(fig, 139.5, 16.5, 36, 36)
-    tidy(ax, grid="both")
+    tidy(ax)
     ax.scatter(x, y, s=3, c=BLUE, alpha=.28, edgecolors="none")
     ax.plot([0, 100], [0, 100], lw=.75, color=INK, ls=(0, (3, 2)))
     ax.set(xlim=(-3, 103), ylim=(-3, 103), xticks=[0, 50, 100], yticks=[0, 50, 100],
@@ -166,9 +162,9 @@ def fly(fig):
     y = np.arange(7, dtype=float)
     y[-1] += .35
     for i, state in enumerate(("LD", "DD")):
-        x0 = 11.8 + i * 25.5
+        x0 = 13.5 + i * 25.5
         ax = axes(fig, x0, 78, 22.5, 29.3)
-        tidy(ax, "x")
+        tidy(ax)
         m = data.query("condition==@state").pivot(index="time", columns="signal", values="dispersion").loc[times]
         ax.set_xscale("log")
         ax.set(xlim=(.64, 210), ylim=(6.9, -.45), yticks=y, xticks=[1, 10, 100])
@@ -185,21 +181,21 @@ def fly(fig):
         ax.scatter(m["axis"], y+.09, marker="s", s=13, color=ORANGE, edgecolors="white", lw=.45, zorder=4)
         ax.set_title("Light–dark" if state == "LD" else "Darkness", fontsize=7.4, pad=2, weight="bold")
         if not i:
-            ax.set_ylabel("Time (h)")
-    txt(fig, 34.5, 114.3, "Between-plate dispersion", 8, INK, "center")
-    for x, mark, col, label in [(10, "o", BLUE, "Mean"), (29.5, "s", ORANGE, "Second moment")]:
+            ax.set_ylabel("Time (h)", labelpad=6.8)
+    txt(fig, 37.5, 113.15, "Between-plate dispersion", 8, INK, "center")
+    for x, mark, col, label in [(14.2, "o", BLUE, "Mean"), (33.7, "s", ORANGE, "Second moment")]:
         fig.add_artist(mpl.lines.Line2D([x/180], [1-71.6/HEIGHT], marker=mark, color=col, ms=4, transform=fig.transFigure))
         txt(fig, x+2.5, 71.6, label, 7.3)
 
 
 def rpe_plane(fig):
-    panel(fig, 62.5, 67, "e", "RPE1 cell-cycle transcripts")
+    panel(fig, 65, 67, "e", "RPE1 cell-cycle transcripts")
     cells = pd.read_csv(RPE / "derived/cells.csv.gz")
     pos = pd.read_csv(RPE / "derived/plane-coordinates.csv.gz").merge(cells[["cell","position"]], on="cell", validate="1:1")
     load = read(RPE, "plane-loadings.csv")
     assert len(pos)==5422 and len(load)==94
     ax = axes(fig, 73.2, 72, 35.3, 35.3)
-    tidy(ax, None)
+    tidy(ax)
     ax.set(xlim=(-7.4, 14.6), ylim=(-7.4, 14.6), xlabel="RNA PC 1", ylabel="RNA PC 2",
            xticks=[-5, 0, 5, 10], yticks=[-5, 0, 5, 10])
     ramp = LinearSegmentedColormap.from_list("FUCCI", ["#423076", "#337BB5", "#18A69F", "#F1C558", "#D85733", "#872851"])
@@ -213,7 +209,7 @@ def rpe_plane(fig):
     cb.solids.set_rasterized(False)
     cb.solids.set_edgecolor('face')
     cb.solids.set_linewidth(.4)
-    cb.set_label("FUCCI order", fontsize=7.5, labelpad=1)
+    cb.set_label("FUCCI order", fontsize=7.5, labelpad=2.5)
     for group, color, label, coords in [("S", TEAL, "S", (10.4,-2.3)), ("G2M", ACCENT, "G2/M", (8.9,12.5))]:
         g = load.loc[load["set"] == group, ["gene","loading_x","loading_y"]]
         v = g.iloc[:,1:].mean().to_numpy()
@@ -229,7 +225,7 @@ def rpe_plane(fig):
 def rpe_info(fig):
     panel(fig, 125.5, 67, "f", "Information by cell age")
     d = read(RPE, "avatar-profiles.csv").query("part=='gold'")
-    ax = axes(fig, 139, 75, 37, 32.3)
+    ax = axes(fig, 139.5, 75, 36, 32.3)
     tidy(ax)
     for plane, style, color, label in [
             ("live FUCCI", "-", SLATE, "Live FUCCI"), ("seq-FUCCI", "--", ORANGE, "Sorted FUCCI"),
@@ -246,7 +242,7 @@ def rpe_info(fig):
     ax.axvline(6.5, color=SLATE, lw=.75, ls=(0, (2,2)))
     ax.legend(loc="lower left", frameon=True, facecolor="white", framealpha=1, fancybox=False, edgecolor="none", fontsize=7, handlelength=1.4, borderaxespad=.18, handletextpad=.4, labelspacing=.25)
     for j, s in enumerate(["Window 1","Window 2"]):
-        txt(fig, 148.25+18.5*j, 72, s, 7.3, SLATE, "center", weight="bold")
+        txt(fig, 148.5+18*j, 72, s, 7.3, SLATE, "center", weight="bold")
 
 
 RULES = [
@@ -309,13 +305,11 @@ def rpe_budgets(fig):
     for i, (window, start) in enumerate(WINDOWS):
         x = 114.5 + 34 * i
         txt(fig, x+11, 126.5, f"Window {i+1}", 7.5, SLATE, "center", weight="bold")
-        ax = axes(fig, x, 130.6, 21.5, 24.2)
+        ax = axes(fig, x, 130.6, 21.5, 26.2)
         ax.set(xlim=(0,72), ylim=(-.55,2.6), yticks=[], xticks=[0,36,72])
-        ax.set_xticklabels([f"{start+t:g}" for t in [0,3,6]], fontsize=7)
-        ax.spines[:].set_visible(False)
-        ax.tick_params(length=0, pad=1)
-        ax.grid(False)
-        ax.axvline(36, lw=.6, color=GRID, ls=(0,(2,2)))
+        ax.set_xticklabels([f"{start+t:g}" for t in [0,3,6]])
+        ax.spines["left"].set_visible(False)
+        ax.tick_params(length=2, width=.5, pad=1.6)
         for j,(_,design,label,col,marker,_) in enumerate(RULES[:3]):
             y = 2-j
             row = table[(table.window == window) & (table.rule == design)].iloc[0]
@@ -323,7 +317,7 @@ def rpe_budgets(fig):
             m = (row.middle_min_after_division - row.first_min_after_division) / 5
             if j == 0:
                 hours, mins = divmod(row.middle_min_after_division, 60)
-                ax.text(36, y+.51, f"{hours} h {mins} min", color=TEAL, weight="bold",
+                ax.text(m, y+.44, f"{hours} h {mins} min", color=TEAL, weight="bold",
                         fontsize=7.25, ha="center", va="center", clip_on=False,
                         bbox=dict(facecolor="white", edgecolor="none", pad=.4))
             ax.plot([0,72],[y,y],color=GRID, lw=1.1,clip_on=False)
@@ -334,8 +328,8 @@ def rpe_budgets(fig):
             if not i:
                 ax.text(-9, y, ["PPS","Early","Late"][j], ha="right", va="center", color=col,
                         weight="bold", fontsize=7.6, clip_on=False)
-        txt(fig, x+28.3, 126.5, r"$n_{80}$", 8, INK, "center")
-    txt(fig, 141, 163.2, "Hours after division at 50 cells per visit", 8, INK, "center")
+        txt(fig, x+28.3, 126.82, r"$n_{80}$", 8, INK, "center")
+    txt(fig, 141, 162.69, "Hours after division", 8, INK, "center")
 
 
 def main():

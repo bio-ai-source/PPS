@@ -7,7 +7,7 @@ import sys
 
 from style import *
 from matplotlib.lines import Line2D
-from matplotlib.patches import Ellipse
+from matplotlib.patches import Ellipse, Polygon
 import matplotlib.patheffects as pe
 
 sys.path.insert(0, str(ROOT / 'rpe1-biology'))
@@ -30,18 +30,12 @@ def label(fig, x, y, msg, color=INK, size=7.5, bold=False, ha='left'):
                     fontsize=size, fontweight='bold' if bold else 'normal')
 
 
-def grid(ax):
-    ax.grid(axis='y', color=GRID, lw=.5)
-    ax.set_axisbelow(True)
-
-
 def orientation(ax, labels=True):
     """Use the continuous branch passing through +90 degrees at mitotic exit."""
     ticks = np.arange(90, -91, -45)
     ax.set_yticks(ticks, ['90°', '45°', '0°', '−45°', '−90°'])
     ax.set_ylim(-98, 104)
     ax.tick_params(axis='y', pad=10, length=0)
-    grid(ax)
     # Orientation glyphs share a fixed display size, even on non-square axes.
     for angle in ticks:
         x, y = -.045, (angle + 98) / 202
@@ -64,9 +58,8 @@ def reporter_plane(fig):
     ax.set_ylabel('Cdt1 (normalized log)')
     ax.set_xticks(np.arange(0, .81, .2))
     ax.set_yticks(np.arange(.4, 1.21, .2))
-    grid(ax)
     ax.plot(x, y, lw=1.4, color=INK, zorder=4)
-    whole = np.isclose(plane.age_h % 1, 0)
+    whole = np.isclose(plane.age_h % 1, 0) & plane.ellipse_major_sd.isna()
     ax.plot(x[whole], y[whole], 'o', color=INK, ms=3.2, mec='white', mew=.3, zorder=5)
     locations = [(.133, .52), (.224, .695), (.28, 1.087), (.57, .565)]
     for (_, row), color, xy in zip(plane.dropna().iterrows(), [PURPLE, BLUE, TEAL, ORANGE], locations):
@@ -74,9 +67,12 @@ def reporter_plane(fig):
         radii = row.ellipse_major_sd, row.ellipse_minor_sd
         ax.add_patch(Ellipse(center, *(2 * np.asarray(radii)), angle=row.major_axis_deg,
                              fc=mpl.colors.to_rgba(color, .14), ec=color, lw=1, zorder=2))
-        ax.annotate('', (row.arrow_end_geminin, row.arrow_end_cdt1), center,
-                    arrowprops=dict(arrowstyle='-|>', lw=1.15, mutation_scale=7,
-                                    color=color, shrinkA=0, shrinkB=0), zorder=6)
+        # Arrowhead centred on the path, 2.2 mm long, turned along the local tangent.
+        along = np.array([row.arrow_end_geminin, row.arrow_end_cdt1]) - center
+        along *= 1.1 * .95 / 46 / np.hypot(*along)
+        across = .85 * np.array([-along[1], along[0]])
+        ax.add_patch(Polygon([center + along, center - along + across, center - along - across],
+                             fc=color, ec='white', lw=.4, joinstyle='round', zorder=6))
         ax.text(*xy, f'{row.age_h:g} h', color=color, size=7.8, weight='bold',
                 ha='center' if row.age_h > 1.5 else 'left', va='center')
     ax.text(.875, .304, '354 untreated cells', color=SLATE, ha='right', size=7.5)
@@ -107,7 +103,6 @@ def alignment(fig):
 def pace(fig):
     panel(fig, 124, 3.5, 'c', 'Longer G1, slower rotation')
     ax = axes(fig, 136, 10, 41, 46)
-    grid(ax)
     strata = read('within-acquisition-strata')
     for _, sub in strata.groupby('group'):
         sub = sub.sort_values('g1_tertile')
@@ -143,8 +138,13 @@ def pace(fig):
 
 def snapshots(fig, curves):
     panel(fig, 2, 70, 'd', 'FUCCI profiles and anisotropy under CDK4/6 inhibition')
-    label(fig, 177, 70, 'Geminin (x) and Cdt1 (y)   •   Hours after division',
-          color=SLATE, ha='right')
+    label(fig, 178, 70, 'Geminin (x) and Cdt1 (y)',
+          color=SLATE, ha='right', size=7.2)
+    key = axes(fig, 114, 69.1, 14, 1.8)
+    key.imshow(fucci(np.linspace(0, .9, 181))[None, :, :], aspect='auto', interpolation='nearest')
+    key.set_axis_off()
+    label(fig, 113.1, 70, 'G1', size=7.2, ha='right')
+    label(fig, 128.9, 70, 'S–G2–M', size=7.2)
     for i, ((key, color), cohort, group, title) in enumerate(zip(
             GROUPS, ['test', 'drug'], ['0303', 'drug'], ['Untreated', 'Palbociclib'])):
         labels = _read_archive(ARCHIVES[cohort], cohort)
@@ -168,8 +168,8 @@ def snapshots(fig, curves):
             ax.set_yticks([])
             for spine in ax.spines.values():
                 spine.set_visible(False)
-            ax.scatter(a.real, a.imag, c=color, s=1.8 if not i else 2.8,
-                       alpha=.29 if not i else .57, linewidths=0)
+            ax.scatter(a.real, a.imag, c=fucci(a.real), s=2.1 if not i else 3.2,
+                       alpha=.5 if not i else .75, linewidths=0)
             cov = np.cov(a.real, a.imag)
             minor, major = np.sqrt(np.linalg.eigvalsh(cov))
             ell = Ellipse((a.real.mean(), a.imag.mean()), 2 * major, 2 * minor,
@@ -215,7 +215,6 @@ def time_courses(fig):
 def duration(fig):
     panel(fig, 71, 110, 'e', 'Time to next division')
     ax = axes(fig, 84.5, 115.2, 37, 33.8)
-    grid(ax)
     tracks = read('track-markers')
     for group, color, count in [('0303', UNTREATED, 358), ('drug', DRUG, 73)]:
         t = np.sort(tracks.loc[tracks.group == group, 'cycle'].to_numpy())
@@ -237,18 +236,17 @@ def duration(fig):
 
 
 def precision(fig):
-    panel(fig, 125.5, 110, 'f', 'Angular information')
-    ax = axes(fig, 140, 115.2, 37.5, 33.8)
-    grid(ax)
+    panel(fig, 124, 110, 'f', 'Angular information')
+    ax = axes(fig, 140, 115.2, 37, 33.8)
     info = read('information-profiles')
     for key, color in GROUPS:
         sub = info[info.group == key]
         t, q = sub.age_h.values, sub.per_cell_information.values
         ax.plot(t, q, color=color, lw=1.25)
         if key == 'drug':
-            assert q[0] / q[-1] > 1000
-            ax.plot(t[[0,-1]], q[[0,-1]], 'o', ms=3.9, color=color, mec='white', mew=.5, clip_on=False)
-            ax.text(.92, .004, '>1,000-fold\ndecline', size=7.6, weight='bold', color=DRUG, va='center')
+            ax.text(3.75, .012, 'Palbociclib', size=7.6, weight='bold', color=DRUG, ha='center', va='center')
+        else:
+            ax.text(6.4, 3.6, 'Untreated', size=7.6, weight='bold', color=UNTREATED, ha='right', va='center')
     ax.set_yscale('log')
     ax.set_xlim(.5, 6.5)
     ax.set_ylim(.0004, 100)

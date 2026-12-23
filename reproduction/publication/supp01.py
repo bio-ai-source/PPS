@@ -15,7 +15,6 @@ def label(fig,x,y,s,c=INK,size=7.5,ha='left',bold=False):
 
 def chart(fig,x):
     ax=axes(fig,x,22,69,29)
-    ax.grid(axis='y')
     ax.set(xlim=(-.32,6.32),ylim=(25,102),xticks=range(7),yticks=[30,45,60,75,90],
            xlabel='Time after telophase (h)',ylabel='Axis angle (°)')
     return ax

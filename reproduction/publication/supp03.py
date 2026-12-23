@@ -1,8 +1,7 @@
 """Supplementary Figure 3. Observed success of every three-harvest SCN design."""
 from style import *
 
-# The symbols and colours are the same as in the supplementary caption.
-COMBINED, BAND, REGULAR, OTHER = '#1565A8', '#1B9474', '#D15329', '#C6CFD8'
+COMBINED, BAND, REGULAR, OTHER = TEAL, BLUE, ORANGE, '#C6CFD8'
 DESIGNS = [('PPS forecast', 'o', COMBINED, 6.4),
            ('Band PPS', 'D', BAND, 5.15),
            ('Equal intervals', 's', REGULAR, 4.25),
@@ -12,9 +11,6 @@ TIMES = np.arange(14, 59, 4)
 
 def timelines(fig, x, y, selected):
     """Each mini-timeline uses the same CT14 to CT58 grid of 12 harvests."""
-    fig.add_artist(mpl.patches.Rectangle(((x-.4)/180,1-(y+5.0*len(selected)+2.05)/76),
-                   44.0/180,(5.0*len(selected)+4.1)/76,transform=fig.transFigure,
-                   facecolor='white',linewidth=0,zorder=.1))
     fig.text((x+21.1)/180, 1-y/76, 'Harvest times (CT)', fontsize=7.4, color=INK,
              fontweight='bold', ha='center', va='center')
     for j,(r,kind) in enumerate(selected):
@@ -52,8 +48,6 @@ def draw(f, data, x, title, letter):
     a.minorticks_off()
     a.set_ylim(-5,101)
     a.set_yticks(np.arange(0,101,20))
-    a.grid(axis='y',color=GRID,lw=.46)
-    a.set_axisbelow(True)
     a.set_xlabel('Observed rank among 220 schedules',labelpad=2.5)
     if letter=='a':
         a.set_ylabel('Combined success (%)',labelpad=2)

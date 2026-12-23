@@ -4,8 +4,7 @@ from matplotlib.lines import Line2D
 
 HERE = ROOT / 'extended-analyses' / 'fixed-budget'
 H = 114
-# Keep the supplementary legend colours and marker meanings unchanged.
-PPS, ALLOC, LOCAL, EQUAL, BROAD = '#1565A8', '#1B9474', '#D15329', '#444E59', '#6F7D8A'
+PPS, ALLOC, LOCAL, EQUAL, BROAD = TEAL, PURPLE, ORANGE, SLATE, BLUE
 
 
 def note(fig, x, y, label, c=INK, size=7.5, ha='left', bold=False):
@@ -39,7 +38,6 @@ def schedule_panels(fig):
         ax.set_ylabel('Joint success (%)', fontsize=7.7)
         ax.set_xticks(x, labels)
         ax.tick_params(axis='x', length=0, pad=2.2)
-        ax.grid(axis='y', lw=.45)
         ax.plot(x, pts, lw=.73, color='#a6bac9', alpha=.82)
         ax.scatter(np.repeat(x, 9), pts.ravel(), facecolor='white', edgecolor=EQUAL,
                    lw=.65, s=14, zorder=3)
@@ -72,7 +70,6 @@ def scn_panel(fig):
     ax.set_xticks([14, 18, 42, 54])
     ax.tick_params(axis='x', length=1.6, pad=1.9, labelsize=7.4)
     ax.spines['left'].set_visible(False)
-    ax.grid(axis='x')
     for j, (rule, name, color) in enumerate(models):
         r = scn.loc[rule]
         ct = np.array(list(map(int, r.circadian_times.split())))
@@ -87,7 +84,7 @@ def scn_panel(fig):
         for tt, n in zip(ct, counts):
             xo = -.72 if j == 0 and tt == 14 else .72 if j == 0 and tt == 18 else 0
             ax.text(tt+xo, j+.23, str(n), ha='center', va='center', fontsize=7.1, color=INK)
-    note(fig, 2, 110.9, 'Circadian time', SLATE, 7.2)
+    note(fig, 2, 110.36, 'Circadian time', SLATE, 7.2)
 
 
 def liver_panel(fig):
@@ -101,7 +98,6 @@ def liver_panel(fig):
              ('Distant forecast', 'PPS forecast', 'D', PPS)]
     ax = axes(fig, 117.5, 75, 44, 26)
     ax.set(xlim=(71, 102), ylim=(2.52, -.52), xticks=[75, 85, 95, 100], yticks=[])
-    ax.grid(axis='x', lw=.5)
     ax.spines['left'].set_visible(False)
     ax.tick_params(axis='x', length=1.7, pad=1.8)
     note(fig, 92, 70.5, 'Design', SLATE)
@@ -121,7 +117,7 @@ def liver_panel(fig):
                for face,lbl in [('white','300 cells'), (SLATE,'600 cells')]]
     fig.legend(handles=handles, loc='center', bbox_to_anchor=(105/180, 1-104.8/H),
                ncols=2, handletextpad=.18, handlelength=.85, columnspacing=.5, fontsize=7.1)
-    note(fig, 92, 110.8, f'PPS forecast vs. equal counts at 300 cells   +{gain.mean():.1f} pp, higher in 35/36 splits',
+    note(fig, 92, 110.36, f'PPS forecast vs. equal counts, 300 cells: +{gain.mean():.1f} points, 35/36 splits',
          PPS, 7.2, bold=True)
 
 

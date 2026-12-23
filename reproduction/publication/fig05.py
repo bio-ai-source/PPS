@@ -2,13 +2,14 @@
 import sys
 from style import *
 from matplotlib.lines import Line2D
-from matplotlib.patches import Ellipse, Rectangle
+from matplotlib.patches import Circle, Ellipse, Wedge
 sys.path.insert(0, str(ROOT / 'rpe1-destructive'))
 import common as cm
 
-H = 154
+H = 156
 RESULTS = ROOT / 'rpe1-destructive' / 'results'
 IDS = list(cm.ACQUISITIONS)
+RIVAL = 60  # deg/h
 
 
 def note(fig, x, y, label, color=INK, size=7.5, align='left', bold=False, **kw):
@@ -16,221 +17,277 @@ def note(fig, x, y, label, color=INK, size=7.5, align='left', bold=False, **kw):
              fontsize=size, weight='bold' if bold else 'normal', **kw)
 
 
-def replay_example(fig):
-    """Replicate exactly the first shifted draw of destructive_replay.run_population."""
+def offset(hours):
+    """Acute axial angle gained by a 60 deg/h rival after the given time."""
+    return np.abs((RIVAL * np.asarray(hours, float) + 90) % 180 - 90)
+
+
+def compass(ax, centre, radius, angle, delta, lw=1.2, dashed=.95, length=1.22, wedge=True):
+    """Measured axis (solid), rival axes (dashed) and the angle between them (gold)."""
+    x, y = centre
+    signs = (1,) if delta > 89.99 else (1, -1)
+    if wedge and delta > .01:
+        for s in signs:
+            for flip in (0, 180):
+                a, b = sorted((angle + flip, angle + flip + s * delta))
+                ax.add_patch(Wedge(centre, radius, a, b, fc=GOLD, ec='none', alpha=.38, zorder=4))
+    for s, ls, c, w, z in [*((s, (0, (2.4, 1.5)), PURPLE, dashed, 7) for s in signs if dashed), (0, '-', INK, lw, 6)]:
+        t = np.radians(angle + s * delta)
+        dx, dy = length * radius * np.cos(t), length * radius * np.sin(t)
+        ax.plot([x - dx, x + dx], [y - dy, y + dy], color=c, lw=w, ls=ls, zorder=z,
+                solid_capstyle='round')
+
+
+def snapshots(fig):
+    """First shifted draw of destructive_replay.run_population, with its middle group
+    also read at the equal-spacing and late quarter-turn times."""
     tracks, _ = cm.load_labels(cm.TEST, 'test')
     _, ids = cm.split(sorted(tracks), (0.5, 0.5))
+    ids = np.asarray(ids)
     pool = cm.complex_matrix(tracks, ids, 79)
-    rng = np.random.default_rng(cm.seed(1, 1, 6, 50, 0))
-    draw = cm.destructive_draws(rng, len(ids), 1, 50)[0]
+    draw = cm.destructive_draws(np.random.default_rng(cm.seed(1, 1, 6, 50, 0)), len(ids), 1, 50)[0]
     assert np.unique(draw).size == 150
-    positions = (12.5, 45.0, 77.5)
-    frames = cm.SCHEDULES['shifted']
-    points = pd.read_csv(Path(__file__).with_name('data')/'Figure-05a-FUCCI.csv',dtype={'track':str,'acquisition':str})
-    assert len(points)==150 and points.track.nunique()==150
-    moments = []
-    for i, (x, frame, time) in enumerate(zip(positions, frames, ('0 h', '2 h 35 min', '6 h'))):
-        ax = axes(fig, x, 13, 27, 27)
-        z = pool[draw[i], 6 + frame]
-        check=points[points.visit==i+1].set_index('track').loc[np.asarray(ids)[draw[i]]]
-        np.testing.assert_allclose(z,check.Geminin.to_numpy()+1j*check.Cdt1.to_numpy(),atol=1e-12)
-        moments.append(cm.moments(z[None, :])[0])
-        centre = np.array([z.real.mean(), z.imag.mean()])
-        v, u = np.linalg.eigh(np.cov([z.real, z.imag]))
-        angle = np.angle(np.mean((z - z.mean())**2), deg=True) / 2
-        ax.set(xlim=(-.075, 1.075), ylim=(-.075, 1.075), xticks=[0, .5, 1], yticks=[0, .5, 1])
-        ax.set_xticklabels(['0', '0.5', '1'])
-        ax.grid(lw=.4, color=GRID)
-        ax.tick_params(length=1.5, pad=1.5, labelsize=7)
-        if i == 0:
-            ax.set_yticklabels(['0', '0.5', '1'])
-            ax.set_ylabel('Cdt1')
+    data = Path(__file__).with_name('data')
+    points = pd.read_csv(data / 'Figure-05a-FUCCI.csv', dtype={'track': str, 'acquisition': str})
+    other = pd.read_csv(data / 'Figure-05a-alternatives.csv', dtype={'track': str})
+    assert len(points) == 150 and points.track.nunique() == 150 and len(other) == 100
+    panels = [(0, 0, '0 h', 'First'), (1, 31, '2 h 35 min', 'Shifted'), (1, 36, '3 h', 'Equal spacing'),
+              (1, 54, '4 h 30 min', 'Quarter turn'), (2, 72, '6 h', 'Last')]
+    side, left, moments = 24.2, 11.8, []
+    fig.add_artist(mpl.patches.FancyBboxPatch(
+        ((left + side + 1.1) / 180, 1 - 47.6 / H), (3 * side + 5.2) / 180, 40.9 / H,
+        boxstyle='round,pad=0,rounding_size=.008', fc='#F3F7F8', ec='none', zorder=-3,
+        mutation_aspect=180 / H, transform=fig.transFigure))
+    note(fig, left + 2.5 * side + 3.7, 9.3, 'Same 50 cells at three candidate middle harvests', SLATE, 7.5, 'center')
+    for i, (group, frame, time, name) in enumerate(panels):
+        x = left + i * (side + 1.85)
+        z = pool[draw[group], 6 + frame]
+        if frame in (0, 31, 72):
+            check = points[points.visit == group + 1].set_index('track').loc[ids[draw[group]]]
+            moments.append(cm.moments(z[None, :])[0])
         else:
-            ax.set_yticklabels([])
-        ax.scatter(z.real, z.imag, s=10, c=TEAL, ec='white', lw=.28, alpha=.76)
-        ellipse = Ellipse(centre, *np.sqrt(v[::-1]) * 2, angle=angle, ec=INK, lw=.75,
-                          fc='none', zorder=3)
-        ax.add_patch(ellipse)
-        ends = centre + np.outer([-1.35, 1.35], u[:, -1]) * np.sqrt(v[-1])
-        ax.plot(*ends.T, color=INK, lw=1.2, solid_capstyle='round', zorder=5)
-        ax.text(.95, (.86, .27, .24)[i], f'{angle:.1f}°'.replace('-', '−'),
-                transform=ax.transAxes, ha='right', va='center', fontsize=8,
-                weight='bold', color=INK, bbox=dict(fc='white', ec='none', pad=.3))
-        note(fig, x + 13.5, 9.6, time, TEAL, 8, 'center', True)
-    estimate = cm.periodogram_rate(np.asarray(moments)[None, :], frames)[0]
+            check = other[other.minutes == frame * 5].set_index('track').loc[ids[draw[group]]]
+        np.testing.assert_allclose(z, check.Geminin.to_numpy() + 1j * check.Cdt1.to_numpy(), atol=1e-12)
+        ax = axes(fig, x, 19.6, side, side)
+        ax.set(xlim=(-.29, 1.15), ylim=(0, 1.44), xticks=[0, .5, 1], yticks=[0, .5, 1])
+        ax.set_xticklabels(['0', '0.5', '1'])
+        ax.set_yticklabels(['0', '0.5', '1'] if i == 0 else [])
+        ax.tick_params(length=1.5, pad=1.5, labelsize=7)
+        ax.patch.set_facecolor('white')
+        if i == 0:
+            ax.set_ylabel('Cdt1 (normalized log)', labelpad=1, fontsize=7.5)
+        delta = offset(frame / 12)
+        angle = np.degrees(np.angle(np.mean((z - z.mean())**2))) / 2
+        if i in (0, 4):
+            assert delta < 1e-9
+        ax.scatter(z.real, z.imag, s=9, c=fucci(z.real), ec='white', lw=.25, alpha=.92, zorder=3)
+        centre = (z.real.mean(), z.imag.mean())
+        v, _ = np.linalg.eigh(np.cov([z.real, z.imag]))
+        ax.add_patch(Ellipse(centre, *np.sqrt(v[::-1]) * 2, angle=angle, ec=INK, lw=.6, fc='none', zorder=5))
+        compass(ax, centre, .33, angle, delta, length=1.13)
+        best = i == 3
+        note(fig, x + side / 2, 13.5, time, TEAL if best else INK, 8.2, 'center', True)
+        note(fig, x + side / 2, 17.1, name, TEAL if best else SLATE, 7.3, 'center', best)
+        ax.text(.43, 1.345, 'Rivals match' if delta < .01 else f'Rivals {delta:.0f}° away', ha='center', va='center',
+                fontsize=7.3, color=TEAL if best else (PURPLE if delta > .01 else SLATE), weight='bold' if best else 'normal')
+        ax.text(1.09, .30, f'{angle:.1f}°'.replace('-', '−'), ha='right', va='center', fontsize=7.2, color=INK, zorder=9)
+    note(fig, left + 2.5 * side + 3.7, 49.4, 'Geminin (normalized log)', INK, 7.5, 'center')
+    estimate = cm.periodogram_rate(np.asarray(moments)[None, :], cm.SCHEDULES['shifted'])[0]
     assert abs(estimate - (-17.6256)) < 5.1e-5  # archived estimate in destructive-replays.csv.gz
-    note(fig, 58.5, 47.4, 'Geminin', INK, 8, 'center')
+
+
+def key(fig):
+    y = 54.6
+    handles = [((12, 18.6), '-', INK, 1.2, 'Measured axis', 20), ((39.6, 46.2), (0, (2.4, 1.5)), PURPLE, .95,
+               'Rival rates, ±60°/h', 47.6)]
+    for (a, b), ls, c, lw, label, xt in handles:
+        fig.add_artist(Line2D([a / 180, b / 180], [1 - y / H] * 2, transform=fig.transFigure, color=c, lw=lw, ls=ls))
+        note(fig, xt, y, label, INK, 7.2)
+    bar = axes(fig, 101, y - 1.1, 24, 2.2)
+    g = np.linspace(0, .9, 181)
+    bar.imshow(fucci(g)[None, :, :], extent=(0, .9, 0, 1), aspect='auto', interpolation='nearest')
+    bar.axvline(.3, color='white', lw=.8)
+    bar.set_axis_off()
+    note(fig, 99.7, y, 'Geminin   G1', INK, 7.2, 'right')
+    note(fig, 126.4, y, 'S–G2–M', INK, 7.2)
 
 
 def protocol_check(fig):
     d = pd.read_csv(RESULTS / 'destructive-summary.csv', dtype={'population': str})
     d = d[(~d.population.str.startswith('0303-A/B')) & (d.schedule == 'shifted')]
-    ax = axes(fig, 121, 9.5, 30.5, 30.5)
-    ax.plot([0, 100], [0, 100], c=SLATE, ls=(0, (3, 2)), lw=.8)
+    ax = axes(fig, 152.8, 19.6, 24.2, 24.2)
+    ax.plot([0, 100], [0, 100], c=SLATE, ls=(0, (3, 2)), lw=.7)
     diffs = []
     for event, color, marker, label in (
-        ('kept', SLATE, 'o', 'Reference'),
+        ('kept', SLATE, 'o', 'Retain'),
         ('kept_excl_up', BLUE, '^', 'Excl. +60°/h'),
         ('kept_excl_both', ORANGE, 's', 'Excl. both')):
         comp = d.pivot(index=['population', 'origin', 'n'], columns='protocol', values=event+'_rate') * 100
         x, y = comp.replacement, comp.destructive
         diffs.extend(abs(x - y))
-        ax.plot(x, y, ls='none', marker=marker, ms=3.7, color=color, mec='white', mew=.42,
-                label=label, zorder=3)
+        ax.plot(x, y, ls='none', marker=marker, ms=3.3, color=color, mec='white', mew=.38, label=label, zorder=3)
     assert len(diffs) == 78
-    ax.set(xlim=(-4, 104), ylim=(-4, 104), xticks=[0, 50, 100], yticks=[0, 50, 100])
-    ax.set_xlabel('With replacement (%)')
-    ax.set_ylabel('No reuse (%)')
-    ax.grid()
-    ax.legend(loc='center left', bbox_to_anchor=(1.025, .68), handlelength=1,
-              handletextpad=.25, fontsize=7, labelspacing=.45, borderaxespad=0)
-    note(fig, 154, 30.9, 'Median |Δ|', SLATE, 7.2)
-    note(fig, 154, 35.1, f'{np.median(diffs):.2f} pp', INK, 8.6, bold=True)
+    ax.set(xlim=(-5, 105), ylim=(-5, 105), xticks=[0, 50, 100], yticks=[0, 50, 100])
+    ax.tick_params(length=1.5, pad=1.5, labelsize=7)
+    ax.set_xlabel('With reuse (%)', fontsize=7.5, labelpad=1.5)
+    ax.set_ylabel('No reuse (%)', fontsize=7.5, labelpad=.5)
+    ax.legend(loc='upper left', bbox_to_anchor=(-.02, 1.03), handlelength=.7, handletextpad=.2,
+              fontsize=6.9, labelspacing=.25, borderaxespad=0)
+    note(fig, 164.9, 9.3, 'Sampling with and', INK, 7.5, 'center')
+    note(fig, 164.9, 12.7, 'without cell reuse', INK, 7.5, 'center')
+    note(fig, 164.9, 17.1, f'Median |Δ| {np.median(diffs):.2f} pp', INK, 7.3, 'center', True)
 
 
 def visits(fig):
     p = pd.read_csv(RESULTS / 'prospective-predictions.csv', dtype={'acquisition': str})
     p = p[(p.origin == 6) & (p.n == 50)].set_index(['schedule', 'acquisition'])
-    m = axes(fig, 0, 58.5, 118, 41)
-    m.set(xlim=(0, 118), ylim=(41, 0))
-    m.axis('off')
-    ramp = mpl.colors.LinearSegmentedColormap.from_list('success', ['#f1f5f6', '#a8d8cb', '#339b8c', '#005950'])
-    def label(x, y, val, col=INK, size=7.3, ha='center', weight='normal'):
-        m.text(x, y, val, color=col, ha=ha, va='center', fontsize=size, weight=weight)
-    label(2, 2.6, 'Design', SLATE, ha='left')
-    label(31, 2.6, 'Visits (h)', SLATE)
-    label(110.5, 2.6, 'Median', SLATE)
-    xs = 46.4 + 6.67 * np.arange(9)
-    for x, acq in zip(xs, IDS):
-        label(x, 2.6, acq, SLATE, 7)
-    rows = [('equal', 'Equal', SLATE), ('shifted', 'Shifted', ORANGE),
-            ('window-early', 'Early', BLUE), ('window-late', 'Late', BLUE), ('planned', 'PPS pilot', TEAL)]
+    top, step = 71.2, 6.75
+    note(fig, 2, 66.3, 'Design', SLATE, 7.4)
+    note(fig, 28.6, 66.3, 'Rivals', SLATE, 7.4, 'center')
+    note(fig, 46.5, 66.3, 'Harvests (h)', SLATE, 7.4, 'center')
+    note(fig, 82.4, 66.3, 'Joint success (%)', SLATE, 7.4, 'center')
+    note(fig, 110.5, 66.3, 'Median', SLATE, 7.4, 'center')
+    rows = [('equal', 'Equal spacing', SLATE), ('shifted', 'Shifted', ORANGE),
+            ('window-early', 'Quarter turn, early', BLUE), ('window-late', 'Quarter turn, late', BLUE),
+            ('planned', 'PPS pilot', TEAL)]
+    fig.add_artist(mpl.patches.Rectangle((1 / 180, 1 - (top + 4.5 * step) / H), 115.5 / 180, step / H,
+                                         fc=MINT, ec='none', zorder=-3, transform=fig.transFigure))
+    glyph = axes(fig, 25.1, top - step / 2, 7, 5 * step)
+    glyph.set(xlim=(-3.5, 3.5), ylim=(4.5 * step, -.5 * step))
+    glyph.axis('off')
+    track = axes(fig, 36, top - step / 2, 21, 5 * step)
+    track.set(xlim=(-.35, 6.35), ylim=(4.5, -.5))
+    track.axis('off')
+    strip = axes(fig, 63, top - step / 2, 38.8, 5 * step)
+    strip.set(xlim=(-3, 103), ylim=(4.5, -.5), yticks=[], xticks=[0, 25, 50, 75, 100])
+    strip.spines['left'].set_visible(False)
+    strip.patch.set_alpha(0)
+    strip.tick_params(axis='x', length=1.5, labelsize=7)
     for i, (name, rule, color) in enumerate(rows):
-        y = 8.1 + 6.65 * i
         g = p.loc[name].reindex(IDS)
         assert len(g) == 9 and g.trials.eq(5000).all()
-        vals = g.obs_kept_excl_both_rate.to_numpy() * 100
-        label(2, y, rule, color, 7.6, 'left', 'bold' if i == 4 else 'normal')
-        m.plot([21, 41], [y, y], color='#afbec6', lw=1.05, zorder=1)
-        m.plot([21, 41], [y, y], 'o', color=color, ms=3.6, mec='white', mew=.4)
+        y = top + i * step
+        note(fig, 2, y, rule, color, 7.4, bold=i == 4)
+        hours = g.middle_frame.to_numpy() / 12
+        glyph.add_patch(Circle((0, i * step), 2.75, fc='white', ec='#B9C8CF', lw=.6, zorder=1))
         if i < 4:
-            m.plot(21 + g.middle_frame.iloc[0] * 20 / 72, y, 'o', color=color, ms=5, mec='white', mew=.45)
+            compass(glyph, (0, i * step), 2.25, 0, offset(hours[0]), lw=1.1, dashed=.95, length=1.05)
         else:
-            m.plot(21 + g.middle_frame * 20 / 72, y + np.linspace(-1.4, 1.4, len(g)), 'o',
-                   color=color, ms=2.5, mec='white', mew=.35)
-        for x, v in zip(xs, vals):
-            m.add_patch(Rectangle((x - 3.18, y - 3.09), 6.36, 6.18, color=ramp(v / 100), lw=0))
-            label(x, y, f'{v:.1f}' if v >= .1 or v == 0 else '<0.1',
-                  'white' if v > 63 else INK, 7)
-        med = np.median(vals)
-        fmt = f'{med:.2f}' if 0 < med < 1 else f'{med:.1f}'
-        label(110.5, y, fmt, color, 8.2, weight='bold')
-    for x, h in zip((21, 31, 41), (0, 3, 6)):
-        label(x, 40.5, h, SLATE, 7)
-    label(73.1, 40.5, 'Joint success by acquisition (%)', INK, 7.5)
+            compass(glyph, (0, i * step), 2.25, 0, np.median(offset(hours)), lw=1.1, dashed=0, length=1.05)
+            for h in hours:
+                compass(glyph, (0, i * step), 2.25, 0, offset(h), lw=1.1, dashed=.5, length=1.05, wedge=False)
+        track.plot([0, 6], [i, i], color='#AFBEC6', lw=.95, zorder=1)
+        track.plot([0, 6], [i, i], 'o', color=color, ms=3.3, mec='white', mew=.35, zorder=2)
+        if i < 4:
+            track.plot(hours[0], i, 'o', color=color, ms=5, mec='white', mew=.45, zorder=3)
+        else:
+            track.plot(hours, i + np.linspace(-.25, .25, 9), 'o', color=color, ms=2.5, mec='white', mew=.3, zorder=3)
+        v = 100 * g.obs_kept_excl_both_rate.to_numpy()
+        med = np.median(v)
+        spread = np.linspace(-.27, .27, 9)
+        strip.plot([v.min(), v.max()], [i, i], color=color, lw=3.6, alpha=.16, solid_capstyle='round', zorder=2)
+        strip.plot(v, i + spread, 'o', color=color, ms=3.3, mec='white', mew=.35, zorder=3)
+        strip.plot([med, med], [i - .37, i + .37], color=INK, lw=1.2, zorder=4)
+        note(fig, 110.5, y, f'{med:.2f}%' if 0 < med < 1 else f'{med:.1f}%', color, 8.1, 'center', True)
+    for h in (0, 3, 6):
+        note(fig, 36 + 21 * (h + .35) / 6.7, top + 4.5 * step + 2.4, str(h), SLATE, 7, 'center')
 
 
 def jitter(fig):
     raw = pd.read_csv(RESULTS / 'sync-error-summary.csv')
-    ax = axes(fig, 131.5, 63.1, 45.5, 27.8)
-    ax.set(xlim=(-5, 125), ylim=(0, 108), xticks=[0, 30, 60, 120], yticks=[0, 25, 50, 75, 100])
-    ax.grid(axis='y')
-    ax.set_xlabel('Release window (min)')
-    ax.set_ylabel('Retain + exclude upper (%)', fontsize=7.2)
-    labels = []
-    for sched, color, name, marker in [('planned', TEAL, 'PPS pilot', 'o'), ('shifted', ORANGE, 'Shifted', 's')]:
+    ax = axes(fig, 130.5, 67.2, 46.5, 34.38)
+    ax.set(xlim=(-5, 125), ylim=(0, 104), xticks=[0, 30, 60, 120], yticks=[0, 25, 50, 75, 100])
+    ax.set_xlabel('Release window (min)', labelpad=1)
+    ax.set_ylabel('Retain + exclude upper (%)', fontsize=7.5)
+    for sched, color, name, marker, spot in [('planned', TEAL, 'PPS pilot', 'o', (66, 93)), ('shifted', ORANGE, 'Shifted', 's', (121, 46))]:
         g = raw[(raw.origin == 6) & (raw.schedule == sched)].sort_values('jitter_min')
+        assert list(g.jitter_min) == [0, 30, 60, 120] and g.n.eq(100).all()
         w = g.jitter_min
         obs = g.obs_kept_excl_up_rate * 100
         ax.plot(w, g.pred_kept_excl_up_empirical * 100, ls=(0, (3, 2)), color=color, lw=1.0)
-        ax.plot(w, g.pred_kept_excl_up * 100, ls=(0, (.85, 1.55)), color=color, lw=1.12)
         err = [obs - g.obs_kept_excl_up_low * 100, g.obs_kept_excl_up_high * 100 - obs]
-        ax.errorbar(w, obs, yerr=err, color=color, lw=1.1, capsize=1.8, elinewidth=.7,
-                    capthick=.65, marker=marker, ms=3.2, mec='white', mew=.4, zorder=4)
-        labels.append(Line2D([], [], color=color, marker=marker, ls='none', ms=4, label=name))
-        ax.text(121, obs.iloc[-1]-8, f'{obs.iloc[-1]:.1f}%', ha='right', va='top', weight='bold',
-                fontsize=7, color=color)
-    ax.legend(handles=labels, loc='lower left', bbox_to_anchor=(0, -.025), ncol=2,
-              handlelength=.7, handletextpad=.26, borderaxespad=.05, columnspacing=.7, fontsize=7)
-    handles = [Line2D([], [], color=INK, lw=1.05, ls=ls, label=lbl) for ls, lbl in (
-        ('-', 'Replay'), ((0, (3, 2)), 'Bootstrap'), ((0, (.85, 1.55)), 'Gaussian'))]
-    ax.add_artist(ax.get_legend())
-    ax.legend(handles=handles, loc='lower center', bbox_to_anchor=(.38, 1.01), ncol=3, fontsize=7,
-              handlelength=1.38, handletextpad=.26, borderaxespad=.03, columnspacing=.74)
+        ax.errorbar(w, obs, yerr=err, color=color, lw=1.4, capsize=1.8, elinewidth=.7,
+                    capthick=.65, marker=marker, ms=4, mec='white', mew=.45, zorder=4)
+        ax.text(*spot, f'{name}  {obs.iloc[-1]:.1f}%', ha='right', va='center', weight='bold',
+                fontsize=7.4, color=color)
+    ax.legend(handles=[Line2D([], [], color=INK, lw=1.4, label='Replay'),
+                       Line2D([], [], color=INK, lw=1.0, ls=(0, (3, 2)), label='Pilot bootstrap')],
+              loc='lower left', bbox_to_anchor=(.01, .0), fontsize=7.2, handlelength=1.7, handletextpad=.4, labelspacing=.3)
 
 
 def calibrated(fig):
+    """Observed clouds; aligned-cloud diagnostics are in Supplementary Table 2."""
     raw = pd.read_csv(RESULTS / 'calibrated-summary.csv', dtype={'population': str})
-    raw = raw[(raw.origin == 6) & (raw.n == 50) & raw.population.isin(IDS)]
-    raw = raw.set_index(['schedule', 'data', 'arcs', 'tolerance']).sort_index()
-    variants = [('wald', 'none', 'Wald'), ('wald', 'declared', 'Wald + tol.'),
-                ('bootstrap', 'none', 'Bootstrap'), ('bootstrap', 'declared', 'Bootstrap + tol.')]
+    raw = raw[(raw.origin == 6) & (raw.n == 50) & raw.population.isin(IDS) & (raw.data == 'observed')]
+    raw = raw.set_index(['schedule', 'arcs', 'tolerance']).sort_index()
+    rows = [('planned', 'bootstrap', 'Bootstrap arcs', TEAL), ('planned', 'wald', 'Wald arcs', TEAL),
+            ('shifted', 'bootstrap', 'Bootstrap arcs', ORANGE), ('shifted', 'wald', 'Wald arcs', ORANGE)]
+    top, height = 121, 25.5
+    ypos = [0, 1, 2.35, 3.35]
+    for y, name, c in [(.5, 'PPS\npilot', TEAL), (2.85, 'Shifted', ORANGE)]:
+        note(fig, 2, top + (y + .55) / 4.45 * height, name, c, 7.6, bold=True, linespacing=1.05)
     for j, (event, title) in enumerate([('kept_rate', 'Reference retained (%)'),
                                         ('kept_excl_both_rate', 'Joint success (%)')]):
-        ax = axes(fig, 26.5 + 39.5 * j, 114.5, 33, 28.5)
-        ax.set(xlim=(-4, 104), xticks=[0, 50, 100], ylim=(3.51, -.51), yticks=[])
-        ax.grid(axis='x')
+        ax = axes(fig, 33.5 + 38.5 * j, top, 32.5, height)
+        ax.set(xlim=(-4, 104), xticks=[0, 50, 100], ylim=(3.9, -.55), yticks=[])
         ax.spines['left'].set_visible(False)
-        for i in (1, 3):
-            ax.axhspan(i-.49, i+.49, color='#f0f5f6', lw=0, zorder=-2)
+        ax.set_title(title, fontsize=7.6, pad=3)
         if not j:
             ax.axvline(95, ls=(0, (2, 2)), color=SLATE, lw=.7)
-        ax.set_title(title, fontsize=7.6, pad=3)
-        for i, (method, tol, label) in enumerate(variants):
+        for y, (sched, arcs, label, color) in zip(ypos, rows):
             if j == 0:
-                ax.text(-.045, i, label, transform=ax.get_yaxis_transform(), va='center', ha='right',
-                        fontsize=7.25, color=INK)
-            for k, (sched, color, marker) in enumerate([('shifted', ORANGE, 's'), ('planned', TEAL, 'o')]):
-                for l, typ in enumerate(('observed', 'aligned')):
-                    g = raw.loc[(sched, typ, method, tol)]
-                    assert len(g) == 9
-                    vals = g[event].to_numpy() * 100
-                    y = i + (.43 * k + .2 * l - .315)
-                    ax.plot([min(vals), max(vals)], [y]*2, color=color, lw=.78)
-                    ax.plot(np.median(vals), y, marker, ms=3.25, color=color, mec=color, mew=.65,
-                            mfc=color if l == 0 else 'white', zorder=4)
-                    if j == 1 and k == 1 and l == 0 and tol == 'declared':
-                        ax.text(1.045, y, f'{np.median(vals):.1f}%', weight='bold', color=color, fontsize=7.3,
-                                ha='left', va='center', transform=ax.get_yaxis_transform())
-    handles = [Line2D([], [], marker=m, ls='none', ms=4, mec=c, color=c, mfc=face, label=name) for
-               m, c, face, name in [('s', ORANGE, ORANGE, 'Shifted'), ('o', TEAL, TEAL, 'PPS pilot'),
-                                     ('o', INK, INK, 'Observed'), ('o', INK, 'white', 'Aligned')]]
-    fig.legend(handles=handles, loc='center', bbox_to_anchor=(52/180, 1-151.1/H), ncol=4, fontsize=7.4,
-               handlelength=1, handletextpad=.32, columnspacing=1.22, borderaxespad=0)
+                ax.text(-.05, y, label, transform=ax.get_yaxis_transform(), va='center', ha='right', fontsize=7.3)
+            med = {}
+            for tol, dy in (('none', -.17), ('declared', .17)):
+                g = raw.loc[(sched, arcs, tol)]
+                assert len(g) == 9 and g.trials.eq(5000).all()
+                v = 100 * g[event].to_numpy()
+                med[tol] = np.median(v)
+                ax.plot([v.min(), v.max()], [y + dy] * 2, color=color, lw=.8, alpha=.55, zorder=2)
+                ax.plot(med[tol], y + dy, 'o', ms=4.6, color=color, mec=color, mew=.9,
+                        mfc=color if tol == 'declared' else 'white', zorder=4)
+            if j == 1 and sched == 'planned':
+                ax.text(1.03, y, f"{med['declared']:.1f}%", weight='bold', color=color, fontsize=7.5,
+                        ha='left', va='center', transform=ax.get_yaxis_transform())
+    fig.legend(handles=[Line2D([], [], ls='none', marker='o', ms=4.6, mec=INK, mfc='white', mew=.9, label='No allowance'),
+                        Line2D([], [], ls='none', marker='o', ms=4.6, mec=INK, mfc=INK, mew=.9, label='Pilot curvature allowance')],
+               loc='center', bbox_to_anchor=(68.5 / 180, 1 - 153.4 / H), ncol=2, fontsize=7.4,
+               handlelength=1, handletextpad=.3, columnspacing=1.6, borderaxespad=0)
 
 
 def curvature(fig):
     d = pd.read_csv(RESULTS / 'fig5f-curvature.csv', dtype={'acquisition': str})
-    ax = axes(fig, 124.5, 110, 52, 33.5)
-    for bound, c, fill in [(22.5, TEAL, MINT), (6.25, ORANGE, '#ffecdc')]:
-        ax.axhspan(-bound, bound, color=fill, lw=0)
+    ax = axes(fig, 130.5, 116.5, 46.5, 30)
+    ax.axhspan(-22.5, 22.5, color=MINT, lw=0)
+    ax.axhspan(-6.25, 6.25, color='#FBE6D9', lw=0)
+    for bound, c in [(22.5, TEAL), (6.25, ORANGE)]:
         for sign in (1, -1):
-            ax.axhline(sign*bound, ls=(0, (2.5, 1.8)), color=c, lw=.75, zorder=2)
+            ax.axhline(sign * bound, ls=(0, (2.5, 1.8)), color=c, lw=.75, zorder=2)
+    assert d.acquisition.nunique() == 9 and d.centred_residual_deg.abs().max() < 22.5
     for acq, g in d.groupby('acquisition'):
-        ax.plot(g.hours_after_window_start, g.centred_residual_deg, color=INK, alpha=.68, lw=.78)
-    ax.text(3, 18.4, 'Quarter turn   ±22.5°', ha='center', va='center', color=TEAL, fontsize=7.4, weight='bold')
-    ax.annotate('Shifted   ±6.25°', xy=(2.64, -6.25), xytext=(2.64, -17.2),
-                ha='center', va='center', color=ORANGE, fontsize=7.4, weight='bold',
-                arrowprops=dict(arrowstyle='-|>', lw=.8, color=ORANGE, mutation_scale=6))
+        ax.plot(g.hours_after_window_start, g.centred_residual_deg, color=INK, alpha=.6, lw=.8)
+    ax.text(3, 18.0, 'Quarter turn tolerates ±22.5°', ha='center', va='center', color=TEAL, fontsize=7.4, weight='bold')
+    ax.text(3, -17.6, 'Shifted tolerates ±6.25°', ha='center', va='center', color=ORANGE, fontsize=7.4, weight='bold')
     ax.set(xlim=(0, 6), ylim=(-24, 24), xticks=[0, 1.5, 3, 4.5, 6], yticks=[-20, -10, 0, 10, 20])
     ax.set_xticklabels(['0', '1.5', '3', '4.5', '6'])
+    ax.set_yticklabels(['−20', '−10', '0', '10', '20'])
     ax.set_xlabel('Hours after window start')
     ax.set_ylabel('Axis residual (°)')
 
 
 def main():
     fig = canvas(H)
-    panel(fig, 1.5, 3.7, 'a', 'Untreated RPE1 cells sampled once per track')
-    note(fig, 113, 3.7, 'Agreement across 78 comparisons', INK, 8.6, bold=True)
-    replay_example(fig)
+    panel(fig, 1.5, 3.7, 'a', 'A quarter turn moves competing rates off the measured FUCCI axis')
+    snapshots(fig)
+    key(fig)
     protocol_check(fig)
-    panel(fig, 1.5, 54.5, 'b', 'Moving the middle collection in nine RPE1 acquisitions')
+    panel(fig, 1.5, 60.6, 'b', 'Joint success in nine RPE1 acquisitions')
     visits(fig)
-    panel(fig, 118, 54.5, 'c', 'Variation in release time')
+    panel(fig, 118.5, 60.6, 'c', 'Variation in release time')
     jitter(fig)
-    panel(fig, 1.5, 105, 'd', 'Pilot tolerance and interval calibration')
+    panel(fig, 1.5, 112, 'd', 'Curvature allowance and calibration')
     calibrated(fig)
-    panel(fig, 111.5, 105, 'e', 'Curvature of the FUCCI axis')
+    panel(fig, 118.5, 112, 'e', 'Curvature of the FUCCI axis')
     curvature(fig)
     save(fig, 5)
 

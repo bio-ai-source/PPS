@@ -9,6 +9,13 @@ import matplotlib.pyplot as plt
 ROOT = Path(__file__).resolve().parents[1]
 INK, TEAL, BLUE, ORANGE = '#142F41', '#00796F', '#3565A2', '#C65B2B'
 GOLD, PURPLE, SLATE, GRID, MINT = '#D5982F', '#805797', '#617584', '#DBE4E8', '#E4F3EF'
+# FUCCI state from normalized Geminin: G1 (red) to S-G2-M (green), centred on the
+# operational G1-exit threshold of 0.30 (Supplementary Note 2).
+FUCCI = mpl.colors.LinearSegmentedColormap.from_list('fucci', ['#C8433A', '#E9B44C', '#2E9E6B', '#1E7F55'])
+
+def fucci(geminin):
+    x = np.clip(np.asarray(geminin, float), 0, .9)
+    return FUCCI(np.interp(x, [0, .3, .9], [0, 1/3, 1]))
 
 def canvas(height_mm):
     mpl.rcParams.update({

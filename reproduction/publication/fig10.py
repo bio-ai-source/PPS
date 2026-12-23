@@ -6,7 +6,7 @@ transform against the archived centroids and the displayed expression table.
 import json
 
 from matplotlib.colors import LinearSegmentedColormap
-from matplotlib.patches import Rectangle
+from matplotlib.patches import Circle, Wedge
 from matplotlib.lines import Line2D
 from style import *
 
@@ -16,7 +16,7 @@ STUDIES = ['GSE288579', 'GSE292219']
 SENTINELS = ('Dbp', 'Per2', 'Arntl')
 CMAP = LinearSegmentedColormap.from_list('expression', [BLUE, '#f9faf9', ORANGE], 257)
 RANGE = 3
-H = 162
+H = 179
 W = 86
 START = [1.5, 92.5]
 
@@ -105,9 +105,7 @@ def loop(fig,x,idx,dat):
     a.set_yticks([[0,2,4],[-.5,0,.5]][idx])
     a.tick_params(labelsize=7.1,length=1.9)
     a.set_xlabel('Clock axis 1',fontsize=7.3,labelpad=1.6)
-    a.axhline(0,color=GRID,lw=.5,zorder=0)
-    a.axvline(0,color=GRID,lw=.5,zorder=0)
-    a.fill(*xy.T,color=MINT,ec=TEAL,lw=1.13,zorder=1)
+    a.fill(*xy.T,color=MINT,ec=TEAL,lw=1.13,joinstyle='round',zorder=1)
     for i in (0,3):
         p,q = xy[i],xy[(i+1)%6]
         a.annotate('',xy=.36*p+.64*q,xytext=.51*p+.49*q,
@@ -144,55 +142,65 @@ def loop(fig,x,idx,dat):
     t(fig,x+46,65,'Maximum for each bold gene',7.1,SLATE)
 
 
+def dial(a,cx,cy,counts,times,success,col):
+    """24-h clock with harvests on the rim and success as the inner gauge."""
+    R,G=8.7,6.1
+    a.add_patch(Circle((cx,cy),R,fc='none',ec='#B9C9D0',lw=.9,zorder=1))
+    a.add_patch(Wedge((cx,cy),G,0,360,width=1.15,fc='#E6ECEF',lw=0,zorder=1))
+    if success:
+        a.add_patch(Wedge((cx,cy),G,-90,-90+360*success,width=1.15,fc=col,lw=0,zorder=2))
+    label=f'{success*100:.2f}'.rstrip('0').rstrip('.')+'%'
+    a.text(cx,cy,label,ha='center',va='center',fontsize=7.4 if len(label)<6 else 7.1,color=col,weight='bold',zorder=5)
+    for hr in times:
+        ang=2*np.pi*hr/24
+        px,py=cx+R*np.sin(ang),cy-R*np.cos(ang)
+        if hr in counts:
+            # Area is proportional to the allocated count.
+            size=1.5*np.sqrt(counts[hr]/100)
+            a.add_patch(Circle((px,py),size,fc=col,ec='white',lw=.6,zorder=4))
+            out=R+size+1.75
+            tx,ty=cx+out*np.sin(ang),cy-out*np.cos(ang)
+            if np.cos(ang)<-.8:  # beside the lowest dots, clear of the counts below
+                tx,ty=px+np.sign(np.sin(ang))*(size+2),py+.5
+            a.text(tx,ty,str(hr),ha='center',va='center',fontsize=7.1,color=col,zorder=5)
+        else:
+            a.add_patch(Circle((px,py),.55,fc='white',ec='#9FB3BC',lw=.7,zorder=3))
+
+
 def plan(fig,x,idx,dat,d):
-    a=axes(fig,x,76,W,37.8)
-    a.set(xlim=(0,W),ylim=(37.8,0));a.set_axis_off()
+    a=axes(fig,x,75.5,W,62)
+    a.set(xlim=(0,W),ylim=(62,0));a.set_aspect('equal');a.set_axis_off()
     def put(x,y,s,size=7.35,c=INK,ha='center',w='normal',**kw):
         a.text(x,y,s,fontsize=size,color=c,ha=ha,va='center',weight=w,**kw)
     title='300 nuclei' if idx==0 else '300 cells'
     panel(fig,x,71.8,'cd'[idx],'Three harvests, '+title)
     t(fig,x+W,71.8,'24 h vs constant and 12 h',7.5,SLATE,'right')
-    put(0,1.55,'Origin',7.2,SLATE,'left','bold')
-    put(12.4,1.55,'Plan',7.2,SLATE,'left','bold')
-    put(29,1.55,'ZT',7.2,SLATE,'left','bold')
-    xx = np.arange(6)*5.15+35
-    for xm,hr in zip(xx,dat.zt):
-        put(xm,1.55,str(hr),7.25,INK)
-    put(68.6,1.55,'Success',7.2,SLATE,w='bold')
-    put(80.8,1.55,'8-h mean',7.2,SLATE,w='bold')
-    a.plot([0,W],[3.85,3.85],c=GRID,lw=.65)
+    centres=[23.5,49,73.2]
     for i,mode in enumerate(['Frozen origin','Profiled origin, Wald']):
         z=d[d.analysis==mode].set_index('rule')
         assert z.replays.eq(2000).all()
         grids=z.loc[['Eight-hour early','Eight-hour late']]
         assert z.loc['Best regular'].zt in grids.zt.to_list()
         assert z.loc['Best regular'].joint_distant==grids.set_index('zt').loc[z.loc['Best regular'].zt].joint_distant
-        y0=6.8+i*16.3
-        put(0,y0,['Frozen','Profiled'][i],7.45,INK,'left','bold')
+        cy=16.8+i*29.6
+        put(0,cy-1.6,['Frozen','Profiled'][i],7.5,INK,'left','bold')
+        put(0,cy+1.7,'origin',7.5,INK,'left','bold')
         for j,rule in enumerate(['Forecast','Eight-hour early','Eight-hour late']):
-            y=y0+j*5.1
             row=z.loc[rule]
             best=j and row.zt==z.loc['Best regular'].zt
-            col=TEAL if not j else INK
-            if not j:
-                a.add_patch(Rectangle((11.8,y-2.25),62.5,4.5,lw=0,color=MINT))
-            put(12.4,y,['PPS forecast','8-h grid 1','8-h grid 2'][j]+('*' if best else ''),7.2,col,
-                'left','bold' if not j else 'normal')
+            col=TEAL if not j else SLATE
             counts=dict(zip(map(int,row.zt.split()),map(int,row.cell_counts.split())))
             assert sum(counts.values())==300
-            for pos,hr in zip(xx,dat.zt):
-                if hr in counts:
-                    put(pos,y,str(counts[hr]),7.2,col,w='bold' if not j else 'normal')
-                else:
-                    a.scatter(pos,y+0.15,s=3.6,c='#b2c6cc',lw=0)
-            put(73.5,y,f'{row.joint_distant*100:.2f}'.rstrip('0').rstrip('.')+'%',7.35,col,
-                'right','bold' if not j else 'normal')
+            if not i:
+                put(centres[j],1.6,['PPS forecast','8-h grid 1','8-h grid 2'][j],7.5,col,w='bold' if not j else 'normal')
+            dial(a,centres[j],cy,counts,list(map(int,dat.zt)),row.joint_distant,col)
+            note=' / '.join(str(counts[h]) for h in sorted(counts)) if len(set(counts.values()))>1 else '100 each'
+            put(centres[j],cy+14.3,note+(' *' if best else ''),7.1,col)
         avg=z.loc['Fixed eight-hour average'].joint_distant
         np.testing.assert_allclose(avg,z.loc[['Eight-hour early','Eight-hour late']].joint_distant.mean())
-        a.plot([74.1,74.8,74.8,74.1],[y0+4.4,y0+4.4,y0+10.9,y0+10.9],lw=.65,color=SLATE)
-        put(81,y0+7.65,f'{avg*100:g}%',7.3,SLATE)
-        if not i:a.plot([0,W],[20.04,20.04],lw=.55,color=GRID)
-    t(fig,x,115.6,'Entries give counts per ZT.  * Grid selected by the source forecast.',7.2,SLATE)
+        mid=(centres[1]+centres[2])/2
+        put(mid,cy+11.4,'mean',7,SLATE)
+        put(mid,cy+14.3,f'{avg*100:g}%',7.1,SLATE)
 
 
 def prediction(fig,x,idx,d):
@@ -205,13 +213,14 @@ def prediction(fig,x,idx,d):
     successes=(ratio<1).all(axis=1)
     np.testing.assert_array_equal(successes,p.better_than_both)
     assert p.draws.eq(2000).all()
-    panel(fig,x,122.4,'ef'[idx],f'24-h model has lowest error at {successes.sum()} of 6 harvests')
-    a=axes(fig,x+10,132.6,75,22.0)
-    a.set(xlim=(-.52,5.52),ylim=(0,2))
+    assert successes.sum()==[6,5][idx]
+    panel(fig,x,142.2,'ef'[idx],'Predicting harvests withheld from '+['nuclei','whole cells'][idx])
+    a=axes(fig,x+10,152.3,75,20.0)
+    a.set(xlim=(-.52,5.52),ylim=(-.08,2))
     a.set_xticks(range(6),labels=[f'ZT{h}' for h in p.withheld_zt])
     a.set_yticks([0,.5,1,1.5,2],labels=['0','0.5','1','1.5','2'])
     a.set_ylabel('MSE ratio (24 h / rival)',fontsize=7.4,labelpad=1)
-    a.axhspan(0,1,color=MINT,zorder=0)
+    a.axhspan(-.08,1,color=MINT,lw=0,zorder=0)
     a.axhline(1,c=SLATE,lw=.7,ls=(0,(3,2)))
     for i,(u,v) in enumerate(ratio):
         a.plot([i-.09,i+.09],[u,v],color='#9CB6C1',lw=1.05,zorder=2)
@@ -243,7 +252,7 @@ def main():
             return df[(df.study==study)&(df.population=='Hepatocyte-enriched')&(df.budget==300)]
         plan(fig,xx,j,d,keep(table))
         prediction(fig,xx,j,keep(predictions))
-        for y in [68.4,118.9]:
+        for y in [68.4,138.4]:
             line(fig,xx,y,xx+W,y)
     save(fig,10)
 

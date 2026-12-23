@@ -1,17 +1,20 @@
 """Figure 4. Compare timed and allocated designs in confirmatory Gaussian runs.
 
 Run python fig04.py OUTPUT_DIRECTORY. Data are read from the original
-confirmatory CSVs. The allocation and timing strips use the design table, and
-the outcome grids show the individual paired comparisons behind each count.
+confirmatory CSVs. Panels a and b share rows, so each schedule lines up with
+its errors and its paired comparisons. Panel c shows every simulated trial at
+50 cells per visit (data/Figure-04c-trials.csv.gz).
 """
 from style import *
 from ast import literal_eval
+from matplotlib.lines import Line2D
 from matplotlib.patches import Rectangle
-from matplotlib.colors import LinearSegmentedColormap
 
+H=183
 DATA=ROOT/"design-benchmark"/"results"
 DAMPING=(.35,.9,1.6)
 BUDGET=(400,1600,6400)  # nominal cells per visit; total is 4 times this
+ALLOC="PPS-risk (LE) + allocation"
 RULES=[
     ("Equal spacing","Equal visits"),
     ("Window, reflected","Classical mirror"),
@@ -19,7 +22,7 @@ RULES=[
     ("Geometric","Saunders geometric"),
     ("PowerCHORD","PowerCHORD"),
     ("Robust PPS-risk","Robust PPS-risk (MSE, ZZ)"),
-    ("PPS-risk + allocation","PPS-risk (LE) + allocation"),
+    ("PPS-risk + allocation",ALLOC),
 ]
 RPE=[
     ("Equal","Equal visits",SLATE,"s",(0,(3,1.7))),
@@ -27,191 +30,212 @@ RPE=[
     ("Geometric","Saunders geometric",BLUE,"^",(0,(5,1.6,1,1.6))),
     ("PPS-risk","PPS-risk (LE)",TEAL,"o","-"),
 ]
-HEAT=LinearSegmentedColormap.from_list("relative",["#F4F7F8","#F7EBDD","#F4C69D","#D78258","#96482C"])
-WIN,TIE,LOSS=TEAL,"#CCD9E0",ORANGE
+GREY=["#C3CFD6","#8799A4","#3F5561"]   # decay rate, light to dark
+GREEN=["#8CCBC2","#36A093","#00574F"]
+# One event in 5,000 trials is 0.02%. This monotone scale includes zero.
+COUNT=(lambda y: np.log10(1+np.clip(y,-.01999,None)/.02), lambda z: .02*(10**z-1))
+SIGNED=(lambda y: np.sign(y)*np.log10(1+np.abs(y)/.02), lambda z: np.sign(z)*.02*(10**np.abs(z)-1))
+
+
+def label(fig,x,y,s,c=INK,sz=7.5,b=False,ha="left",**kw):
+    return fig.text(x/180,1-y/H,s,color=c,fontsize=sz,weight="bold" if b else "normal",ha=ha,va="center",**kw)
 
 
 def draw_top(fig):
     panel(fig,2,3.5,"a","Four visits with 6,400 cells")
-    panel(fig,124,3.5,"b","Paired comparisons")
-    ax=axes(fig,0,0,180,90)
-    ax.set(xlim=(0,180),ylim=(90,0))
-    ax.set_axis_off()
-
-    def text(x,y,s,c=INK,sz=7.5,b=False,ha="center"):
-        return ax.text(x,y,s,color=c,fontsize=sz,weight="bold" if b else "normal",
-                       ha=ha,va="center",linespacing=1.05)
-
-    def block(x,y,w,h,c):
-        ax.add_patch(Rectangle((x-w/2,y-h/2),w,h,color=c,lw=0))
-
-    def line(x0,x1,y,c=GRID,lw=.55):
-        ax.plot([x0,x1],[y,y],color=c,lw=lw)
-
-    # The same row labels serve the 6,400-cell comparison and paired grids.
-    text(2,12.5,"Sampling rule",b=True,ha="left")
-    for x in [60,91.5]:
-        text(x,14.9,"λ",c=SLATE,b=True)
-    text(44.8,10.4,"Visit time",b=True)
-    for x,s in zip([33.3,44.8,56.3],["0","0.5","1"]):
-        text(x,14.9,s,SLATE)
-    xcols=np.array([66,75.9,85.8,97.3,107.2,117.1])
-    for x,title in zip([xcols[1],xcols[4]],["Large errors (%)","Mean squared error"]):
-        text(x,10.4,title,b=True)
-    for x,d in zip(xcols,DAMPING*2):
-        text(x,14.9,f"{d:.2f}",SLATE)
-    text(151.3,10.4,"PPS-risk + allocation",TEAL,7.5,True)
-    text(151.3,14.9,"Large errors (vs. baseline)",SLATE,7.1)
-
+    panel(fig,123,3.5,"b","Paired comparisons")
+    row,y0=7.5,18.6
+    n=len(RULES)
+    fig.add_artist(Rectangle((1/180,1-(y0+7*row)/H),120.5/180,2*row/H,fc=MINT,ec="none",zorder=-3,transform=fig.transFigure))
+    label(fig,2,15.2,"Sampling rule",SLATE)
+    label(fig,49.5,10.3,"Visit time",b=True,ha="center")
+    for x,s in zip([38,49.5,61],["0","0.5","1"]):
+        label(fig,x,15.2,s,SLATE,7.2,ha="center")
+    label(fig,80,10.3,"Large errors (%)",b=True,ha="center")
+    label(fig,108.5,10.3,"Mean squared error",b=True,ha="center")
+    fig.legend(handles=[Line2D([],[],ls="none",marker="o",ms=4.4,color=c,label=f"{d:.2f}") for c,d in zip(GREY,DAMPING)],
+               ncol=3,loc="center",bbox_to_anchor=(97/180,1-15.2/H),fontsize=7.2,handletextpad=.1,columnspacing=.9,borderaxespad=0)
+    label(fig,80.6,15.2,"λ",SLATE,7.6,True,ha="right")
+    glyph=axes(fig,36.5,y0,26,n*row)
+    glyph.set(xlim=(-1.5/23,1+1.5/23),ylim=(n-.5,-.5))
+    glyph.set_axis_off()
+    le=axes(fig,67,y0,26,n*row)
+    ms=axes(fig,97,y0,23,n*row)
+    le.set_xscale("function",functions=COUNT)
+    le.set(xlim=(-.006,60))
+    le.set_xticks([0,.1,1,10],["0","0.1","1","10"])
+    ms.set(xscale="log",xlim=(.013,40))
+    ms.set_xticks([.1,1,10],["0.1","1","10"])
+    for ax in le,ms:
+        ax.set(ylim=(n-.5,-.5),yticks=[])
+        ax.patch.set_alpha(0)
+        ax.spines["left"].set_visible(False)
+        ax.minorticks_off()
+        ax.tick_params(axis="x",labelsize=7.2)
     perf=pd.read_csv(DATA/"confirm-performance.csv").query("cells_per_visit == 1600")
-    mat=[]
-    ys=22.5+8.7*np.arange(len(RULES))
-    for i,((label,rule),y) in enumerate(zip(RULES,ys)):
+    table=[]
+    for i,(name,rule) in enumerate(RULES):
         ss=perf[perf.rule==rule].sort_values("damping")
         assert np.allclose(ss.damping,DAMPING) and np.all(ss.trials==5000)
         assert ss.schedule.nunique()==ss.counts.nunique()==1
-        ticks=[0,*literal_eval(ss.schedule.iloc[0]),24]
+        ticks=np.array([0,*literal_eval(ss.schedule.iloc[0]),24])/24
         counts=np.array(literal_eval(ss.counts.iloc[0]))
         assert counts.sum()==6400
-        mat.append(np.r_[100*ss.large_error_rate.to_numpy(),ss.mse.to_numpy()])
-        if i==5:
-            block(30.5,y+4.35,58,17.15,MINT)
-        text(2,y,label,TEAL if i>=5 else INK,7.6,i>=5,"left")
-        line(33.3,56.3,y,"#AABDC5",1.1)
-        # Scatter diameter in points is proportional to sqrt(cell count).
-        ax.scatter(33.3+23*np.array(ticks)/24,np.repeat(y,4),s=counts*(5.8**2/1600),
-                   marker="o",fc=TEAL if i>=5 else SLATE,ec="none",zorder=4)
-        if i<4:
-            line(2,59.2,y+4.35)
-            line(124.9,177.8,y+4.35)
-    mat=np.array(mat)
-    baseline=mat.min(axis=0)
-    offset=np.r_[np.repeat(.05,3),np.zeros(3)]
-    shade=np.clip(np.log10((mat+offset)/(baseline+offset))/2,0,1)
-    for i,y in enumerate(ys):
-        for j,x in enumerate(xcols):
-            top=mat[i,j]==baseline[j]
-            u=mat[i,j]
-            if j<3:
-                label=f"{u:.2f}" if u<10 else f"{u:.1f}"
-            else:
-                label=f"{u:.3f}" if u<1 else (f"{u:.2f}" if u<10 else f"{u:.1f}")
-            block(x,y,9.52,8.28,MINT if top else HEAT(shade[i,j]))
-            text(x,y,label,TEAL if top else ("white" if shade[i,j]>.78 else INK),7.6,top)
-    line(2,59.2,18)
-    line(124.9,177.8,18)
-    text(2,82.5,"Dot area shows cells per visit",ha="left",c=SLATE)
-    text(2,87,"Allocation",ha="left",b=True,c=TEAL)
-    text(18.5,87,"  /  ".join(f"{n:,}" for n in counts),ha="left",c=INK)
-    block(63.3,82.5,4.3,3.2,MINT)
-    text(66.9,82.5,"Column minimum",ha="left",c=TEAL,b=True)
-    text(61.4,87,"Ratio to minimum",ha="left",c=SLATE)
-    xx=np.linspace(90.2,111.2,111)
-    for j,x in enumerate(xx):
-        block(x,87,.26,2.6,HEAT(j/(len(xx)-1)))
-    text(89.0,87,"1×",ha="right",c=SLATE)
-    text(112.5,87,"≥100×",ha="left",c=SLATE)
+        pps=i>=5
+        label(fig,2,y0+(i+.5)*row,name,TEAL if pps else INK,7.6,pps)
+        glyph.plot([0,1],[i,i],color="#AABDC5",lw=1.1,zorder=1)
+        glyph.scatter(ticks,np.repeat(i,4),s=counts*(5.8**2/1600),color=TEAL if pps else SLATE,lw=0,zorder=3,clip_on=False)
+        shades=GREEN if pps else GREY
+        table.append(np.r_[100*ss.large_error_rate,ss.mse])
+        for ax,value in [(le,100*ss.large_error_rate.to_numpy()),(ms,ss.mse.to_numpy())]:
+            ax.plot([value.min(),value.max()],[i,i],color=shades[0],lw=2.4,solid_capstyle="round",zorder=2,clip_on=False)
+            # Symbols closer than one diameter separate vertically by decay rate.
+            place=ax.transData.transform(np.c_[value,np.zeros(3)])[:,0]/fig.dpi*25.4
+            for j in range(3):
+                near=np.flatnonzero(np.abs(place-place[j])<1.5)
+                ax.plot(value[j],i+.24*(near.tolist().index(j)-(len(near)-1)/2),
+                        "o",ms=5,color=shades[j],mec="white",mew=.5,zorder=4,clip_on=False)
+    table=np.array(table)
+    # Lowest large-error rate at the working and fastest decay; lowest MSE likewise.
+    assert (table[:,[1,2,4,5]].argmin(axis=0)==6).all()
+    allocated=perf[(perf.rule==ALLOC)].iloc[0]
+    counts=literal_eval(allocated.counts)
+    label(fig,2,y0+n*row+4.6,"Dot area, cells per visit",SLATE,7.2)
+    label(fig,2,y0+n*row+8.8," / ".join(f"{c:,}" for c in counts),TEAL,7.4,True)
 
-    # Each 3 x 3 grid corresponds to one comparator, with damping increasing
-    # downwards and total cell budget increasing from left to right.
-    comp=pd.read_csv(DATA/"confirm-paired-contrasts.csv")
-    cx,diff,se=140.5,"large_error_difference","large_error_mcse"
-    pps=RULES[6][1]
-    tot=np.zeros(3,int)
-    for (_,base),y in zip(RULES[:5],ys):
-        sub=comp[(comp.pps_rule==pps)&(comp.baseline==base)]
-        assert len(sub)==9
-        outcomes=np.zeros(3,int)
+    pair=pd.read_csv(DATA/"confirm-paired-contrasts.csv")
+    pair=pair[pair.pps_rule==ALLOC]
+    ax=axes(fig,142,y0,24,5*row)
+    ax.patch.set_alpha(0)
+    ax.set_xscale("function",functions=SIGNED)
+    ax.set(xlim=(-60,.09),ylim=(4.5,-.5),yticks=[])
+    ax.set_xticks([-10,-1,-.1,0],["−10","−1","−0.1","0"])
+    ax.minorticks_off()
+    ax.spines["left"].set_visible(False)
+    ax.tick_params(axis="x",labelsize=7.2)
+    ax.axvline(0,color=INK,lw=.9,zorder=1)
+    ax.set_xlabel("Change in large errors\n(percentage points)")
+    total=np.zeros(3,int)
+    for i,(name,rule) in enumerate(RULES[:5]):
+        ss=pair[pair.baseline==rule]
+        assert len(ss)==9
+        wins=ties=losses=0
         for j,d in enumerate(DAMPING):
-            for q,n in enumerate(BUDGET):
-                r=sub[(sub.cells_per_visit==n)&np.isclose(sub.damping,d)].iloc[0]
-                state=0 if r[diff]+1.96*r[se]<0 else 2 if r[diff]-1.96*r[se]>0 else 1
-                outcomes[state]+=1
-                block(cx+(q-1)*2.55,y+(j-1)*2.55,2.22,2.22,(WIN,TIE,LOSS)[state])
-        tot+=outcomes
-        text(cx+16.5,y," / ".join(map(str,outcomes)),INK,7.8)
-    assert tot.sum()==45 and tot[2]==0
-    text(151.3,68,"31 wins  ·  14 ties  ·  0 losses",TEAL,8.2,True)
-    line(124.9,177.8,61.7)
-    text(151.3,73,"All 45 paired comparisons",c=SLATE)
-    for x,s,c in [(129,"Win",WIN),(145,"Tie",TIE),(160,"Loss",LOSS)]:
-        block(x,78.5,2.6,2.6,c)
-        text(x+2.7,78.5,s,ha="left")
-    text(151.3,84.9,"λ increases ↓      Cell budget increases →",sz=7.35,c=SLATE)
+            for k,b in enumerate(BUDGET):
+                r=ss[np.isclose(ss.damping,d)&(ss.cells_per_visit==b)].iloc[0]
+                v,half=100*r.large_error_difference,196*r.large_error_mcse
+                y=i+(j-1)*.255+(k-1)*.075
+                win=v+half<0
+                wins+=win; losses+=v-half>0; ties+=(v-half<=0<=v+half)
+                ax.plot([v-half,min(v+half,.08)],[y,y],color=GREEN[j],lw=.7,zorder=2)
+                ax.plot(v,y,"o",ms=[2.7,3.7,4.7][k],mfc=GREEN[j] if win else "white",mec="white" if win else GREEN[j],
+                        mew=.4 if win else .8,zorder=4,clip_on=False)
+        total+=[wins,ties,losses]
+        short={"Equal spacing":"Equal","Window, reflected":"Reflected","Window, short gap first":"Short gap",
+               "Geometric":"Geometric","PowerCHORD":"PowerCHORD"}[name]
+        label(fig,140.2,y0+(i+.5)*row,short,INK,7.4,ha="right")
+        label(fig,173.2,y0+(i+.5)*row,f"{wins} / {ties} / {losses}",INK,7.4,ha="center")
+        if i%2:
+            fig.add_artist(Rectangle((123/180,1-(y0+(i+1)*row)/H),56/180,row/H,fc="#F3F6F8",ec="none",zorder=-3,transform=fig.transFigure))
+    assert list(total)==[31,14,0]
+    label(fig,154,10.3,"31 wins, 14 ties, 0 losses",TEAL,7.6,True,ha="center")
+    label(fig,173.2,15.2,"W / T / L",SLATE,7.2,ha="center")
+    fig.legend(handles=[Line2D([],[],ls="none",marker="o",ms=m,mfc=SLATE,mec="none",label=f"{4*b:,}") for m,b in zip([2.7,3.7,4.7],BUDGET)],
+               ncol=3,loc="center right",bbox_to_anchor=(167.2/180,1-15.2/H),fontsize=7.2,handletextpad=.05,columnspacing=.7,
+               borderaxespad=0,borderpad=0)
+    fig.legend(handles=[Line2D([],[],ls="none",marker="o",ms=4.2,mfc=GREEN[1],mec="none",label="Win"),
+                        Line2D([],[],ls="none",marker="o",ms=4.2,mfc="white",mec=GREEN[1],mew=.8,label="Tie")],
+               ncol=2,loc="center",bbox_to_anchor=(154/180,1-(y0+5*row+13.6)/H),fontsize=7.2,handletextpad=.1,columnspacing=1,borderaxespad=0,borderpad=0)
+
+
+def draw_trials(fig):
+    panel(fig,2,85.5,"c","Estimated versus true rate at 50 cells per visit, with large-error frequency")
+    trials=pd.read_csv(Path(__file__).parent/"data"/"Figure-04c-trials.csv.gz")
+    perf=pd.read_csv(DATA/"confirm-config-b-performance.csv").query("cells_per_visit == 50").set_index("rule")
+    assert len(trials)==5000
+    side=30
+    for i,(name,rule,color,marker,_) in enumerate(RPE):
+        x=15+i*42.4
+        middle=int(perf.loc[rule].middle_frame*5)
+        hr,minute=divmod(middle,60)
+        when=f"{hr} h" if minute==0 else (f"{hr} h {minute} min" if hr else f"{minute} min")
+        label(fig,x,92.2,name,color,7.8,True)
+        label(fig,x+side,92.2,when,color,7.4,ha="right")
+        line=axes(fig,x,94.4,side,3.4)
+        line.set(xlim=(-.15,6.15),ylim=(-1,1))
+        line.set_axis_off()
+        line.plot([0,6],[0,0],color="#AABDC5",lw=1.1)
+        line.plot([0,middle/60,6],[0]*3,ls="none",marker=marker,ms=5.2,color=color,mec="white",mew=.4,clip_on=False)
+        ax=axes(fig,x,99,side,side)
+        ax.set_aspect("equal")
+        ax.fill_between([-90,90],[-120,60],[-60,120],color=MINT,lw=0,zorder=0)
+        error=np.abs(trials[name]-trials.truth_deg_h)>=30
+        rate=100*error.mean()
+        assert np.isclose(rate/100,perf.loc[rule].large_error_rate)
+        ax.scatter(trials.truth_deg_h[~error],trials[name][~error],s=1.5,color=TEAL,lw=0,rasterized=True,zorder=3)
+        ax.scatter(trials.truth_deg_h[error],trials[name][error],s=1.5 if i==0 else 3.2,color=ORANGE,lw=0,rasterized=True,zorder=4)
+        ax.set(xlim=(-90,90),ylim=(-90,90),xlabel="True rate (°/h)")
+        ax.set_xticks([-90,-30,30,90],["−90","−30","30","90"])
+        ax.set_yticks([-90,-30,30,90],["−90","−30","30","90"])
+        if i==0:
+            ax.set_ylabel("Estimated rate (°/h)",labelpad=1)
+        else:
+            ax.set_yticklabels([])
+        text=f"{rate:.1f}%" if rate>10 else (f"{rate:.2f}%" if rate else "0%")
+        label(fig,x+side+1.6,96.1,text,ORANGE if rate else TEAL,7.8,True)
 
 
 def draw_lower(fig):
-    panel(fig,2,95,"c","RPE1-calibrated timing")
-    panel(fig,61.5,95,"d","Large errors")
-    panel(fig,121.5,95,"e","Mean squared error")
-    c=axes(fig,18.2,102,39,36)
-    d=axes(fig,75.8,102,40,36)
-    e=axes(fig,135.7,102,41,36)
+    panel(fig,2,143.5,"d","Large errors by cell count")
+    panel(fig,92,143.5,"e","Mean squared error by cell count")
+
+
+def draw_budget(fig,y):
+    d=axes(fig,15,y,47,26)
+    e=axes(fig,106,y,46,26)
     perf=pd.read_csv(DATA/"confirm-config-b-performance.csv")
-    c.set(xlim=(-.2,6.2),ylim=(-.47,3.6),yticks=[],xticks=np.arange(7),xlabel="Time from window start (h)")
-    c.spines["left"].set_visible(False)
-    c.axvspan(0,1,color=MINT,lw=0,zorder=0)
-    c.axvline(1,lw=.65,color=TEAL,ls=(0,(2,2)),zorder=0)
-    c.text(.5,3.82,"First gap <1 h",color=TEAL,fontsize=7.25,ha="center",va="center")
-    # One event in 5,000 trials is 0.02%. This monotone scale explicitly
-    # includes zero while keeping the small event fractions distinguishable.
-    d.set_yscale("function",functions=(lambda y: np.log10(1+np.clip(y,-.01999,None)/.02),
-                                      lambda z: .02*(10**z-1)))
+    d.set_yscale("function",functions=COUNT)
     d.set_yticks([0,.1,1,10,100],["0","0.1","1","10","100"])
     d.set(ylim=(-.008,125),ylabel="Errors ≥ 30°/h (%)")
     e.set(yscale="log",ylim=(.075,2e4),ylabel="MSE ((°/h)²)")
-    e.set_yticks([.1,1,10,100,1000,10000],["0.1","1","10","10²","10³","10⁴"])
+    e.set_yticks([.1,10,1000],["0.1","10","10³"])
     for ax in d,e:
         ax.set_xscale("log",base=2)
         ax.set(xlim=(21.5,116),xlabel="Cells per visit")
         ax.set_xticks([25,50,100],["25","50","100"])
         ax.minorticks_off()
-        ax.grid(axis="y",color=GRID,lw=.5)
-    for i,(label,rule,color,marker,style) in enumerate(RPE):
+    ends_d={0:67,1:.44,2:.055,3:0}
+    ends_e={0:6000,1:28,2:1.9,3:.38}
+    for i,(name,rule,color,marker,style) in enumerate(RPE):
         ss=perf[perf.rule==rule].sort_values("cells_per_visit")
         assert np.all(ss.trials==5000) and ss.middle_frame.nunique()==1
-        middle=ss.middle_frame.iloc[0]*5
-        hr,minute=divmod(int(middle),60)
-        time_label=f"{hr} h" if minute==0 else (f"{hr} h {minute} min" if hr else f"{minute} min")
-        y=3-i
         weight="bold" if i==3 else "normal"
-        c.text(-.36,y,label,ha="right",va="center",weight=weight,color=color,fontsize=7.6)
-        c.plot([0,6],[y,y],lw=1.05,color=GRID,zorder=1)
-        c.plot([0,middle/60,6],[y]*3,ls="none",ms=5.6,marker=marker,color=color,
-               mec="white",mew=.42,zorder=3)
-        c.annotate(time_label,(middle/60,y),xytext=(5.6,0),textcoords="offset points",ha="left",
-                   va="center",color=INK,weight=weight,fontsize=7.3,bbox=dict(fc="white",lw=0,pad=.4))
-        for ax in d,e:
+        for ax,ends in [(d,ends_d),(e,ends_e)]:
             # Symmetric display offsets in log cell count separate coincident
             # symbols at 100 cells. Numerical inputs are unchanged.
             x=ss.cells_per_visit.to_numpy()*2**([0.,0.,-.055,.055][i])
-            if ax==d:
-                val=100*ss.large_error_rate.to_numpy()
-                low=100*ss.wilson_low.to_numpy()
-                high=100*ss.wilson_high.to_numpy()
+            if ax is d:
+                val,low,high=(100*ss[c].to_numpy() for c in ("large_error_rate","wilson_low","wilson_high"))
             else:
                 val=ss.mse_deg2_h2.to_numpy()
-                low=val-1.96*ss.mse_mcse.to_numpy()
-                high=val+1.96*ss.mse_mcse.to_numpy()
+                half=1.96*ss.mse_mcse.to_numpy()
+                low,high=val-half,val+half
             ax.errorbar(x,val,yerr=np.maximum(0,np.vstack((val-low,high-val))),color=color,
-                        ls=style,lw=1.48 if i==3 else 1.18,marker=marker,ms=5.1,
-                        capsize=2.3,capthick=.78,elinewidth=.8,mew=.5,mec="white",zorder=3+i)
-        middle_row=ss[ss.cells_per_visit==50].iloc[0]
-        value=100*middle_row.large_error_rate
-        label=f"{value:.2f}%" if value>0 else "0%"
-        d.annotate(label,(50,value),xytext=[(0,-8),(4,6),(8,6),(8,4)][i],
-                   ha=["center","left","left","left"][i],va="center",textcoords="offset points",
-                   color=color,fontsize=7.2,weight=weight)
+                        ls=style,lw=1.6 if i==3 else 1.18,marker=marker,ms=4.8,
+                        capsize=2.1,capthick=.78,elinewidth=.8,mew=.5,mec="white",zorder=3+i)
+            ax.text(121,ends[i],name,color=color,fontsize=7.4,weight=weight,ha="left",va="center")
     floor=pd.read_csv(DATA/"config-b-lower-bound-floor.csv")
     e.fill_between(floor.cells_per_visit,.075,floor.floor_mse_deg2_h2,color=MINT,lw=0,zorder=1)
     e.plot(floor.cells_per_visit,floor.floor_mse_deg2_h2,color=SLATE,lw=.85,ls=(0,(2,1.5)),zorder=2)
-    e.text(47,.156,"Ziv–Zakai floor",ha="center",va="center",fontsize=7,color=INK)
+    e.text(25.6,.21,"Ziv–Zakai floor",ha="left",va="center",fontsize=7,color=INK)
 
 
 def main():
-    fig=canvas(150)
+    fig=canvas(H)
     draw_top(fig)
+    draw_trials(fig)
     draw_lower(fig)
+    draw_budget(fig,147.8)
     save(fig,4)
 
 
